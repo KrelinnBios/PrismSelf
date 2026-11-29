@@ -2,13 +2,13 @@
   --font-ui: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
   --font-body: var(--font-ui);
   --font-heading: var(--font-ui);
-  --font-reading: "Noto Serif SC", "Source Han Serif SC", "Songti SC", SimSun, serif;
+  --font-reading: var(--font-ui);
   --font-mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
 }
 
 html:lang(zh-Hant), html:lang(zh-TW) {
   --font-ui: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
-  --font-reading: "Noto Serif TC", "Source Han Serif TC", "Songti TC", PMingLiU, serif;
+  --font-reading: var(--font-ui);
 }
 
 /* Web fonts are linked from each HTML <head> so they load in parallel. */
