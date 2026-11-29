@@ -15,7 +15,7 @@ html {
 
 body {
   margin: 0;
-  font-family: "Noto Serif SC", "Microsoft YaHei", "PingFang SC", serif;
+  font-family: var(--font-reading);
   color: var(--ink);
   background: var(--bg);
   line-height: 1.75;
@@ -232,7 +232,7 @@ main {
   display: block;
   margin-top: 4px;
   color: var(--ink-soft);
-  font-family: 'Noto Sans SC', Arial, Helvetica, sans-serif;
+  font-family: var(--font-ui);
   font-size: 0.82rem;
   font-weight: 500;
 }

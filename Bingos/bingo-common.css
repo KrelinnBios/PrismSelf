@@ -85,7 +85,7 @@
 }
 
 body {
-  font-family: 'Noto Sans SC', sans-serif;
+  font-family: var(--font-ui);
   background: #f6f4f1;
   color: #1a1a2e;
   min-height: 100vh;
@@ -106,7 +106,7 @@ body {
 }
 
 .header h1 {
-  font-family: 'Noto Serif SC', serif;
+  font-family: var(--font-reading);
   font-size: clamp(20px, 5vw, 34px);
   font-weight: 700;
   line-height: 1.25;
@@ -275,7 +275,7 @@ body {
 }
 
 .sec-badge {
-  font-family: 'Noto Serif SC', serif;
+  font-family: var(--font-reading);
   font-size: 19px;
   font-weight: 700;
   width: 38px;
@@ -715,7 +715,7 @@ body {
   border-radius: var(--prism-radius-pill);
   background: rgba(255, 255, 255, 0.92);
   color: #6a7b8f;
-  font: 600 13px/1.2 "Noto Sans SC", "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+  font: 600 13px/1.2 var(--font-ui);
   text-decoration: none;
   box-shadow: 0 8px 24px rgba(24, 33, 47, 0.10);
   backdrop-filter: blur(12px);

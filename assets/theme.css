@@ -1,3 +1,16 @@
+:root {
+  --font-ui: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-body: var(--font-ui);
+  --font-heading: var(--font-ui);
+  --font-reading: "Noto Serif SC", "Source Han Serif SC", "Songti SC", SimSun, serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
+}
+
+html:lang(zh-Hant), html:lang(zh-TW) {
+  --font-ui: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --font-reading: "Noto Serif TC", "Source Han Serif TC", "Songti TC", PMingLiU, serif;
+}
+
 /* Web fonts are linked from each HTML <head> so they load in parallel. */
 
 /* The Chinese preference is applied by assets/language.js near the end of the
@@ -403,7 +416,7 @@ body:not(.home-page) :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):is(:h
   background: var(--prism-support-surface);
   color: inherit;
   box-shadow: 0 8px 28px rgba(11, 18, 32, 0.07);
-  font-family: 'Noto Sans SC', system-ui, sans-serif;
+  font-family: var(--font-ui);
   text-align: left;
 }
 
@@ -463,7 +476,7 @@ body:not(.home-page) :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):is(:h
   display: block;
   margin: 0 0 5px;
   color: var(--prism-support-primary-ink) !important;
-  font-family: 'Noto Sans SC', system-ui, -apple-system, sans-serif !important;
+  font-family: var(--font-ui) !important;
   font-size: 15px !important;
   font-weight: 600 !important;
   line-height: 1.45 !important;
@@ -488,7 +501,7 @@ body:not(.home-page) :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):is(:h
   color: var(--prism-support-primary-ink) !important;
   box-shadow: none !important;
   cursor: pointer !important;
-  font: 600 13px/1.4 'Noto Sans SC', system-ui, sans-serif !important;
+  font: 600 13px/1.4 var(--font-ui) !important;
   transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease !important;
 }
 
@@ -522,7 +535,7 @@ body:not(.home-page) :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):is(:h
   background: #ffffff;
   color: #1a2332;
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.24);
-  font-family: 'Noto Sans SC', system-ui, -apple-system, sans-serif !important;
+  font-family: var(--font-ui) !important;
   font-size: 15px !important;
   line-height: 1.6 !important;
 }
@@ -546,7 +559,7 @@ body:not(.home-page) :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):is(:h
 .prism-support-dialog-header h2 {
   margin: 0 0 6px !important;
   color: inherit !important;
-  font-family: 'Noto Serif SC', 'Source Han Serif SC', serif !important;
+  font-family: var(--font-reading) !important;
   font-size: 18px !important;
   font-weight: 600 !important;
   letter-spacing: 0.02em !important;
@@ -769,7 +782,7 @@ body:not(.home-page) :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):is(:h
   color: #fff !important;
   box-shadow: none !important;
   cursor: pointer !important;
-  font: 600 14px/1 'Noto Sans SC', system-ui, sans-serif !important;
+  font: 600 14px/1 var(--font-ui) !important;
 }
 
 :root[data-theme] body .prism-device-confirm:hover {

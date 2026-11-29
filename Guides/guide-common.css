@@ -32,7 +32,7 @@ html {
 body {
   background: var(--paper) !important;
   color: var(--ink) !important;
-  font-family: 'Noto Serif SC', serif !important;
+  font-family: var(--font-reading) !important;
   line-height: 1.8 !important;
   min-height: 100vh;
 }
@@ -202,7 +202,7 @@ header::before {
 }
 
 .header-label {
-  font-family: 'Noto Sans SC', sans-serif;
+  font-family: var(--font-ui);
   font-size: 0.77rem;
   letter-spacing: 0.3em;
   color: rgba(15, 118, 110, 0.95);
@@ -212,7 +212,7 @@ header::before {
 }
 
 header h1 {
-  font-family: 'Noto Serif SC', serif;
+  font-family: var(--font-reading);
   font-size: clamp(2.1rem, 6vw, 3.8rem);
   font-weight: 300;
   letter-spacing: 0.04em;
@@ -232,7 +232,7 @@ header h1 {
   color: rgba(247, 248, 252, 0.6);
   letter-spacing: 0.1em;
   margin-top: 1rem;
-  font-family: 'Noto Sans SC', sans-serif;
+  font-family: var(--font-ui);
   position: relative;
 }
 
@@ -281,7 +281,7 @@ header h1 {
 }
 
 .category-title {
-  font-family: 'Noto Sans SC', sans-serif;
+  font-family: var(--font-ui);
   font-size: 0.9rem;
   letter-spacing: 0.16em;
   color: var(--accent-2);
@@ -352,7 +352,7 @@ header h1 {
 }
 
 .term-en {
-  font-family: 'Noto Serif SC', serif;
+  font-family: var(--font-reading);
   font-size: 1.45rem;
   font-weight: 400;
   font-style: italic;
@@ -364,7 +364,7 @@ header h1 {
 
 .term-zh {
   font-size: 0.79rem;
-  font-family: 'Noto Sans SC', sans-serif;
+  font-family: var(--font-ui);
   letter-spacing: 0.15em;
   color: var(--muted);
   display: block;
@@ -449,7 +449,7 @@ header h1 {
 
 #write .card-num {
   margin-right: 0.35em;
-  font-family: 'Noto Sans SC', sans-serif;
+  font-family: var(--font-ui);
   font-size: 0.8em;
   letter-spacing: 0.04em;
   color: var(--accent);
@@ -496,7 +496,7 @@ header h1 {
 #write .term-desc .guide-note-title {
   display: block;
   margin-bottom: 0.25rem;
-  font-family: 'Noto Sans SC', sans-serif;
+  font-family: var(--font-ui);
   font-size: 0.78rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -534,7 +534,7 @@ header h1 {
   bottom: 20px;
   right: 20px;
   z-index: 999;
-  font-family: 'Noto Sans SC', sans-serif;
+  font-family: var(--font-ui);
 }
 
 .toc-toggle-btn {
@@ -590,7 +590,7 @@ header h1 {
 }
 
 .toc-panel-header {
-  font-family: 'Noto Sans SC', sans-serif;
+  font-family: var(--font-ui);
   font-size: 0.9rem;
   font-weight: 700;
   letter-spacing: 0.2em;
@@ -617,7 +617,7 @@ header h1 {
   display: flex;
   align-items: baseline;
   gap: 0.6rem;
-  font-family: 'Noto Serif SC', serif;
+  font-family: var(--font-reading);
   font-size: 0.86rem;
   color: var(--ink);
   text-decoration: none;
@@ -638,7 +638,7 @@ header h1 {
 }
 
 .toc-index {
-  font-family: 'Noto Sans SC', sans-serif;
+  font-family: var(--font-ui);
   font-size: 0.77rem;
   color: var(--accent);
   font-weight: 700;
@@ -679,7 +679,7 @@ body.guide-ready #write {
   border-radius: var(--prism-radius-pill);
   background: rgba(255, 255, 255, 0.92);
   color: #6a7b8f;
-  font: 600 13px/1.2 "Noto Sans SC", "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+  font: 600 13px/1.2 var(--font-ui);
   text-decoration: none;
   box-shadow: 0 8px 24px rgba(24, 33, 47, 0.10);
   backdrop-filter: blur(12px);
