@@ -464,7 +464,7 @@ body:not(.home-page) :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):is(:h
 
 .prism-support-heart {
   color: var(--prism-support-border);
-  font: 400 30px/1 Georgia, serif;
+  font: 400 30px/1 var(--font-ui);
   opacity: 1;
 }
 
@@ -595,7 +595,7 @@ body:not(.home-page) :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):is(:h
   color: inherit !important;
   box-shadow: none !important;
   cursor: pointer !important;
-  font: 400 22px/1 system-ui, sans-serif !important;
+  font: 400 22px/1 var(--font-ui) !important;
   font-size: 0 !important;
   line-height: 0 !important;
 }
@@ -1036,7 +1036,7 @@ body:not(.home-page) :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):is(:h
   background: transparent !important;
   box-shadow: none !important;
   cursor: pointer !important;
-  font: 400 22px/1 system-ui, sans-serif !important;
+  font: 400 22px/1 var(--font-ui) !important;
   font-size: 0 !important;
   line-height: 0 !important;
   transform: none !important;

@@ -11,6 +11,7 @@
 	};
 	const radarCharts = new Map();
 	const radarConfigs = new Map();
+	const radarFontTasks = new Map();
 	const resultObservers = new WeakMap();
 
 	function getConfig() {
@@ -80,7 +81,7 @@
 		return getComputedStyle(document.documentElement).getPropertyValue(name).trim() || fallback;
 	}
 
-	function drawResultRadar(config) {
+	function drawResultRadar(config, fontsReady = false) {
 		const canvasId = config.canvasId || 'radarChart';
 		const canvas = document.getElementById(canvasId);
 		if (!canvas || typeof window.Chart !== 'function') return null;
@@ -89,6 +90,7 @@
 		if (previous) previous.destroy();
 
 		const max = Number(config.max) || 5;
+		const family = cssColor('--font-ui', 'sans-serif');
 		const dark = document.documentElement.getAttribute('data-theme') === 'dark';
 		const accent = cssColor('--scale-accent', dark ? '#91add3' : '#3e5a80');
 		const ink = cssColor('--scale-ink', dark ? '#e6edf5' : '#263447');
@@ -117,6 +119,7 @@
 				}]
 			},
 			options: {
+				font: { family },
 				responsive: true,
 				maintainAspectRatio: true,
 				animation: { duration: 450 },
@@ -128,12 +131,13 @@
 						ticks: { display: false, stepSize: max / 5, backdropColor: 'transparent' },
 						grid: { color: line },
 						angleLines: { color: line },
-						pointLabels: { color: ink, font: { size: 12, weight: 600 }, padding: 8 }
+						pointLabels: { color: ink, font: { family, size: 12, weight: 600 }, padding: 8 }
 					}
 				},
 				plugins: {
 					legend: { display: false },
 					tooltip: {
+						titleFont: { family }, bodyFont: { family }, footerFont: { family },
 						callbacks: {
 							label: context => `${context.dataset.label}：${Number(context.raw).toFixed(1)} / ${max}`
 						}
@@ -143,6 +147,22 @@
 		});
 
 		radarCharts.set(canvasId, chart);
+		// Canvas 不自动继承 CSS 字体；字体加载后重建一次，避免旧字宽缓存。
+		if (!fontsReady && document.fonts?.load && document.fonts?.check) {
+			const text = config.labels.map(translate).join(' ') + translate(config.datasetLabel || '维度得分') + ' 0123456789';
+			const specs = [`600 12px ${family}`, `400 12px ${family}`];
+			if (specs.some(spec => !document.fonts.check(spec, text))) {
+				const task = Promise.all(specs.map(spec => document.fonts.load(spec, text)))
+					.then(() => {
+						if (radarCharts.get(canvasId) !== chart) return;
+						const fresh = drawResultRadar(config, true);
+						fresh?.stop?.();
+						fresh?.update?.('none');
+					}).catch(() => { /* 字体不可用时保留系统回退。 */ })
+					.finally(() => { if (radarFontTasks.get(canvasId) === task) radarFontTasks.delete(canvasId); });
+				radarFontTasks.set(canvasId, task);
+			}
+		}
 		return chart;
 	}
 
@@ -250,6 +270,7 @@
 		if (chart) chart.destroy();
 		radarCharts.delete(canvasId);
 		radarConfigs.delete(canvasId);
+		radarFontTasks.delete(canvasId);
 	}
 
 	function normalizeResultContent(result) {
@@ -521,7 +542,7 @@
 		return `${filename}.${safeExtension}`;
 	}
 
-	function captureDesktopResult(element, options = {}) {
+	async function captureDesktopResult(element, options = {}) {
 		if (!element) return Promise.reject(new Error('未找到需要导出的量表结果。'));
 		if (typeof window.html2canvas !== 'function') return Promise.reject(new Error('图片导出组件尚未加载。'));
 		// 旧页面会按后代元素序号复制计算样式。结果结构统一后序号不再可靠，
@@ -529,6 +550,9 @@
 		const { onclone: _legacyOnclone, ...rendererOptions } = options;
 		const resultId = element.id;
 		const backgroundColor = rendererOptions.backgroundColor || getComputedStyle(element).backgroundColor;
+		await document.fonts?.ready;
+		await Promise.all(radarFontTasks.values());
+		radarCharts.forEach(chart => { chart.stop?.(); chart.update?.('none'); });
 		return window.html2canvas(element, {
 			scale: 2,
 			useCORS: true,
@@ -588,9 +612,9 @@
 	};
 
 	new MutationObserver(mutations => {
-		if (!mutations.some(mutation => mutation.attributeName === 'data-theme')) return;
+		if (!mutations.some(mutation => mutation.attributeName === 'data-theme' || mutation.attributeName === 'lang')) return;
 		radarConfigs.forEach(config => drawResultRadar(config));
-	}).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+	}).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme', 'lang'] });
 
 	if (document.readyState === 'loading') {
 		document.addEventListener('DOMContentLoaded', () => init(), { once: true });

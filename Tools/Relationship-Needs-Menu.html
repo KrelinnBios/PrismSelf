@@ -14,7 +14,7 @@
   <title>PrismSelf - 关系需求菜单</title>
   <link rel="canonical" href="https://prismself.vip/Tools/Relationship-Needs-Menu">
   <meta name="description" content="关系需求菜单，一个用于梳理和沟通亲密关系需求与边界的互动对话工具。">
-  <link rel="icon" href="../icon/favicon.svg?v=202611291" type="image/svg+xml">
+  <link rel="icon" href="../icon/favicon.svg?v=202611292" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="PrismSelf · prismself.vip">
   <meta property="og:title" content="PrismSelf - 关系需求菜单">
@@ -26,8 +26,8 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="./tool-common.css?v=202611291">
-  <link rel="stylesheet" href="../assets/theme.css?v=202611291">
-  <script src="../assets/theme.js?v=202611291"></script>
+  <link rel="stylesheet" href="../assets/theme.css?v=202611292">
+  <script src="../assets/theme.js?v=202611292"></script>
   <script
     defer
     src="../scripts/vibecafe-shim.js"
@@ -583,7 +583,13 @@
       return themes[moduleId] || themes.custom;
     }
 
+    function exportFontFamily(token, fallback) {
+      return getComputedStyle(document.documentElement).getPropertyValue(token).trim() || fallback;
+    }
+
     function createModuleCanvas(module) {
+      const uiFont = exportFontFamily("--font-ui", "sans-serif");
+      const readingFont = exportFontFamily("--font-reading", "serif");
       const logicalWidth = 1080;
       const scale = 2;
       const side = 74;
@@ -596,8 +602,8 @@
       const textWidth = contentWidth - badgeWidth - 42;
       const titleFontSize = 24;
       const titleLineHeight = 35;
-      const titleFont = `600 ${titleFontSize}px "Noto Sans SC", "Microsoft YaHei", sans-serif`;
-      const descFont = '400 19px "Noto Sans SC", "Microsoft YaHei", sans-serif';
+      const titleFont = `600 ${titleFontSize}px ${uiFont}`;
+      const descFont = `400 19px ${uiFont}`;
       const measureCanvas = document.createElement("canvas");
       const measureContext = measureCanvas.getContext("2d");
 
@@ -671,7 +677,7 @@
       context.arc(side + headerPaddingX + 4, headerY + 44, 4, 0, Math.PI * 2);
       context.fillStyle = "rgba(255,255,255,0.86)";
       context.fill();
-      context.font = '500 13px "Noto Sans SC", "Microsoft YaHei", sans-serif';
+      context.font = `500 13px ${uiFont}`;
       context.textAlign = "left";
       context.textBaseline = "middle";
       context.fillText(t("关系需求菜单"), side + headerPaddingX + 12, headerY + 44);
@@ -679,9 +685,9 @@
       context.textAlign = "left";
       context.textBaseline = "top";
       context.fillStyle = "#ffffff";
-      context.font = '600 42px "Noto Serif SC", "Songti SC", SimSun, serif';
+      context.font = `600 42px ${readingFont}`;
       context.fillText(t(module.title), side + headerPaddingX, headerY + 78);
-      context.font = '400 17px "Noto Sans SC", "Microsoft YaHei", sans-serif';
+      context.font = `400 17px ${uiFont}`;
       context.fillStyle = "rgba(255,255,255,0.84)";
       context.fillText(t(module.subtitle), side + headerPaddingX, headerY + 150);
 
@@ -699,13 +705,13 @@
       context.textAlign = "left";
       context.textBaseline = "top";
       context.fillStyle = "rgba(255,255,255,0.8)";
-      context.font = '400 13px "Noto Sans SC", "Microsoft YaHei", sans-serif';
+      context.font = `400 13px ${uiFont}`;
       context.fillText(t("这份菜单属于"), infoX, headerY + 36);
 
       let ownerFontSize = 22;
       let ownerLines;
       do {
-        context.font = `600 ${ownerFontSize}px "Noto Sans SC", "Microsoft YaHei", sans-serif`;
+        context.font = `600 ${ownerFontSize}px ${uiFont}`;
         ownerLines = wrapCanvasText(context, owner, infoWidth);
         if (ownerLines.length <= 2 || ownerFontSize <= 14) break;
         ownerFontSize -= 1;
@@ -716,7 +722,7 @@
       });
 
       context.textBaseline = "middle";
-      context.font = '400 14px "Noto Sans SC", "Microsoft YaHei", sans-serif';
+      context.font = `400 14px ${uiFont}`;
       context.fillStyle = "rgba(255,255,255,0.88)";
       context.fillText(date, infoX, headerY + 160);
       context.textAlign = "right";
@@ -766,7 +772,7 @@
         context.fillStyle = statusColors[row.status] || "#596775";
         context.fill();
         context.fillStyle = "#ffffff";
-        context.font = '700 18px "Noto Sans SC", "Microsoft YaHei", sans-serif';
+        context.font = `700 18px ${uiFont}`;
         context.textAlign = "center";
         context.textBaseline = "middle";
         context.fillText(status ? t(status.label) : "", badgeX + badgeWidth / 2, badgeY + 23);
@@ -778,10 +784,10 @@
       const footerY = logicalHeight - footerHeight;
       context.textAlign = "left";
       context.fillStyle = pal.footMuted;
-      context.font = '400 16px "Noto Sans SC", "Microsoft YaHei", sans-serif';
+      context.font = `400 16px ${uiFont}`;
       context.fillText(t("图中只列出本模块已填写的条目。需求会随阶段、对象与情境而改变。"), side, footerY + 16);
       context.fillStyle = pal.footBrand;
-      context.font = '600 17px "Noto Sans SC", "Microsoft YaHei", sans-serif';
+      context.font = `600 17px ${uiFont}`;
       context.fillText(t("PrismSelf · 关系对话工具"), side, footerY + 48);
 
       return canvas;
@@ -815,6 +821,16 @@
       try {
         if (document.fonts && document.fonts.ready) {
           await document.fonts.ready;
+          const uiFont = exportFontFamily("--font-ui", "sans-serif");
+          const readingFont = exportFontFamily("--font-reading", "serif");
+          const text = document.body.innerText + " 0123456789 PrismSelf " + state.profileName +
+            modules.map(module => [t(module.title), t(module.subtitle), ...module.items.map(item =>
+              [item.isCustom ? item.title : t(item.title), item.desc ? (item.isCustom ? item.desc : t(item.desc)) : ""].join(" ")
+            )].join(" ")).join(" ");
+          await Promise.allSettled([
+            ...[400, 500, 600, 700].map(weight => document.fonts.load(`${weight} 24px ${uiFont}`, text)),
+            document.fonts.load(`600 42px ${readingFont}`, text)
+          ]);
         }
 
         const owner = safeFileName(state.profileName.trim() || t("未命名视角"));

@@ -713,7 +713,7 @@ a.md-toc-inner {
 }
 
 .reversefootnote {
-  font-family: ui-monospace, sans-serif;
+  font-family: var(--font-mono);
 }
 
 .md-attr {
@@ -944,9 +944,9 @@ mark .md-meta {
 }
 
 .outline-expander::before {
-  content: "";
+  content: "▸";
   position: relative;
-  font-family: Ionicons;
+  font-family: var(--font-ui);
   display: inline-block;
   font-size: 10px;
   vertical-align: middle;
