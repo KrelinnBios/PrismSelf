@@ -4,7 +4,7 @@
 <head>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400..900&family=Noto+Serif+SC:wght@400..700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400..900&family=Noto+Sans+TC:wght@400..900&family=Noto+Serif+SC:wght@400..700&family=Noto+Serif+TC:wght@400..700&display=swap">
   <meta charset='UTF-8'>
   <meta name='viewport' content='width=device-width, initial-scale=1'>
   <style type='text/css'>
@@ -22,7 +22,7 @@
       --prism-scrollbar-thumb-hover: var(--text-color);
     }
   </style>
-  <link rel="stylesheet" href="./topic-common.css?v=202611231">
+  <link rel="stylesheet" href="./topic-common.css?v=202611291">
   <style type='text/css' id="style-theme_css">
     :root {
       /* == 引用块设置 == */
@@ -34,12 +34,12 @@
       /* == 字体设置 == */
       /* 基准字体 */
       /* 备选：Times, "Times New Roman" */
-      --base-latin-font: "Noto Serif SC";
-      --base-chinese-font: "Noto Serif SC", "Source Han Serif SC", "Songti SC";
+      --base-latin-font: var(--font-reading);
+      --base-chinese-font: var(--font-reading);
       --base-font-size: 9.5pt;
       /* 引言字体 */
-      --quote-latin-font: "Noto Serif SC";
-      --quote-chinese-font: "Noto Serif SC", "STFangsong";
+      --quote-latin-font: var(--font-reading);
+      --quote-chinese-font: var(--font-reading);
       /* em单位为一个正文字符（--base-font-size）大小，
         例如，如果您设置 --base-font-size 为 9.5pt，那么 1.05em = 1.05*9.5pt ≈ 10pt。下面的标题字体等设置也遵循该规则。
         这样，您就可以仅通过调整基准字体大小，而动态对其他元素大小做出调整。
@@ -48,9 +48,9 @@
       /* 代码字体（代码中的中文会调用 ui-font） */
       /* "Courier New" 从 Windows 3.1 起成为 Windows 官方提供的字体 */
       /* "Consolas" 从 Windows Vista 起成为 Windows 官方提供的字体 */
-      --code-font: ui-monospace, Consolas;
+      --code-font: var(--font-mono);
       /* 侧边栏字体 */
-      --ui-font: "Noto Sans SC", "Microsoft YaHei";
+      --ui-font: var(--font-ui);
       /* source mode 字体 */
       /* 默认调用 code-font 和 ui-font */
       --sourceMode-font: "SF Mono", "Noto Sans SC", "Microsoft YaHei";
@@ -67,11 +67,11 @@
       /* 默认调用 base-font */
       --table-font: "";
       /* 标题字体（总设置） */
-      --heading-chinese-sans-serif-font: "Noto Sans SC", "Microsoft YaHei";
+      --heading-chinese-sans-serif-font: var(--font-ui);
       /* 黑体 */
-      --heading-chinese-kai-font: "Noto Serif SC", "STKaiti";
+      --heading-chinese-kai-font: var(--font-reading);
       /* 楷体 */
-      --heading-chinese-fangsong-font: "Noto Serif SC", "STFangsong";
+      --heading-chinese-fangsong-font: var(--font-reading);
       /* 仿宋 */
       --heading-latin-font: var(--base-latin-font);
       --heading-chinese-font: var(--heading-chinese-sans-serif-font);
@@ -1122,7 +1122,7 @@
   <link rel="canonical" href="https://prismself.vip/Topics/Asexual-Community-Survey">
   <meta name="description" content="无性恋社群现状与需求调查报告，呈现社群构成、处境与支持需求等数据与解读。">
   <meta name="theme-color" content="#2f6f73">
-  <link rel="icon" href="../icon/favicon.svg?v=202611266" type="image/svg+xml">
+  <link rel="icon" href="../icon/favicon.svg?v=202611291" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="PrismSelf · prismself.vip">
   <meta property="og:title" content="PrismSelf - 无性恋社群现状与需求调查">
@@ -1133,8 +1133,8 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="../assets/theme.css?v=202611266">
-  <script src="../assets/theme.js?v=202611266"></script>
+  <link rel="stylesheet" href="../assets/theme.css?v=202611291">
+  <script src="../assets/theme.js?v=202611291"></script>
   <script
     defer
     src="../scripts/vibecafe-shim.js"

@@ -3,7 +3,7 @@
 <head>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400..900&family=Noto+Serif+SC:wght@400..700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400..900&family=Noto+Sans+TC:wght@400..900&display=swap">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, follow">
@@ -20,13 +20,20 @@
     })();
   </script>
   <title>PrismSelf - 页面未找到</title>
-  <link rel="icon" href="/icon/favicon.svg?v=202611266" type="image/svg+xml">
+  <link rel="icon" href="/icon/favicon.svg?v=202611291" type="image/svg+xml">
   <style>
     :root {
+      --font-ui: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+      --font-body: var(--font-ui);
+      --font-heading: var(--font-ui);
       color-scheme: light;
       --bg: #fff;
       --fg: #000;
       --muted: #52606d;
+    }
+
+    html:lang(zh-Hant), html:lang(zh-TW) {
+      --font-ui: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
     }
 
     @media (prefers-color-scheme: dark) {
@@ -51,7 +58,7 @@
       margin: 0;
       color: var(--fg);
       background: var(--bg);
-      font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif;
+      font-family: var(--font-ui);
     }
     .not-found {
       max-width: 720px;
@@ -60,7 +67,7 @@
     }
     .not-found-code {
       margin: 0 0 20px;
-      font-family: Arial, sans-serif;
+      font-family: var(--font-heading);
       font-size: clamp(72px, 24vw, 96px);
       font-weight: 700;
       line-height: 1;
