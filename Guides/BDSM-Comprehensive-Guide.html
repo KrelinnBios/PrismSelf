@@ -4,7 +4,7 @@
 <head>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400..900&family=Noto+Serif+SC:wght@400..700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400..900&family=Noto+Sans+TC:wght@400..900&family=Noto+Serif+SC:wght@400..700&family=Noto+Serif+TC:wght@400..700&display=swap">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
@@ -14,7 +14,7 @@
   <link rel="canonical" href="https://prismself.vip/Guides/BDSM-Comprehensive-Guide">
   <meta name="description" content="BDSM 全景指南，介绍核心概念、角色与社群词汇、偏好探索、同意协商、事后照顾及风险与隐私边界。">
   <meta name="theme-color" content="#2f6f73">
-  <link rel="icon" href="../icon/favicon.svg?v=202611266" type="image/svg+xml">
+  <link rel="icon" href="../icon/favicon.svg?v=202611291" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="PrismSelf · prismself.vip">
   <meta property="og:title" content="PrismSelf - BDSM 全景指南">
@@ -53,7 +53,7 @@
     body {
       background: var(--paper);
       color: var(--ink);
-      font-family: 'Noto Serif SC', serif;
+      font-family: var(--font-reading);
       line-height: 1.8;
       min-height: 100vh;
     }
@@ -80,7 +80,7 @@
     }
 
     .header-label {
-      font-family: 'Noto Sans SC', sans-serif;
+      font-family: var(--font-ui);
       font-size: 0.77rem;
       letter-spacing: 0.3em;
       color: var(--gold);
@@ -90,7 +90,7 @@
     }
 
     header h1 {
-      font-family: 'Noto Serif SC', serif;
+      font-family: var(--font-reading);
       font-size: clamp(2.2rem, 6vw, 4rem);
       font-weight: 300;
       letter-spacing: 0.05em;
@@ -110,7 +110,7 @@
       color: rgba(245, 240, 232, 0.55);
       letter-spacing: 0.1em;
       margin-top: 1rem;
-      font-family: 'Noto Sans SC', sans-serif;
+      font-family: var(--font-ui);
     }
 
     .header-ornament {
@@ -163,7 +163,7 @@
     }
 
     .principle-card .p-en {
-      font-family: 'Noto Serif SC', serif;
+      font-family: var(--font-reading);
       font-size: 1.3rem;
       font-style: italic;
       color: var(--gold);
@@ -214,7 +214,7 @@
     }
 
     .category-title {
-      font-family: 'Noto Sans SC', sans-serif;
+      font-family: var(--font-ui);
       font-size: 0.9rem;
       letter-spacing: 0.16em;
       color: var(--rust);
@@ -282,7 +282,7 @@
     }
 
     .term-en {
-      font-family: 'Noto Serif SC', serif;
+      font-family: var(--font-reading);
       font-size: 1.25rem;
       font-weight: 700;
       font-style: italic;
@@ -294,7 +294,7 @@
 
     .term-zh {
       font-size: 0.79rem;
-      font-family: 'Noto Sans SC', sans-serif;
+      font-family: var(--font-ui);
       letter-spacing: 0.15em;
       color: var(--muted);
       display: block;
@@ -345,7 +345,7 @@
     }
 
     .term-tag {
-      font-family: 'Noto Sans SC', sans-serif;
+      font-family: var(--font-ui);
       font-size: 0.75rem;
       letter-spacing: 0.1em;
       background: rgba(139, 58, 42, 0.08);
@@ -393,7 +393,7 @@
     }
 
     .pair-label {
-      font-family: 'Noto Sans SC', sans-serif;
+      font-family: var(--font-ui);
       font-size: 0.75rem;
       letter-spacing: 0.2em;
       margin-bottom: 0.8rem;
@@ -426,7 +426,7 @@
     }
 
     .spectrum-end {
-      font-family: 'Noto Serif SC', serif;
+      font-family: var(--font-reading);
       font-size: 1rem;
       font-style: italic;
       color: var(--muted);
@@ -515,7 +515,7 @@
       bottom: 20px;
       right: 20px;
       z-index: 999;
-      font-family: 'Noto Sans SC', sans-serif;
+      font-family: var(--font-ui);
     }
 
     /* 悬浮按钮 */
@@ -535,7 +535,7 @@
       font-size: 1.25rem;
       font-weight: 700;
       padding: 0;
-      font-family: "Noto Sans SC", Arial, sans-serif;
+      font-family: var(--font-ui);
       appearance: none;
       -webkit-appearance: none;
       backdrop-filter: blur(2px);
@@ -574,7 +574,7 @@
 
     /* 面板头部 */
     .toc-panel-header {
-      font-family: 'Noto Sans SC', sans-serif;
+      font-family: var(--font-ui);
       font-size: 0.79rem;
       letter-spacing: 0.2em;
       color: var(--rust);
@@ -622,7 +622,7 @@
       display: flex;
       align-items: baseline;
       gap: 0.6rem;
-      font-family: 'Noto Serif SC', serif;
+      font-family: var(--font-reading);
       font-size: 0.85rem;
       color: var(--ink);
       text-decoration: none;
@@ -652,7 +652,7 @@
 
     /* 章节序号点缀 */
     .toc-index {
-      font-family: 'Noto Sans SC', sans-serif;
+      font-family: var(--font-ui);
       font-size: 0.77rem;
       color: var(--gold);
       font-weight: 400;
@@ -891,8 +891,8 @@
       }
     }
   </style>
-  <link rel="stylesheet" href="../assets/theme.css?v=202611266">
-<script src="../assets/theme.js?v=202611266"></script>
+  <link rel="stylesheet" href="../assets/theme.css?v=202611291">
+<script src="../assets/theme.js?v=202611291"></script>
   <script
     defer
     src="../scripts/vibecafe-shim.js"
