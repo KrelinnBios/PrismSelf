@@ -124,7 +124,7 @@
             </details>
             <input type="hidden" id="cardFontEn" name="cardFontEn" value="">
           </div>
-          <p class="intro-hint" id="fontHint">默认使用系统字体。展开后可以选择在线字体，也可以搜索本机字体：在线字体只在选中时从 jsDelivr 下载卡片用到的字符，不安装到设备；本机字体首次读取需要授权，字体列表只在本地使用。两种方式都不会上传内容；英文字体只影响字母和数字。</p>
+          <p class="intro-hint" id="fontHint">默认使用系统字体。展开后可以选择在线字体，也可以搜索本机字体：在线字体优先复用本站字体，其余仅在选中时从 jsDelivr 加载，不安装到设备；本机字体首次读取需要授权，字体列表只在本地使用。两种方式都不会上传内容；英文字体只影响字母和数字。</p>
           <label class="intro-field"><span>卡片圆角</span><span class="intro-range"><input id="cardRadius" name="cardRadius" type="range" min="0" max="120" step="4" value="44"><output id="cardRadiusValue" for="cardRadius">44 px</output></span></label>
         </section>
 
@@ -344,13 +344,13 @@
     const aliasOf = new Map();
     for (const names of knownFonts) for (const name of names) aliasOf.set(name.toLowerCase(), names);
     const quoteFont = (name) => `"${name.replace(/["\\]/g, "")}"`;
-    // 在线字体：开源可商用的中文网页字体，按字切分，只在选中时从 jsDelivr 下载卡片用到的字；
+    // 在线字体：优先复用本站已有字体，其余开源字体按需从 jsDelivr 加载；
     // 不安装到设备，由浏览器缓存管理。选项值带 web: 前缀，与同名的本机字体区分。
     const WEB_FONT_CDN = "https://cdn.jsdelivr.net/npm/";
     const FONT_HINT = toSimp(document.getElementById("fontHint").textContent);
     const webFonts = [
-      { family: "Noto Sans SC", label: "思源黑体", css: "@fontsource/noto-sans-sc@5.3.1/index.css" },
-      { family: "Noto Serif SC", label: "思源宋体", css: "@fontsource/noto-serif-sc@5.3.1/index.css" },
+      { family: "Noto Sans SC", label: "思源黑体", shared: true, css: "@fontsource/noto-sans-sc@5.3.1/index.css" },
+      { family: "Noto Serif SC", label: "思源宋体", shared: true, css: "@fontsource/noto-serif-sc@5.3.1/index.css" },
       { family: "LXGW WenKai", label: "霞鹜文楷", css: "lxgw-wenkai-webfont@1.7.0/lxgwwenkai-regular.css" },
       { family: "Ma Shan Zheng", label: "马善政毛笔楷书", css: "@fontsource/ma-shan-zheng@5.3.1/index.css" },
       { family: "ZCOOL KuaiLe", label: "站酷快乐体", css: "@fontsource/zcool-kuaile@5.3.0/index.css" },
@@ -401,17 +401,28 @@
       return webFontSheets.get(font.family);
     }
     async function prepareWebFonts() {
-      const used = [value("cardFont"), value("cardFontEn")].filter((fontValue) => webFontOf(fontValue));
+      const used = [...new Set([value("cardFont"), value("cardFontEn")].filter((fontValue) => webFontOf(fontValue)))];
       if (!used.length || !document.fonts) return;
-      const text = t("关于我我的认同我的称呼我的表达PrismSelf自我介绍卡·") + (canvas.getAttribute("aria-label") || "")
-        + Array.from(form.querySelectorAll('input[type="text"], textarea'), (input) => input.value).join("");
+      const title = t("关于我");
+      const text = t("关于我我的认同我的称呼我的表达PrismSelf自我介绍卡·—PS：")
+        + cardRows().map(([label, answer]) => t(label) + (answer || "")).join("") + value("notes");
       const hint = document.getElementById("fontHint");
       try {
-        for (const fontValue of used) {
-          await loadWebFontSheet(webFontOf(fontValue));
-          await document.fonts.load(`34px ${quoteFont(familyOf(fontValue))}`, text);
+        await Promise.all(used.map(async (fontValue) => {
+          const font = webFontOf(fontValue);
+          const family = quoteFont(font.family);
+          const loadFaces = () => Promise.all([
+            document.fonts.load(`400 34px ${family}`, text),
+            document.fonts.load(`600 60px ${family}`, title)
+          ]);
+          let faces = font.shared ? await loadFaces().catch(() => null) : null;
+          if (!faces || faces.some((group) => !group.length)) {
+            await loadWebFontSheet(font);
+            faces = await loadFaces();
+          }
+          if (faces.some((group) => !group.length)) throw new Error("web font unavailable");
           loadedWebFonts.add(fontValue);
-        }
+        }));
         hint.classList.remove("is-error");
         hint.textContent = t(FONT_HINT);
       } catch (error) {
