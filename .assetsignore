@@ -8,6 +8,11 @@ wrangler.jsonc
 .wrangler/**
 .dev.vars*
 *.map
+.claude/**
+.codex/**
+.agents/**
+.idea/**
+.gitattributes
 docs/**
 scripts/**
 AGENTS.md
