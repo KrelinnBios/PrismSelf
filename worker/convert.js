@@ -171,7 +171,7 @@ function transformTag(tag, sourcePath) {
         const metaName = getAttribute(tag, 'name').toLowerCase();
         const metaProperty = getAttribute(tag, 'property').toLowerCase();
         if (metaName === 'og:locale' || metaProperty === 'og:locale') {
-          next = 'zh_Hant';
+          next = 'zh_TW';
         } else if (isUrlMeta(match)) {
           next = localizeUrl(value) === value ? traditionalUrl(sourcePath) : localizeUrl(value);
         } else if (META_TEXT_KEYS.has(metaName) || META_TEXT_KEYS.has(metaProperty)) {
@@ -205,8 +205,7 @@ function finalize(html, sourcePath, isTraditional) {
     /(<script\b[^>]*\btype=["']application\/ld\+json["'][^>]*>)([\s\S]*?)(<\/script>)/gi,
     (match, open, body, close) => {
       const converted = convertText(body)
-        .replace(/"inLanguage"\s*:\s*"zh-Hans"/g, '"inLanguage":"zh-Hant"')
-        .replace(/"zh_Hans"/g, '"zh_Hant"');
+        .replace(/"inLanguage"\s*:\s*"zh-Hans"/g, '"inLanguage":"zh-Hant"');
       return `${open}${converted}${close}`;
     }
   );
