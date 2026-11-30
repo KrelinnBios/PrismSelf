@@ -35,7 +35,7 @@ function generateStructuredData(filePath, title, description, category) {
     "url": url,
     "name": title,
     "description": description,
-    "inLanguage": "zh-CN",
+    "inLanguage": "zh-Hans",
     "publisher": publisher
   };
 

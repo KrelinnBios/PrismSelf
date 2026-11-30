@@ -8,19 +8,12 @@
 (function () {
   var root = document.documentElement;
 
-  // Hide the body before first paint until the Chinese preference has been
-  // applied at the end of the document. The failsafe keeps the page usable if
-  // assets/language.js fails to load or throws.
-  root.classList.add('prism-lang-pending');
-  function revealPage() { root.classList.remove('prism-lang-pending'); }
-  document.addEventListener('DOMContentLoaded', revealPage);
-  window.__prismLangFallback = window.setTimeout(revealPage, 5000);
-
   var KEY = 'theme';
-  // Resolve the homepage relative to this shared script, not the current page.
-  // This works under GitHub Pages project paths and local file:// previews.
-  var scriptUrl = document.currentScript && document.currentScript.src;
-  var homepageHref = scriptUrl ? new URL('../index.html', scriptUrl).href : '../index.html';
+  // Language is a route choice: "/" is Simplified and "/zh-hant/" is Traditional.
+  var isTraditional = root.lang === 'zh-Hant';
+  var homepageHref = location.protocol === 'file:'
+    ? (isTraditional ? '../zh-hant/index.html' : '../index.html')
+    : (isTraditional ? '/zh-hant/' : '/');
 
   function system() {
     return (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
@@ -113,10 +106,32 @@
     document.body.insertBefore(link, document.body.firstChild);
   }
 
+  // Language is a route choice, not an in-page toggle. The Worker serves
+  // /zh-hant/*; the homepage has its own header link, so only inner pages need
+  // this floating counterpart.
+  function installLanguageLink() {
+    if (document.getElementById('languageToggle') || document.querySelector('.prism-language-link')) return;
+    var path = String(window.location.pathname || '/');
+    var isTraditional = root.lang === 'zh-Hant';
+    var href = isTraditional
+      ? (path.replace(/^\/zh-hant\/?/, '/') || '/')
+      : ('/zh-hant' + (path === '/' ? '/' : path));
+    var label = isTraditional ? '简体' : '繁體';
+    var aria = isTraditional ? '切换到简体中文' : '切换到繁體中文';
+    var link = document.createElement('a');
+    link.className = 'prism-language-link';
+    link.href = href;
+    link.setAttribute('aria-label', aria);
+    link.title = aria;
+    link.innerHTML = '<span class="header-link-mark" aria-hidden="true">🌐</span>' + label;
+    document.body.insertBefore(link, document.body.firstChild);
+  }
+
   function build() {
     if (!document.body) return;
     installFloatingLayout();
     installBackHome();
+    installLanguageLink();
     try { syncThemeColor(current()); } catch (e) {}
     var btn = document.getElementById('themeToggle');
     if (!btn || btn.hasAttribute('data-theme-bound')) return;

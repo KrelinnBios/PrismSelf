@@ -6,17 +6,71 @@
   --font-mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
 }
 
-html:lang(zh-Hant), html:lang(zh-TW) {
+html:lang(zh-Hant) {
   --font-ui: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
   --font-reading: "Noto Serif TC", "Source Han Serif TC", "Songti TC", PMingLiU, serif;
 }
 
 /* Web fonts are linked from each HTML <head> so they load in parallel. */
 
-/* The Chinese preference is applied by assets/language.js near the end of the
- * document. Hide the body until then so Traditional readers never see a
- * Simplified flash; theme.js clears the class if that script is unavailable. */
-html.prism-lang-pending body { visibility: hidden !important; }
+/* Route link for switching between the Simplified and Traditional pages. */
+.prism-language-link {
+  position: fixed !important;
+  top: calc(18px + env(safe-area-inset-top, 0px)) !important;
+  right: calc(70px + env(safe-area-inset-right, 0px)) !important;
+  left: auto !important;
+  bottom: auto !important;
+  z-index: 1000 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-width: 44px !important;
+  height: 44px !important;
+  margin: 0 !important;
+  padding: 0 12px !important;
+  border: 1px solid var(--prism-floating-border, var(--scale-accent, var(--guide-control-border-strong, var(--analysis-accent, var(--bingo-accent, var(--teal, var(--primary-color, #2f6f73))))))) !important;
+  border-radius: var(--prism-radius-pill) !important;
+  background: var(--scale-surface, var(--paper, #ffffff)) !important;
+  color: var(--scale-ink, var(--ink, #1a2332)) !important;
+  box-shadow: 0 6px 18px rgba(11, 18, 32, 0.14) !important;
+  text-decoration: none !important;
+  font: 600 13px/1 var(--font-ui) !important;
+  transition: box-shadow 0.2s ease, background 0.25s ease, color 0.25s ease, border-color 0.25s ease !important;
+}
+
+.prism-language-link:hover,
+.prism-language-link:focus-visible {
+  background: var(--scale-ink, var(--ink, #1a2332)) !important;
+  color: var(--scale-surface, var(--paper, #f7f8fc)) !important;
+  box-shadow: 0 8px 22px rgba(11, 18, 32, 0.18) !important;
+}
+
+.prism-language-link:active {
+  box-shadow: 0 6px 18px rgba(11, 18, 32, 0.14) !important;
+}
+
+:root[data-theme="dark"] .prism-language-link {
+  background: var(--scale-surface, var(--paper, #161d26)) !important;
+  color: var(--scale-ink, var(--ink, #e7edf3)) !important;
+  box-shadow: 0 6px 18px rgba(11, 18, 32, 0.34) !important;
+}
+
+:root[data-theme="dark"] .prism-language-link:hover,
+:root[data-theme="dark"] .prism-language-link:focus-visible {
+  background: var(--scale-ink, var(--ink, #f7f8fc)) !important;
+  color: var(--scale-surface, var(--paper, #161d26)) !important;
+  box-shadow: 0 8px 22px rgba(11, 18, 32, 0.42) !important;
+}
+
+@media (max-width: 620px) {
+  .prism-language-link {
+    top: calc(12px + env(safe-area-inset-top, 0px)) !important;
+    right: calc(58px + env(safe-area-inset-right, 0px)) !important;
+    min-width: 40px !important;
+    height: 40px !important;
+    padding: 0 9px !important;
+  }
+}
 
 /* Self-contained styling for the site-wide theme toggle button.
  * Colors are hardcoded (not page CSS variables) so the button looks correct on
@@ -894,15 +948,18 @@ body:not(.home-page) :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):is(:h
 @media (prefers-reduced-motion: reduce) {
   .theme-toggle,
   .prism-back-home,
+  .prism-language-link,
   .toc-toggle-btn {
     transition: none !important;
   }
 
   .theme-toggle:hover,
   .prism-back-home:hover,
+  .prism-language-link:hover,
   .toc-toggle-btn:hover,
   .theme-toggle:active,
   .prism-back-home:active,
+  .prism-language-link:active,
   .toc-toggle-btn:active {
     transform: none !important;
   }

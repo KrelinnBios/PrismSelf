@@ -1,0 +1,22 @@
+{
+  "name": "prismself",
+  "main": "./worker/index.js",
+  "compatibility_date": "2026-11-30",
+  "upload_source_maps": true,
+  "workers_dev": true,
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": [
+      "/zh-hant",
+      "/zh-hant/*"
+    ]
+  }
+}

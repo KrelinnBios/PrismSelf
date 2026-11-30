@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-Hans">
 <head>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,20 +13,20 @@
   <title>PrismSelf - 自我介绍卡</title>
   <meta name="description" content="填写性别认同、代词与称呼偏好，选择配色和字体，添加文字与本地图片，生成自己的自我介绍卡。">
   <link rel="canonical" href="https://prismself.vip/Tools/Self-Intro-Card">
-  <link rel="icon" href="../icon/favicon.svg?v=202611292" type="image/svg+xml">
+  <link rel="icon" href="../icon/favicon.svg?v=202612011" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="PrismSelf · prismself.vip">
   <meta property="og:title" content="PrismSelf - 自我介绍卡">
   <meta property="og:description" content="填写性别认同、代词与称呼偏好，选择配色和字体，添加文字与本地图片，生成自己的自我介绍卡。">
   <meta property="og:url" content="https://prismself.vip/Tools/Self-Intro-Card">
-  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale" content="zh_Hans">
   <meta property="og:image" content="https://prismself.vip/og-image/image.png?v=1788098160">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="./tool-common.css?v=202611291">
-  <link rel="stylesheet" href="../assets/theme.css?v=202611292">
-  <script src="../assets/theme.js?v=202611292"></script>
+  <link rel="stylesheet" href="../assets/theme.css?v=202612011">
+  <script src="../assets/theme.js?v=202612011"></script>
   <script
     defer
     src="../scripts/vibecafe-shim.js"
@@ -40,7 +40,7 @@
     "url": "https://prismself.vip/Tools/Self-Intro-Card",
     "name": "自我介绍卡",
     "description": "填写性别认同、代词与称呼偏好，选择配色和字体，添加文字与本地图片，生成自己的自我介绍卡。",
-    "inLanguage": "zh-CN",
+    "inLanguage": "zh-Hans",
     "publisher": {
       "@id": "https://prismself.vip/#organization"
     },
@@ -268,7 +268,7 @@
   </main>
   <noscript><p>请启用 JavaScript，以使用卡片预览与图片导出。</p></noscript>
   <script src="../assets/opencc.js?v=202611261"></script>
-  <script src="../assets/language.js?v=202611264"></script>
+  <script src="../assets/language.js?v=202612011"></script>
   <script>
     const t = (text) => (window.PrismSelfLanguage ? window.PrismSelfLanguage.translate(text) : text);
     const toSimp = (text) => (window.PrismSelfLanguage ? window.PrismSelfLanguage.toSimplified(text) : text);
@@ -462,7 +462,7 @@
             const families = [...new Set((await window.queryLocalFonts()).map((font) => font.family).filter(Boolean))];
             if (families.length) {
               localFontsNote = `已读取本机 ${families.length} 款字体`;
-              localFonts = families.sort((a, b) => fontLabel(a).localeCompare(fontLabel(b), window.PrismSelfLanguage?.isTraditional ? "zh-TW" : "zh-CN"));
+              localFonts = families.sort((a, b) => fontLabel(a).localeCompare(fontLabel(b), window.PrismSelfLanguage?.isTraditional ? "zh-Hant" : "zh-Hans"));
               return;
             }
             localFontsNote = "未获得读取字体列表的授权，下面列出本机检测到的常见字体，也可直接输入字体名称";

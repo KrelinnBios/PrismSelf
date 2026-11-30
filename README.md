@@ -17,7 +17,7 @@
 
 <p align="center">
   <a href="README.md">简体中文</a> ·
-  <a href="README.zh-TW.md">繁體中文</a>
+  <a href="README.zh-Hant.md">繁體中文</a>
 </p>
 
 ## 项目简介
@@ -45,9 +45,9 @@ PrismSelf 是围绕性别理论、心理概念与人际关系的中文知识库�
 
 ### 在线访问
 
-访问 <https://prismself.vip> 即可。
+访问 <https://prismself.vip> 即可。简体入口为 `/`，繁体入口为 `/zh-hant/`；繁体页面由 Cloudflare Worker 在边缘转换后直接返回，首屏就是繁体。
 
-全站页面默认跟随浏览器的中文语言偏好；未设置中文时显示简体。在首页手动切换后，全站会优先使用本机保存的选择。
+本地预览简体页面可用 `node .\scripts\static-server.mjs`；验证繁体路由用 `npx wrangler dev`。生产站点使用 Workers Static Assets，不需要构建步骤。
 
 ## 隐私与数据
 
