@@ -193,9 +193,9 @@ function transformTag(tag, sourcePath) {
 function rewriteHomeLanguageLink(open, inner, close) {
   const nextOpen = open
     .replace(/\shref\s*=\s*(["'])[^"']*\1/i, ' href="/"')
-    .replace(/\saria-label\s*=\s*(["'])[^"']*\1/i, ' aria-label="切换到简体中文"')
-    .replace(/\stitle\s*=\s*(["'])[^"']*\1/i, ' title="切换到简体中文"');
-  return `${nextOpen}<span class="header-link-mark" aria-hidden="true">🌐</span>简体${close}`;
+    .replace(/\saria-label\s*=\s*(["'])[^"']*\1/i, ' aria-label="當前為繁體中文，切換到簡體中文"')
+    .replace(/\stitle\s*=\s*(["'])[^"']*\1/i, ' title="當前為繁體中文，切換到簡體中文"');
+  return `${nextOpen}<span class="header-link-mark" aria-hidden="true">🌐</span>繁體${close}`;
 }
 
 function finalize(html, sourcePath, isTraditional) {

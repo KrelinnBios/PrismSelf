@@ -45,13 +45,14 @@ PrismSelf 是围绕性别理论、心理概念与人际关系的中文知识库�
 
 ### 在线访问
 
-访问 <https://prismself.vip> 即可。简体入口为 `/`，繁体入口为 `/zh-hant/`；繁体页面由 Cloudflare Worker 在边缘转换后直接返回，首屏就是繁体。
+访问 <https://prismself.vip> 即可。打开首页时，优先使用上次手动选择的语言，其次按浏览器语言顺序匹配简体或繁体，默认显示简体。繁体入口为 `/zh-hant/`，由 Cloudflare Worker 在边缘转换后直接返回。
 
 本地预览简体页面可用 `node .\scripts\static-server.mjs`；验证繁体路由用 `npx wrangler dev`。生产站点使用 Workers Static Assets，不需要构建步骤。
 
 ## 隐私与数据
 
 - 自评量表、关系工具和导出内容默认在浏览器本地处理。
+- 手动切换首页语言时，浏览器使用本地存储和 Cookie 记住选择。
 - 自我介绍卡中的在线字体只在主动选中时从 jsDelivr 下载所需字形，不会上传填写内容；读取本机字体列表需经浏览器授权，仅在本地使用。
 - 生产环境的页面会加载 VibeCafé 访问统计脚本，用于匿名统计页面浏览量：它在浏览器本地生成一个随机访客 ID（localStorage 键名以 `vc:telemetry:visitor:` 开头），并以不携带 Cookie 的请求上报 pageview 事件，不涉及量表、工具或导出内容的任何数据。浏览器启用“禁止跟踪”（DNT）或 Global Privacy Control（GPC）时不会收集和上报；本地预览环境不加载该脚本。详见 [THIRD-PARTY-NOTICES.md](./THIRD-PARTY-NOTICES.md)。
 - 本项目不要求注册账号，也不以知识库功能为目的收集访问者填写的个人结果。
