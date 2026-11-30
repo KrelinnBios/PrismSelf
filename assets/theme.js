@@ -106,32 +106,10 @@
     document.body.insertBefore(link, document.body.firstChild);
   }
 
-  // Language is a route choice, not an in-page toggle. The Worker serves
-  // /zh-hant/*; the homepage has its own header link, so only inner pages need
-  // this floating counterpart.
-  function installLanguageLink() {
-    if (document.getElementById('languageToggle') || document.querySelector('.prism-language-link')) return;
-    var path = String(window.location.pathname || '/');
-    var isTraditional = root.lang === 'zh-Hant';
-    var href = isTraditional
-      ? (path.replace(/^\/zh-hant\/?/, '/') || '/')
-      : ('/zh-hant' + (path === '/' ? '/' : path));
-    var label = isTraditional ? '简体' : '繁體';
-    var aria = isTraditional ? '切换到简体中文' : '切换到繁體中文';
-    var link = document.createElement('a');
-    link.className = 'prism-language-link';
-    link.href = href;
-    link.setAttribute('aria-label', aria);
-    link.title = aria;
-    link.innerHTML = '<span class="header-link-mark" aria-hidden="true">🌐</span>' + label;
-    document.body.insertBefore(link, document.body.firstChild);
-  }
-
   function build() {
     if (!document.body) return;
     installFloatingLayout();
     installBackHome();
-    installLanguageLink();
     try { syncThemeColor(current()); } catch (e) {}
     var btn = document.getElementById('themeToggle');
     if (!btn || btn.hasAttribute('data-theme-bound')) return;
