@@ -15,6 +15,7 @@ wrangler.jsonc
 .gitattributes
 docs/**
 scripts/**
+!scripts/vibecafe-shim.js
 AGENTS.md
 **/AGENTS.md
 README.md

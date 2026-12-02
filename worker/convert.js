@@ -172,7 +172,7 @@ function transformTag(tag, sourcePath) {
         const metaProperty = getAttribute(tag, 'property').toLowerCase();
         if (metaName === 'og:locale' || metaProperty === 'og:locale') {
           next = 'zh_TW';
-        } else if (isUrlMeta(match)) {
+        } else if (isUrlMeta(tag)) {
           next = localizeUrl(value) === value ? traditionalUrl(sourcePath) : localizeUrl(value);
         } else if (META_TEXT_KEYS.has(metaName) || META_TEXT_KEYS.has(metaProperty)) {
           next = convertText(value);
@@ -198,7 +198,7 @@ function rewriteHomeLanguageLink(open, inner, close) {
   return `${nextOpen}<span class="header-link-mark" aria-hidden="true">🌐</span>繁體${close}`;
 }
 
-function finalize(html, sourcePath, isTraditional) {
+function finalize(html, sourcePath, isTraditional, includeAlternates) {
   let result = html;
 
   result = result.replace(
@@ -217,7 +217,7 @@ function finalize(html, sourcePath, isTraditional) {
     );
   }
 
-  if (!/hreflang=["']zh-Hant["']/i.test(result)) {
+  if (includeAlternates && !/hreflang=["']zh-Hant["']/i.test(result)) {
     const alternates = [
       `  <link rel="alternate" hreflang="zh-Hans" href="${attr(simplifiedUrl(sourcePath))}">`,
       `  <link rel="alternate" hreflang="zh-Hant" href="${attr(traditionalUrl(sourcePath))}">`,
@@ -229,7 +229,7 @@ function finalize(html, sourcePath, isTraditional) {
   return result;
 }
 
-export function convertHtml(html, sourcePath, isTraditional) {
+export function convertHtml(html, sourcePath, isTraditional, includeAlternates = true) {
   let result = '';
   let index = 0;
 
@@ -271,5 +271,5 @@ export function convertHtml(html, sourcePath, isTraditional) {
     }
   }
 
-  return finalize(result, sourcePath, isTraditional);
+  return finalize(result, sourcePath, isTraditional, includeAlternates);
 }

@@ -1,205 +1,307 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://prismself.vip/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Analyses/Gender-Theory-Panorama</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Analyses/Gender-Theory-Panorama"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Analyses/Gender-Theory-Panorama"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Analyses/Gender-Theory-Panorama"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Analyses/Interpersonal-Attraction-Comparison</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Analyses/Interpersonal-Attraction-Comparison"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Analyses/Interpersonal-Attraction-Comparison"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Analyses/Interpersonal-Attraction-Comparison"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Analyses/Interpersonal-Conflict-Analysis</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Analyses/Interpersonal-Conflict-Analysis"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Analyses/Interpersonal-Conflict-Analysis"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Analyses/Interpersonal-Conflict-Analysis"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Analyses/LGBTQ-Comprehensive-Analysis</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Analyses/LGBTQ-Comprehensive-Analysis"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Analyses/LGBTQ-Comprehensive-Analysis"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Analyses/LGBTQ-Comprehensive-Analysis"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Analyses/Neutrality-Type-Analysis</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Analyses/Neutrality-Type-Analysis"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Analyses/Neutrality-Type-Analysis"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Analyses/Neutrality-Type-Analysis"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Analyses/Psychosexual-Concepts-Panorama</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Analyses/Psychosexual-Concepts-Panorama"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Analyses/Psychosexual-Concepts-Panorama"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Analyses/Psychosexual-Concepts-Panorama"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Bingos/Aro-Ace-Spectrum-Resonance</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Bingos/Aro-Ace-Spectrum-Resonance"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Bingos/Aro-Ace-Spectrum-Resonance"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Bingos/Aro-Ace-Spectrum-Resonance"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Bingos/Gender-Spectrum-Resonance</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Bingos/Gender-Spectrum-Resonance"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Bingos/Gender-Spectrum-Resonance"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Bingos/Gender-Spectrum-Resonance"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Bingos/Neurodiversity-Resonance</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Bingos/Neurodiversity-Resonance"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Bingos/Neurodiversity-Resonance"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Bingos/Neurodiversity-Resonance"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Glossaries/Philosophy-Glossary</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Glossaries/Philosophy-Glossary"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Glossaries/Philosophy-Glossary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Glossaries/Philosophy-Glossary"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Glossaries/Psychology-Glossary</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Glossaries/Psychology-Glossary"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Glossaries/Psychology-Glossary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Glossaries/Psychology-Glossary"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Glossaries/Sexology-Glossary</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Glossaries/Sexology-Glossary"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Glossaries/Sexology-Glossary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Glossaries/Sexology-Glossary"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Glossaries/Sociology-Glossary</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Glossaries/Sociology-Glossary"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Glossaries/Sociology-Glossary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Glossaries/Sociology-Glossary"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Glossaries/SOGIESC-Glossary</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Glossaries/SOGIESC-Glossary"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Glossaries/SOGIESC-Glossary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Glossaries/SOGIESC-Glossary"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Guides/Aromantic-Comprehensive-Guide</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Guides/Aromantic-Comprehensive-Guide"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Guides/Aromantic-Comprehensive-Guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Guides/Aromantic-Comprehensive-Guide"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Guides/Asexual-Comprehensive-Guide</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Guides/Asexual-Comprehensive-Guide"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Guides/Asexual-Comprehensive-Guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Guides/Asexual-Comprehensive-Guide"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Guides/BDSM-Comprehensive-Guide</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Guides/BDSM-Comprehensive-Guide"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Guides/BDSM-Comprehensive-Guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Guides/BDSM-Comprehensive-Guide"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Guides/Demisexual-Comprehensive-Guide</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Guides/Demisexual-Comprehensive-Guide"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Guides/Demisexual-Comprehensive-Guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Guides/Demisexual-Comprehensive-Guide"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Guides/Gender-Concepts-Comprehensive-Guide</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Guides/Gender-Concepts-Comprehensive-Guide"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Guides/Gender-Concepts-Comprehensive-Guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Guides/Gender-Concepts-Comprehensive-Guide"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Guides/Greysexual-Comprehensive-Guide</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Guides/Greysexual-Comprehensive-Guide"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Guides/Greysexual-Comprehensive-Guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Guides/Greysexual-Comprehensive-Guide"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Scales/Aromantic-Spectrum-Scale</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Scales/Aromantic-Spectrum-Scale"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Scales/Aromantic-Spectrum-Scale"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Scales/Aromantic-Spectrum-Scale"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Scales/Asexual-Spectrum-Scale</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Scales/Asexual-Spectrum-Scale"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Scales/Asexual-Spectrum-Scale"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Scales/Asexual-Spectrum-Scale"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Scales/Big-Five-Personality-Scale</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Scales/Big-Five-Personality-Scale"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Scales/Big-Five-Personality-Scale"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Scales/Big-Five-Personality-Scale"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Scales/Feminist-Leanings-Scale</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Scales/Feminist-Leanings-Scale"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Scales/Feminist-Leanings-Scale"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Scales/Feminist-Leanings-Scale"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Scales/Gender-Exploration-Scale</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Scales/Gender-Exploration-Scale"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Scales/Gender-Exploration-Scale"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Scales/Gender-Exploration-Scale"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Scales/Neurodiversity-Experience-Scale</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Scales/Neurodiversity-Experience-Scale"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Scales/Neurodiversity-Experience-Scale"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Scales/Neurodiversity-Experience-Scale"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Scales/Philosophical-Leanings-Scale</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Scales/Philosophical-Leanings-Scale"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Scales/Philosophical-Leanings-Scale"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Scales/Philosophical-Leanings-Scale"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Scales/Sexual-Orientation-Scale</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Scales/Sexual-Orientation-Scale"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Scales/Sexual-Orientation-Scale"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Scales/Sexual-Orientation-Scale"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Scales/Sexual-Preference-Scale</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Scales/Sexual-Preference-Scale"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Scales/Sexual-Preference-Scale"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Scales/Sexual-Preference-Scale"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Tools/Relationship-Needs-Menu</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Tools/Relationship-Needs-Menu"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Tools/Relationship-Needs-Menu"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Tools/Relationship-Needs-Menu"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Tools/Self-Intro-Card</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Tools/Self-Intro-Card"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Tools/Self-Intro-Card"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Tools/Self-Intro-Card"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Topics/A-Conversation-on-Asexuality</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Topics/A-Conversation-on-Asexuality"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Topics/A-Conversation-on-Asexuality"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Topics/A-Conversation-on-Asexuality"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://prismself.vip/Topics/Asexual-Community-Survey</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Topics/Asexual-Community-Survey"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Topics/Asexual-Community-Survey"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Topics/Asexual-Community-Survey"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
@@ -207,204 +309,306 @@
 
   <url>
     <loc>https://prismself.vip/zh-hant/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Analyses/Gender-Theory-Panorama</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Analyses/Gender-Theory-Panorama"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Analyses/Gender-Theory-Panorama"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Analyses/Gender-Theory-Panorama"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Analyses/Interpersonal-Attraction-Comparison</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Analyses/Interpersonal-Attraction-Comparison"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Analyses/Interpersonal-Attraction-Comparison"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Analyses/Interpersonal-Attraction-Comparison"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Analyses/Interpersonal-Conflict-Analysis</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Analyses/Interpersonal-Conflict-Analysis"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Analyses/Interpersonal-Conflict-Analysis"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Analyses/Interpersonal-Conflict-Analysis"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Analyses/LGBTQ-Comprehensive-Analysis</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Analyses/LGBTQ-Comprehensive-Analysis"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Analyses/LGBTQ-Comprehensive-Analysis"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Analyses/LGBTQ-Comprehensive-Analysis"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Analyses/Neutrality-Type-Analysis</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Analyses/Neutrality-Type-Analysis"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Analyses/Neutrality-Type-Analysis"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Analyses/Neutrality-Type-Analysis"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Analyses/Psychosexual-Concepts-Panorama</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Analyses/Psychosexual-Concepts-Panorama"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Analyses/Psychosexual-Concepts-Panorama"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Analyses/Psychosexual-Concepts-Panorama"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Bingos/Aro-Ace-Spectrum-Resonance</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Bingos/Aro-Ace-Spectrum-Resonance"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Bingos/Aro-Ace-Spectrum-Resonance"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Bingos/Aro-Ace-Spectrum-Resonance"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Bingos/Gender-Spectrum-Resonance</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Bingos/Gender-Spectrum-Resonance"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Bingos/Gender-Spectrum-Resonance"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Bingos/Gender-Spectrum-Resonance"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Bingos/Neurodiversity-Resonance</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Bingos/Neurodiversity-Resonance"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Bingos/Neurodiversity-Resonance"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Bingos/Neurodiversity-Resonance"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Glossaries/Philosophy-Glossary</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Glossaries/Philosophy-Glossary"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Glossaries/Philosophy-Glossary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Glossaries/Philosophy-Glossary"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Glossaries/Psychology-Glossary</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Glossaries/Psychology-Glossary"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Glossaries/Psychology-Glossary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Glossaries/Psychology-Glossary"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Glossaries/Sexology-Glossary</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Glossaries/Sexology-Glossary"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Glossaries/Sexology-Glossary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Glossaries/Sexology-Glossary"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Glossaries/Sociology-Glossary</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Glossaries/Sociology-Glossary"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Glossaries/Sociology-Glossary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Glossaries/Sociology-Glossary"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Glossaries/SOGIESC-Glossary</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Glossaries/SOGIESC-Glossary"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Glossaries/SOGIESC-Glossary"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Glossaries/SOGIESC-Glossary"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Guides/Aromantic-Comprehensive-Guide</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Guides/Aromantic-Comprehensive-Guide"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Guides/Aromantic-Comprehensive-Guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Guides/Aromantic-Comprehensive-Guide"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Guides/Asexual-Comprehensive-Guide</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Guides/Asexual-Comprehensive-Guide"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Guides/Asexual-Comprehensive-Guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Guides/Asexual-Comprehensive-Guide"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Guides/BDSM-Comprehensive-Guide</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Guides/BDSM-Comprehensive-Guide"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Guides/BDSM-Comprehensive-Guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Guides/BDSM-Comprehensive-Guide"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Guides/Demisexual-Comprehensive-Guide</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Guides/Demisexual-Comprehensive-Guide"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Guides/Demisexual-Comprehensive-Guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Guides/Demisexual-Comprehensive-Guide"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Guides/Gender-Concepts-Comprehensive-Guide</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Guides/Gender-Concepts-Comprehensive-Guide"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Guides/Gender-Concepts-Comprehensive-Guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Guides/Gender-Concepts-Comprehensive-Guide"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Guides/Greysexual-Comprehensive-Guide</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Guides/Greysexual-Comprehensive-Guide"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Guides/Greysexual-Comprehensive-Guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Guides/Greysexual-Comprehensive-Guide"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Scales/Aromantic-Spectrum-Scale</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Scales/Aromantic-Spectrum-Scale"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Scales/Aromantic-Spectrum-Scale"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Scales/Aromantic-Spectrum-Scale"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Scales/Asexual-Spectrum-Scale</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Scales/Asexual-Spectrum-Scale"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Scales/Asexual-Spectrum-Scale"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Scales/Asexual-Spectrum-Scale"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Scales/Big-Five-Personality-Scale</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Scales/Big-Five-Personality-Scale"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Scales/Big-Five-Personality-Scale"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Scales/Big-Five-Personality-Scale"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Scales/Feminist-Leanings-Scale</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Scales/Feminist-Leanings-Scale"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Scales/Feminist-Leanings-Scale"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Scales/Feminist-Leanings-Scale"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Scales/Gender-Exploration-Scale</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Scales/Gender-Exploration-Scale"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Scales/Gender-Exploration-Scale"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Scales/Gender-Exploration-Scale"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Scales/Neurodiversity-Experience-Scale</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Scales/Neurodiversity-Experience-Scale"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Scales/Neurodiversity-Experience-Scale"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Scales/Neurodiversity-Experience-Scale"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Scales/Philosophical-Leanings-Scale</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Scales/Philosophical-Leanings-Scale"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Scales/Philosophical-Leanings-Scale"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Scales/Philosophical-Leanings-Scale"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Scales/Sexual-Orientation-Scale</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Scales/Sexual-Orientation-Scale"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Scales/Sexual-Orientation-Scale"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Scales/Sexual-Orientation-Scale"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Scales/Sexual-Preference-Scale</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Scales/Sexual-Preference-Scale"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Scales/Sexual-Preference-Scale"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Scales/Sexual-Preference-Scale"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Tools/Relationship-Needs-Menu</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Tools/Relationship-Needs-Menu"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Tools/Relationship-Needs-Menu"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Tools/Relationship-Needs-Menu"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Tools/Self-Intro-Card</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Tools/Self-Intro-Card"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Tools/Self-Intro-Card"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Tools/Self-Intro-Card"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Topics/A-Conversation-on-Asexuality</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Topics/A-Conversation-on-Asexuality"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Topics/A-Conversation-on-Asexuality"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Topics/A-Conversation-on-Asexuality"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://prismself.vip/zh-hant/Topics/Asexual-Community-Survey</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://prismself.vip/Topics/Asexual-Community-Survey"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://prismself.vip/zh-hant/Topics/Asexual-Community-Survey"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismself.vip/Topics/Asexual-Community-Survey"/>
     <lastmod>2026-11-26</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>

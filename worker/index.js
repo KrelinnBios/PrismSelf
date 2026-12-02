@@ -101,13 +101,18 @@ export default {
 
     const initialPath = url.pathname.slice(ROUTE_PREFIX.length) || '/';
     const { response: source, sourcePath } = await fetchSource(env, request, url, initialPath);
-    if (request.method === 'HEAD') return headResponse(source);
-
     const contentType = source.headers.get('content-type') || '';
+    if (source.ok && sourcePath !== initialPath && HTML_CONTENT_TYPE.test(contentType)) {
+      const redirectUrl = new URL(url);
+      redirectUrl.pathname = `${ROUTE_PREFIX}${sourcePath}`;
+      return Response.redirect(redirectUrl, 308);
+    }
+
+    if (request.method === 'HEAD') return headResponse(source);
     if (!HTML_CONTENT_TYPE.test(contentType)) return source;
 
     const html = await source.text();
-    const converted = convertHtml(html, sourcePath, true);
+    const converted = convertHtml(html, sourcePath, true, source.ok && sourcePath !== '/404');
     const headers = new Headers(source.headers);
     headers.delete('content-length');
     headers.set('content-type', 'text/html; charset=utf-8');
