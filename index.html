@@ -982,6 +982,7 @@
     }
 
     .card-arrow {
+      --card-arrow-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'><path d='M5 12h14m-6-6 6 6-6 6'/></svg>");
       margin-left: auto;
       width: 28px;
       height: 28px;
@@ -992,9 +993,31 @@
       align-items: center;
       justify-content: center;
       color: var(--ink-soft);
-      font-size: 13px;
       transition: background 0.2s ease, color 0.2s ease;
       flex-shrink: 0;
+    }
+
+    .card-arrow.diagonal {
+      --card-arrow-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'><path d='M6 18 18 6m-9 0h9v9'/></svg>");
+    }
+
+    .card-arrow::before {
+      content: "";
+      width: 14px;
+      height: 14px;
+      background-color: currentColor;
+      -webkit-mask: var(--card-arrow-icon) center / contain no-repeat;
+      mask: var(--card-arrow-icon) center / contain no-repeat;
+    }
+
+    @media (forced-colors: active) {
+      .card-arrow {
+        --bg: Canvas;
+        --ink: CanvasText;
+        --ink-soft: CanvasText;
+        --border: CanvasText;
+        forced-color-adjust: none;
+      }
     }
 
     .whichme-card.resource .card-arrow {
@@ -1728,7 +1751,6 @@
       .card-arrow {
         width: 30px;
         height: 30px;
-        font-size: 13px;
       }
 
       .qr-dialog-grid {
@@ -2263,7 +2285,7 @@
         <span class="whichme-title">常用服务</span>
         <span class="whichme-desc">网络代理与 AI 服务</span>
       </span>
-      <span class="card-arrow" aria-hidden="true">↗</span>
+      <span class="card-arrow diagonal" aria-hidden="true"></span>
     </button>
   </div>
   <nav class="header-links" aria-label="站点链接与主题">
@@ -2348,7 +2370,7 @@
             <p class="card-title">LGBTQ+ 概念全景辨析表</p>
             <div class="card-meta">
               <span class="card-type">概念辨析</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2357,7 +2379,7 @@
             <p class="card-title">性别理论核心概念全景分析表</p>
             <div class="card-meta">
               <span class="card-type">概念全景</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2366,7 +2388,7 @@
             <p class="card-title">性心理核心概念全景分析表</p>
             <div class="card-meta">
               <span class="card-type">概念全景</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2375,7 +2397,7 @@
             <p class="card-title">人际吸引类型全景分析表</p>
             <div class="card-meta">
               <span class="card-type">类型比较</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2384,7 +2406,7 @@
             <p class="card-title">人际冲突概念全面分析表</p>
             <div class="card-meta">
               <span class="card-type">概念分析</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2393,7 +2415,7 @@
             <p class="card-title">中立类型全面分析表</p>
             <div class="card-meta">
               <span class="card-type">类型分析</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2413,7 +2435,7 @@
             <p class="card-title">无性恋全景指南</p>
             <div class="card-meta">
               <span class="card-type">专题指南</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2422,7 +2444,7 @@
             <p class="card-title">灰性恋全景指南</p>
             <div class="card-meta">
               <span class="card-type">专题指南</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2431,7 +2453,7 @@
             <p class="card-title">半性恋全景指南</p>
             <div class="card-meta">
               <span class="card-type">专题指南</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2440,7 +2462,7 @@
             <p class="card-title">无浪漫全景指南</p>
             <div class="card-meta">
               <span class="card-type">专题指南</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2449,7 +2471,7 @@
             <p class="card-title">性别概念全景指南</p>
             <div class="card-meta">
               <span class="card-type">专题指南</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2458,7 +2480,7 @@
             <p class="card-title">BDSM 全景指南</p>
             <div class="card-meta">
               <span class="card-type">专题指南</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2478,7 +2500,7 @@
             <p class="card-title">SOGIESC 术语表</p>
             <div class="card-meta">
               <span class="card-type">术语表</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2487,7 +2509,7 @@
             <p class="card-title">性学术语表</p>
             <div class="card-meta">
               <span class="card-type">术语表</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2496,7 +2518,7 @@
             <p class="card-title">心理学术语表</p>
             <div class="card-meta">
               <span class="card-type">术语表</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2505,7 +2527,7 @@
             <p class="card-title">社会学术语表</p>
             <div class="card-meta">
               <span class="card-type">术语表</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2514,7 +2536,7 @@
             <p class="card-title">哲学术语表</p>
             <div class="card-meta">
               <span class="card-type">术语表</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2534,7 +2556,7 @@
             <p class="card-title">无性恋社群现状与需求调查</p>
             <div class="card-meta">
               <span class="card-type">调查报告</span>
-              <div class="card-arrow">&rarr;</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2543,7 +2565,7 @@
             <p class="card-title">无性恋专题对谈</p>
             <div class="card-meta">
               <span class="card-type">专题对谈</span>
-              <div class="card-arrow">&rarr;</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2552,7 +2574,7 @@
             <span class="card-title">无性恋社群</span>
             <span class="card-meta">
               <span class="card-type">无性恋话题交流</span>
-              <span class="card-arrow" aria-hidden="true">↗</span>
+              <span class="card-arrow diagonal" aria-hidden="true"></span>
             </span>
           </button>
 
@@ -2561,7 +2583,7 @@
             <span class="card-title">黑桃 Spade A</span>
             <span class="card-meta">
               <span class="card-type">无性恋相关专题内容</span>
-              <span class="card-arrow" aria-hidden="true">↗</span>
+              <span class="card-arrow diagonal" aria-hidden="true"></span>
             </span>
           </button>
 
@@ -2570,7 +2592,7 @@
             <span class="card-title">谷语粱</span>
             <span class="card-meta">
               <span class="card-type">福瑞与美国兽展相关内容</span>
-              <span class="card-arrow" aria-hidden="true">↗</span>
+              <span class="card-arrow diagonal" aria-hidden="true"></span>
             </span>
           </button>
 
@@ -2590,7 +2612,7 @@
             <p class="card-title">无浪漫/无性恋谱系 · 共鸣刻度卡</p>
             <div class="card-meta">
               <span class="card-type">共鸣刻度</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2599,7 +2621,7 @@
             <p class="card-title">性别身份与认同谱系 · 共鸣刻度卡</p>
             <div class="card-meta">
               <span class="card-type">共鸣刻度</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2608,7 +2630,7 @@
             <p class="card-title">神经多样性 · 共鸣刻度卡</p>
             <div class="card-meta">
               <span class="card-type">共鸣刻度</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2628,7 +2650,7 @@
             <p class="card-title">性取向自评量表</p>
             <div class="card-meta">
               <span class="card-type">自评量表</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2637,7 +2659,7 @@
             <p class="card-title">无性恋谱系自评量表</p>
             <div class="card-meta">
               <span class="card-type">自评量表</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2646,7 +2668,7 @@
             <p class="card-title">无浪漫谱系自评量表</p>
             <div class="card-meta">
               <span class="card-type">自评量表</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2655,7 +2677,7 @@
             <p class="card-title">多元性别认同与探索自评量表</p>
             <div class="card-meta">
               <span class="card-type">自评量表</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2664,7 +2686,7 @@
             <p class="card-title">亲密互动与性偏好自评量表</p>
             <div class="card-meta">
               <span class="card-type">自评量表</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2673,14 +2695,14 @@
             <p class="card-title">神经多样性体验自评量表</p>
             <div class="card-meta">
               <span class="card-type">自评量表</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
           <a class="card rose" href="./Scales/Big-Five-Personality-Scale.html">
             <span class="card-tag tag-rose">人格心理</span>
             <p class="card-title">大五人格倾向自评量表</p>
-            <div class="card-meta"><span class="card-type">自评量表</span><div class="card-arrow">→</div></div>
+            <div class="card-meta"><span class="card-type">自评量表</span><span class="card-arrow" aria-hidden="true"></span></div>
           </a>
 
           <a class="card pride-feminist" href="./Scales/Feminist-Leanings-Scale.html">
@@ -2688,7 +2710,7 @@
             <p class="card-title">女权主义流派倾向自评量表</p>
             <div class="card-meta">
               <span class="card-type">自评量表</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2697,7 +2719,7 @@
             <p class="card-title">哲学流派倾向自评量表</p>
             <div class="card-meta">
               <span class="card-type">自评量表</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2707,7 +2729,7 @@
             <p class="card-title">Which Me</p>
             <div class="card-meta">
               <span class="card-type">换个角度认识自己</span>
-              <span class="card-arrow" aria-hidden="true">↗</span>
+              <span class="card-arrow diagonal" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2727,7 +2749,7 @@
             <p class="card-title">关系需求菜单</p>
             <div class="card-meta">
               <span class="card-type">互动对话工具</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
@@ -2736,7 +2758,7 @@
             <p class="card-title">自我介绍卡</p>
             <div class="card-meta">
               <span class="card-type">互动对话工具</span>
-              <div class="card-arrow">→</div>
+              <span class="card-arrow" aria-hidden="true"></span>
             </div>
           </a>
 
