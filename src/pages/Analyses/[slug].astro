@@ -1,0 +1,20 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import AnalysisPage from '@/components/content/AnalysisPage.astro';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('analyses');
+  return entries.map((entry) => ({
+    params: { slug: entry.data.slug },
+    props: { entry },
+  }));
+}
+
+interface Props {
+  entry: CollectionEntry<'analyses'>;
+}
+
+const { entry } = Astro.props;
+---
+
+<AnalysisPage entry={entry} locale="zh-Hans" />

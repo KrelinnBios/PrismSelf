@@ -1,0 +1,35 @@
+---
+interface Props {
+  id?: string;
+  title: string;
+  en?: string;
+  highlight?: boolean;
+  wide?: boolean;
+}
+
+const { id, title, en, highlight = false, wide = false } = Astro.props;
+const cardClass = [
+  'term-card',
+  highlight ? 'highlight' : '',
+  wide ? 'guide-card-wide' : '',
+]
+  .filter(Boolean)
+  .join(' ');
+---
+
+<div class={cardClass} id={id || undefined}>
+  <div class="term-corner"></div>
+  {
+    en ? (
+      <>
+        <span class="term-en">{en}</span>
+        <span class="term-zh">{title}</span>
+      </>
+    ) : (
+      <span class="term-en">{title}</span>
+    )
+  }
+  <div class="term-desc">
+    <slot />
+  </div>
+</div>

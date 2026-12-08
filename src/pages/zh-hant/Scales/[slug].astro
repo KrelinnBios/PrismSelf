@@ -1,0 +1,15 @@
+---
+import ScalePage from '@/components/interactive/ScalePage.astro';
+import type { ScaleSlug } from '@/features/scales/engines';
+import { SCALE_REGISTRY } from '@/features/scales/registry';
+
+export function getStaticPaths() {
+  return SCALE_REGISTRY.map((item) => ({
+    params: { slug: item.slug },
+  }));
+}
+
+const { slug } = Astro.params;
+---
+
+<ScalePage slug={slug as ScaleSlug} locale="zh-Hant" />

@@ -1,7 +1,7 @@
 # PrismSelf
 
 <p align="center">
-  <img src="icon/logo.svg" width="128" alt="PrismSelf logo">
+  <img src="public/icon/logo.svg" width="128" alt="PrismSelf logo">
 </p>
 
 <p align="center">
@@ -24,13 +24,16 @@
 
 PrismSelf 是围绕性别理论、心理概念与人际关系的中文知识库，提供概念分析、专题指南、术语索引、社群记录、共鸣刻度、自评量表和关系沟通工具。无需注册即可访问内容和使用工具。
 
+项目基于 Astro + React + TypeScript + Tailwind CSS 构建为纯静态站点，在构建期通过 OpenCC 与专业词表生成简体中文与繁体中文两套静态页面，并部署至 Cloudflare Workers Static Assets。
+
 ## 功能概览
 
-- 首页导航：提供站内搜索、分类筛选、最近更新与内容入口。
+- 首页导航：提供站内双语搜索、分类筛选、最近更新与内容入口。
 - 概念分析：梳理性别理论、心理概念、人际吸引与冲突等主题。
 - 专题指南：整理谱系身份、性别术语与关系议题等长篇内容。
-- 自评量表：在浏览器本地作答，生成用于自我梳理的结果说明。
-- 共鸣刻度：以宾果式条目记录谱系、性别与神经多样性体验。
+- 术语索引：收录哲学、心理学、SOGIESC、性学与社会学术语，支持检索、分类与关联词跳转。
+- 自评量表：在浏览器本地作答并计算多维得分，生成雷达图与结果说明卡片。
+- 共鸣刻度：以宾果式条目记录谱系、性别与神经多样性体验，支持结果图导出。
 - 关系工具：梳理亲密关系需求、沟通偏好与个人边界，制作可选配色与字体的自我介绍卡并导出图片。
 
 ## 界面预览
@@ -45,14 +48,34 @@ PrismSelf 是围绕性别理论、心理概念与人际关系的中文知识库�
 
 ### 在线访问
 
-访问 <https://prismself.vip> 即可。打开首页时，优先使用上次手动选择的语言，其次按浏览器语言顺序匹配简体或繁体，默认显示简体。繁体入口为 `/zh-hant/`，由 Cloudflare Worker 在边缘转换后直接返回。
+访问 <https://prismself.vip> 即可。打开页面时，优先使用上次手动选择的语言，其次按浏览器语言顺序匹配简体或繁体，默认显示简体。繁体页面统一位于 `/zh-hant/` 前缀下，在构建阶段静态生成后直接由静态资源边缘节点分发。
 
-本地预览简体页面可用 `node .\scripts\static-server.mjs`；验证繁体路由用 `npx wrangler dev`。生产站点使用 Workers Static Assets，不需要构建步骤。
+### 本地开发与构建
+
+需要 Node.js >= 22：
+
+```powershell
+npm install
+npm run dev          # 启动本地开发服务器
+npm run build        # 构建 ./dist 静态产物（含简繁 70 个页面与 sitemap.xml）
+npm run preview      # 本地预览构建产物
+npm run preview:cf   # 使用 wrangler dev 模拟 Cloudflare Static Assets 路由与缓存头
+```
+
+### 质量校验与测试
+
+```powershell
+npm run typecheck       # Astro + TypeScript 类型检查
+npm run lint            # Oxlint 静态检查
+npm run test:unit       # Vitest 单元测试（评分基线、简繁词表、内容完整性、存储兼容）
+npm run verify:content  # 校验 ./dist 构建产物、元信息、静态孤岛与客户端体积边界
+npm run test:e2e        # Playwright 端到端回归测试（桌面端 1280×800 + 移动端 390×844）
+```
 
 ## 隐私与数据
 
-- 自评量表、关系工具和导出内容默认在浏览器本地处理。
-- 手动切换首页语言时，浏览器使用本地存储和 Cookie 记住选择。
+- 自评量表、关系工具和导出内容默认在浏览器本地处理，不上传服务器。
+- 手动切换语言或主题时，浏览器使用本地存储和 Cookie 记住选择；量表作答进度与工具暂存仅保留在当前会话刷新范围或用户本地存储键中，兼容既有存储结构。
 - 自我介绍卡中的在线字体只在主动选中时从 jsDelivr 下载所需字形，不会上传填写内容；读取本机字体列表需经浏览器授权，仅在本地使用。
 - 生产环境的页面会加载 VibeCafé 访问统计脚本，用于匿名统计页面浏览量：它在浏览器本地生成一个随机访客 ID（localStorage 键名以 `vc:telemetry:visitor:` 开头），并以不携带 Cookie 的请求上报 pageview 事件，不涉及量表、工具或导出内容的任何数据。浏览器启用“禁止跟踪”（DNT）或 Global Privacy Control（GPC）时不会收集和上报；本地预览环境不加载该脚本。详见 [THIRD-PARTY-NOTICES.md](./THIRD-PARTY-NOTICES.md)。
 - 本项目不要求注册账号，也不以知识库功能为目的收集访问者填写的个人结果。

@@ -1,0 +1,129 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import '@/styles/categories/analyses.css';
+import ContentLayout from '@/layouts/ContentLayout.astro';
+import SupportCta from '@/components/shared/SupportCta.astro';
+import { AnalysisInteractive } from '@/components/content/AnalysisInteractive';
+import { convertHtmlToTraditional, deepLocalize, localizeText } from '@/i18n/opencc';
+import type { Locale } from '@/i18n/types';
+
+interface Props {
+  entry: CollectionEntry<'analyses'>;
+  locale: Locale;
+}
+
+const { entry, locale } = Astro.props;
+const { data } = entry;
+
+const locHtml = (html: string) => (locale === 'zh-Hant' ? convertHtmlToTraditional(html) : html);
+const locText = (text: string) => localizeText(text, locale);
+const localizedDetails = deepLocalize(data.details, locale);
+---
+
+<ContentLayout
+  locale={locale}
+  path={data.originalPath}
+  title={data.title}
+  description={data.description}
+  themeColor={data.themeColor}
+  structuredDataType="Article"
+  headline={data.title}
+  showSupport={false}
+>
+  {data.customCss && <style slot="head" set:html={data.customCss} />}
+
+  <div class="container">
+    <div class="header" set:html={locHtml(data.headerHtml)} />
+
+    <div class="controls" id="filterControls">
+      {
+        data.controls.map((btn, idx) => (
+          <button
+            type="button"
+            class={idx === 0 ? 'filter-btn active' : 'filter-btn'}
+            data-filter={btn.id}
+            aria-pressed={idx === 0 ? 'true' : 'false'}
+          >
+            {locText(btn.label)}
+          </button>
+        ))
+      }
+    </div>
+
+    <div class="table-wrapper">
+      <table id={data.tableId}>
+        <thead>
+          <tr>
+            {data.tableHeaders.map((h) => <th>{locText(h)}</th>)}
+          </tr>
+        </thead>
+        <tbody>
+          {
+            data.rows.map((row) => (
+              <tr
+                class={row.rowClass}
+                data-type={row.category}
+                data-key={row.id}
+                set:html={row.cellsHtml.map((cell) => locHtml(cell)).join('')}
+              />
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+
+    {
+      data.sectionOrder.map((block) => {
+        if (block === 'panels' && data.panels.length > 0) {
+          return (
+            <div class="panels">
+              {data.panels.map((p) => (
+                <div class="panel">
+                  <span class="panel-icon">{p.icon}</span>
+                  <h3>{locText(p.title)}</h3>
+                  <p set:html={locHtml(p.textHtml)} />
+                </div>
+              ))}
+            </div>
+          );
+        }
+        if (block === 'extra' && data.extraSectionsHtml.length > 0) {
+          return data.extraSectionsHtml.map((html) => <Fragment set:html={locHtml(html)} />);
+        }
+        if (block === 'disclaimer' && data.disclaimersHtml.length > 0) {
+          return data.disclaimersHtml.map((html) => <Fragment set:html={locHtml(html)} />);
+        }
+        if (block === 'references') {
+          return (
+            <div class="references" aria-labelledby="references-title">
+              <h2 id="references-title">{locText(data.references.title)}</h2>
+              {data.references.leadHtml && <p set:html={locHtml(data.references.leadHtml)} />}
+              <details>
+                <summary>
+                  {locText(
+                    data.references.summaryLabel || `查看文献（${data.references.itemsHtml.length} 条）`,
+                  )}
+                </summary>
+                <ol>
+                  {data.references.itemsHtml.map((item) => (
+                    <li id={item.id} set:html={locHtml(item.html)} />
+                  ))}
+                </ol>
+              </details>
+            </div>
+          );
+        }
+        return null;
+      })
+    }
+
+    <SupportCta locale={locale} variant="embedded" />
+  </div>
+
+  <AnalysisInteractive
+    client:load
+    tableId={data.tableId}
+    details={localizedDetails}
+    closeModalAria={locText('关闭弹窗')}
+  />
+</ContentLayout>

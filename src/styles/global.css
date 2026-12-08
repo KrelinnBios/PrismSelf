@@ -1,0 +1,1233 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+.theme-toggle {
+  position: fixed !important;
+  top: 18px !important;
+  right: 18px !important;
+  left: auto !important;
+  bottom: auto !important;
+  z-index: 1000 !important;
+  width: 44px !important;
+  height: 44px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: grid !important;
+  place-items: center !important;
+  border-radius: var(--prism-radius-pill) !important;
+  border: 0 !important;
+  background: #ffffff !important;
+  color: #1a2332 !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.14) !important;
+  cursor: pointer !important;
+  -webkit-appearance: none !important;
+  appearance: none !important;
+  font: inherit !important;
+  transition: transform 0.25s ease !important;
+}
+.theme-toggle:hover {
+  transform: scale(1.05) !important;
+  background: #ffffff !important;
+  color: #1a2332 !important;
+  border: 0 !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.14) !important;
+}
+
+:root[data-theme="dark"] .theme-toggle:hover {
+  background: #161d26 !important;
+  color: #e7edf3 !important;
+  border: 0 !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5) !important;
+}
+
+.theme-toggle:focus-visible {
+  outline: none !important;
+  border: 0 !important;
+  box-shadow: 0 0 0 3px rgba(47, 111, 115, 0.18), 0 2px 10px rgba(0, 0, 0, 0.14) !important;
+}
+
+.theme-toggle svg {
+  width: 22px !important;
+  height: 22px !important;
+  display: block !important;
+}
+
+.theme-toggle .icon-moon {
+  display: none !important;
+}
+
+:root[data-theme="dark"] .theme-toggle {
+  background: #161d26 !important;
+  color: #e7edf3 !important;
+  border: 0 !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5) !important;
+}
+
+:root[data-theme="dark"] .theme-toggle:focus-visible {
+  border: 0 !important;
+  box-shadow: 0 0 0 3px rgba(95, 208, 164, 0.18), 0 2px 10px rgba(0, 0, 0, 0.5) !important;
+}
+
+:root[data-theme="dark"] .theme-toggle .icon-sun {
+  display: none !important;
+}
+
+:root[data-theme="dark"] .theme-toggle .icon-moon {
+  display: block !important;
+}
+
+/* Shared round homepage navigation on all content pages. */
+.prism-back-home {
+  position: fixed !important;
+  top: calc(18px + env(safe-area-inset-top, 0px)) !important;
+  left: calc(18px + env(safe-area-inset-left, 0px)) !important;
+  right: auto !important;
+  bottom: auto !important;
+  z-index: 9999 !important;
+  width: 44px !important;
+  height: 44px !important;
+  min-width: 44px !important;
+  min-height: 44px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: grid !important;
+  place-items: center !important;
+  gap: 0 !important;
+  overflow: hidden !important;
+  border: 0 !important;
+  border-radius: var(--prism-radius-pill) !important;
+  background: #ffffff !important;
+  color: #1a2332 !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.14) !important;
+  text-decoration: none !important;
+  font-size: 0 !important;
+  line-height: 1 !important;
+  backdrop-filter: none !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.prism-back-home::before {
+  content: none !important;
+  display: none !important;
+}
+
+.prism-back-home svg {
+  display: block !important;
+  width: 22px !important;
+  height: 22px !important;
+}
+
+.prism-back-home:hover {
+  transform: scale(1.05) !important;
+  border: 0 !important;
+  background: #ffffff !important;
+  color: #1a2332 !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18) !important;
+}
+
+.prism-back-home:focus-visible {
+  border: 0 !important;
+  outline: none !important;
+  box-shadow: 0 0 0 3px var(--guide-control-ring, rgba(47, 111, 115, 0.18)), 0 2px 10px rgba(0, 0, 0, 0.14) !important;
+}
+
+:root[data-theme="dark"] .prism-back-home,
+:root[data-theme="dark"] .prism-back-home:hover {
+  border: 0 !important;
+  background: #161d26 !important;
+  color: #e7edf3 !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5) !important;
+}
+
+:root[data-theme="dark"] .prism-back-home:focus-visible {
+  border: 0 !important;
+  outline: none !important;
+  box-shadow: 0 0 0 3px var(--guide-control-ring, rgba(95, 208, 164, 0.18)), 0 2px 10px rgba(0, 0, 0, 0.5) !important;
+}
+
+.theme-toggle,
+.prism-back-home,
+.toc-toggle-btn {
+  --prism-floating-border: var(--scale-accent, var(--guide-control-border-strong, var(--analysis-accent, var(--bingo-accent, var(--teal, var(--primary-color, var(--text-color, var(--ink, var(--accent, #5b4de3)))))))));
+  border: 1px solid var(--prism-floating-border) !important;
+  background: var(--scale-surface, var(--paper, #ffffff)) !important;
+  color: var(--scale-ink, var(--ink, #1a2332)) !important;
+  box-shadow: 0 6px 18px rgba(11, 18, 32, 0.14) !important;
+  transform-box: border-box !important;
+  transform-origin: 50% 50% !important;
+  transition: box-shadow 0.2s ease, background 0.25s ease, color 0.25s ease, border-color 0.25s ease !important;
+}
+
+:root[data-theme="dark"] :is(.theme-toggle, .prism-back-home, .toc-toggle-btn) {
+  border: 1px solid var(--prism-floating-border) !important;
+  background: var(--scale-surface, var(--paper, #161d26)) !important;
+  color: var(--scale-ink, var(--ink, #e7edf3)) !important;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.34) !important;
+}
+
+.theme-toggle:hover,
+.prism-back-home:hover,
+.toc-toggle-btn:hover {
+  transform: none !important;
+}
+
+.theme-toggle:active,
+.prism-back-home:active,
+.toc-toggle-btn:active {
+  transform: none !important;
+}
+
+/* 内页公共按钮只变色，固定阴影以避免悬停时产生浮起感。 */
+body:not(.home-page) :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):is(:hover, :active):not(:focus-visible) {
+  box-shadow: 0 6px 18px rgba(11, 18, 32, 0.14) !important;
+}
+
+:root[data-theme="dark"] body:not(.home-page) :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):is(:hover, :active):not(:focus-visible) {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.34) !important;
+}
+
+.theme-toggle:focus-visible,
+.prism-back-home:focus-visible,
+.toc-toggle-btn:focus-visible {
+  border: 1px solid var(--prism-floating-border) !important;
+}
+
+:root[data-theme="dark"] :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):focus-visible {
+  border: 1px solid var(--prism-floating-border) !important;
+}
+
+:root[data-theme="light"] :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):hover {
+  border: 1px solid var(--prism-floating-border) !important;
+  background: var(--scale-ink, var(--ink, #1a2332)) !important;
+  color: var(--scale-surface, var(--paper, #f7f8fc)) !important;
+}
+
+:root[data-theme="dark"] :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):hover {
+  border: 1px solid var(--prism-floating-border) !important;
+  background: var(--scale-ink, var(--ink, #f7f8fc)) !important;
+  color: var(--scale-surface, var(--paper, #1a2332)) !important;
+}
+
+/* A pointer click leaves :hover active while the theme changes. Keep the
+ * toggle in the new theme's resting colours until the pointer moves away. */
+:root[data-theme="light"] .theme-toggle.is-hover-suppressed {
+  border: 1px solid var(--prism-floating-border) !important;
+  background: var(--scale-surface, var(--paper, #ffffff)) !important;
+  color: var(--scale-ink, var(--ink, #1a2332)) !important;
+}
+
+:root[data-theme="dark"] .theme-toggle.is-hover-suppressed {
+  border: 1px solid var(--prism-floating-border) !important;
+  background: var(--scale-surface, var(--paper, #161d26)) !important;
+  color: var(--scale-ink, var(--ink, #e7edf3)) !important;
+}
+
+:root.guide-links-purple #write .term-desc a,
+:root:has(meta[property="og:url"][content*="Asexual-Comprehensive-Guide.html"]) #write .term-desc a,
+:root:has(meta[property="og:url"][content*="Greysexual-Comprehensive-Guide.html"]) #write .term-desc a,
+:root:has(meta[property="og:url"][content*="Demisexual-Comprehensive-Guide.html"]) #write .term-desc a {
+  color: #5b4de3 !important;
+  text-decoration-color: rgba(91, 77, 227, 0.38) !important;
+}
+
+:root.guide-links-purple #write .term-desc a:hover,
+:root:has(meta[property="og:url"][content*="Asexual-Comprehensive-Guide.html"]) #write .term-desc a:hover,
+:root:has(meta[property="og:url"][content*="Greysexual-Comprehensive-Guide.html"]) #write .term-desc a:hover,
+:root:has(meta[property="og:url"][content*="Demisexual-Comprehensive-Guide.html"]) #write .term-desc a:hover {
+  color: #4338ca !important;
+  text-decoration-color: currentColor !important;
+}
+
+:root[data-theme="dark"].guide-links-purple #write .term-desc a,
+:root[data-theme="dark"]:has(meta[property="og:url"][content*="Asexual-Comprehensive-Guide.html"]) #write .term-desc a,
+:root[data-theme="dark"]:has(meta[property="og:url"][content*="Greysexual-Comprehensive-Guide.html"]) #write .term-desc a,
+:root[data-theme="dark"]:has(meta[property="og:url"][content*="Demisexual-Comprehensive-Guide.html"]) #write .term-desc a {
+  color: #a99bff !important;
+  text-decoration-color: rgba(169, 155, 255, 0.48) !important;
+}
+
+:root[data-theme="dark"].guide-links-purple #write .term-desc a:hover,
+:root[data-theme="dark"]:has(meta[property="og:url"][content*="Asexual-Comprehensive-Guide.html"]) #write .term-desc a:hover,
+:root[data-theme="dark"]:has(meta[property="og:url"][content*="Greysexual-Comprehensive-Guide.html"]) #write .term-desc a:hover,
+:root[data-theme="dark"]:has(meta[property="og:url"][content*="Demisexual-Comprehensive-Guide.html"]) #write .term-desc a:hover {
+  color: #c4b8ff !important;
+  text-decoration-color: currentColor !important;
+}
+
+:root.guide-links-green #write .term-desc a,
+:root:has(meta[property="og:url"][content*="Aromantic-Comprehensive-Guide.html"]) #write .term-desc a {
+  color: rgba(34, 139, 79, 0.95) !important;
+  text-decoration-color: rgba(34, 139, 79, 0.38) !important;
+}
+
+:root.guide-links-green #write .term-desc a:hover,
+:root:has(meta[property="og:url"][content*="Aromantic-Comprehensive-Guide.html"]) #write .term-desc a:hover {
+  color: rgba(22, 101, 52, 0.98) !important;
+  text-decoration-color: currentColor !important;
+}
+
+:root[data-theme="dark"].guide-links-green #write .term-desc a,
+:root[data-theme="dark"]:has(meta[property="og:url"][content*="Aromantic-Comprehensive-Guide.html"]) #write .term-desc a {
+  color: rgba(143, 214, 148, 0.96) !important;
+  text-decoration-color: rgba(143, 214, 148, 0.48) !important;
+}
+
+:root[data-theme="dark"].guide-links-green #write .term-desc a:hover,
+:root[data-theme="dark"]:has(meta[property="og:url"][content*="Aromantic-Comprehensive-Guide.html"]) #write .term-desc a:hover {
+  color: rgba(196, 241, 201, 0.98) !important;
+  text-decoration-color: currentColor !important;
+}
+
+@media (max-width: 620px) {
+  .theme-toggle,
+  .prism-back-home {
+    top: 12px !important;
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+    min-height: 44px !important;
+  }
+
+  .theme-toggle {
+    right: 12px !important;
+  }
+
+  .prism-back-home {
+    top: calc(12px + env(safe-area-inset-top, 0px)) !important;
+    left: calc(12px + env(safe-area-inset-left, 0px)) !important;
+    padding: 0 !important;
+  }
+
+}
+
+@media (max-width: 640px) {
+}
+
+/* 首页主题按钮沿用全站共享定位，仅保留主页工具栏需要的阴影。 */
+@media (max-width: 640px) {
+  body.home-page .theme-toggle {
+    box-shadow: 0 4px 14px rgba(11, 18, 32, 0.16) !important;
+  }
+
+  :root[data-theme="dark"] body.home-page .theme-toggle,
+  :root[data-theme="dark"] body.home-page .theme-toggle:is(:hover, :focus-visible) {
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4) !important;
+  }
+
+  :root[data-theme="light"] body.home-page .theme-toggle:is(:hover, :focus-visible) {
+    box-shadow: 0 4px 14px rgba(11, 18, 32, 0.16) !important;
+  }
+}
+
+/* Shared support prompt. It stays visually quiet and only reveals payment
+ * details after the visitor explicitly chooses to support the project. */
+:root {
+  --prism-support-page-primary: var(
+    --scale-accent,
+    var(
+      --guide-control-border-strong,
+      var(
+        --analysis-accent,
+        var(
+          --bingo-accent,
+          var(
+            --glossary-accent,
+            var(--teal, var(--primary-color, var(--text-color, var(--ink, var(--accent, #5b4de3)))))
+          )
+        )
+      )
+    )
+  );
+}
+
+:root[data-theme="dark"] {
+  --prism-support-page-primary: var(
+    --scale-accent,
+    var(
+      --guide-control-border-strong,
+      var(
+        --analysis-accent,
+        var(
+          --bingo-dk-accent,
+          var(
+            --glossary-accent,
+            var(--teal, var(--primary-color, var(--text-color, var(--ink, var(--accent, #7fd3c2)))))
+          )
+        )
+      )
+    )
+  );
+}
+
+.prism-support-cta {
+  --prism-support-primary: var(--prism-support-page-primary);
+  --prism-support-secondary: var(--scale-accent-2, var(--rust, var(--accent-2, var(--rose, var(--teal-dark, var(--prism-support-primary))))));
+  --prism-support-primary-ink: color-mix(in srgb, var(--prism-support-primary) 78%, var(--scale-ink, var(--ink, #1a2332)));
+  --prism-support-secondary-ink: color-mix(in srgb, var(--prism-support-secondary) 82%, var(--scale-ink, var(--ink, #1a2332)));
+  --prism-support-fallback-surface: var(--bg-color, #ffffff);
+  --prism-support-page-surface: var(
+    --analysis-surface,
+    var(
+      --scale-surface,
+      var(
+        --panel,
+        var(
+          --block-bg-color,
+          var(--cream, var(--paper, var(--bg-card, var(--bingo-cell-lv25, var(--prism-support-fallback-surface)))))
+        )
+      )
+    )
+  );
+  --prism-support-surface: color-mix(in srgb, var(--prism-support-primary) 8%, var(--prism-support-page-surface));
+  --prism-support-border: color-mix(in srgb, var(--prism-support-primary) 52%, transparent);
+  width: min(100% - 48px, 932px);
+  margin: 0 auto 48px;
+  padding: 22px 24px;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 18px;
+  box-sizing: border-box;
+  border: 1px solid var(--prism-support-border);
+  border-radius: 18px;
+  background: var(--prism-support-surface);
+  color: inherit;
+  box-shadow: 0 8px 28px rgba(11, 18, 32, 0.07);
+  font-family: var(--font-ui);
+  text-align: left;
+}
+
+.scale-result + .prism-support-cta--scale {
+  width: min(100%, 980px);
+  max-width: 980px;
+  margin: 32px auto 0;
+}
+
+.prism-support-cta--guide {
+  width: 100%;
+  max-width: 860px;
+  margin: 32px auto 0;
+}
+
+.prism-support-cta--embedded,
+.prism-support-cta--scale {
+  width: 100%;
+  max-width: none;
+  margin: 24px 0 0;
+  background: var(--prism-support-surface);
+  box-shadow: none !important;
+}
+
+.prism-support-cta--scale {
+  width: min(100%, 980px);
+  max-width: 980px;
+  margin: 32px auto 0;
+}
+
+.prism-support-cta--embedded {
+  padding: 18px 20px;
+  gap: 14px;
+  border-radius: 14px;
+}
+
+.prism-support-cta--embedded .prism-support-heart {
+  font-size: 27px;
+}
+
+#summary.summary-card + .prism-support-cta {
+  width: 100%;
+  margin: 24px 0 0;
+}
+
+.prism-support-heart {
+  color: var(--prism-support-border);
+  font: 400 30px/1 var(--font-ui);
+  opacity: 1;
+}
+
+.prism-support-content {
+  min-width: 0;
+}
+
+.prism-support-content strong {
+  display: block;
+  margin: 0 0 5px;
+  color: var(--prism-support-primary-ink) !important;
+  font-family: var(--font-ui) !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  line-height: 1.45 !important;
+}
+
+.prism-support-content p {
+  margin: 0 !important;
+  color: color-mix(in srgb, currentColor 72%, transparent) !important;
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  line-height: 1.7 !important;
+  text-indent: 0 !important;
+}
+
+:root[data-theme] body .prism-support-button {
+  min-width: 96px !important;
+  margin: 0 !important;
+  padding: 9px 16px !important;
+  border: 1px solid var(--prism-support-primary-ink) !important;
+  border-radius: var(--prism-radius-pill) !important;
+  background: transparent !important;
+  color: var(--prism-support-primary-ink) !important;
+  box-shadow: none !important;
+  cursor: pointer !important;
+  font: 600 13px/1.4 var(--font-ui) !important;
+  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease !important;
+}
+
+:root[data-theme] body .prism-support-button:hover {
+  background: var(--prism-support-primary-ink) !important;
+  color: var(--prism-support-surface) !important;
+  transform: none !important;
+}
+
+:root[data-theme] body .prism-support-button:focus-visible,
+.prism-support-close:focus-visible,
+.prism-support-code:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--prism-support-primary) 32%, transparent) !important;
+  outline-offset: 3px !important;
+}
+
+/* The support dialog mirrors the homepage popup on every page: fixed neutral
+ * surfaces and accents instead of the host page's themed card colors. */
+.prism-support-dialog {
+  --prism-support-primary: #2b7a62;
+  --prism-support-dialog-muted: #6b7f96;
+  --prism-support-dialog-note-border: rgba(0, 0, 0, 0.07);
+  width: min(88vw, 390px);
+  max-height: min(90vh, 720px);
+  margin: auto;
+  padding: 0;
+  overflow: auto;
+  box-sizing: border-box;
+  border: 1px solid var(--prism-support-dialog-note-border);
+  border-radius: 20px;
+  background: #ffffff;
+  color: #1a2332;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.24);
+  font-family: var(--font-ui) !important;
+  font-size: 15px !important;
+  line-height: 1.6 !important;
+}
+
+.prism-support-dialog::backdrop {
+  background: rgba(15, 20, 26, 0.58);
+  backdrop-filter: blur(4px);
+}
+
+.prism-support-dialog-inner {
+  position: relative;
+  padding: 22px;
+}
+
+.prism-support-dialog-header {
+  display: block;
+  margin-bottom: 16px;
+  padding-right: 44px;
+}
+
+.prism-support-dialog-header h2 {
+  margin: 0 0 6px !important;
+  color: inherit !important;
+  font-family: var(--font-reading) !important;
+  font-size: 18px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.02em !important;
+  line-height: 1.45 !important;
+}
+
+.prism-support-dialog-header p,
+.prism-support-instruction,
+.prism-support-note {
+  margin: 0 !important;
+  color: var(--prism-support-dialog-muted) !important;
+  font-size: 13.5px !important;
+  font-weight: 400 !important;
+  line-height: 1.7 !important;
+}
+
+:root[data-theme] body .prism-support-close {
+  position: absolute !important;
+  top: 16px !important;
+  right: 16px !important;
+  z-index: 2 !important;
+  flex: none !important;
+  width: 34px !important;
+  min-width: 34px !important;
+  height: 34px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: inline-grid !important;
+  place-items: center !important;
+  border: 1px solid color-mix(in srgb, currentColor 30%, transparent) !important;
+  border-radius: 10px !important;
+  background: transparent !important;
+  color: inherit !important;
+  box-shadow: none !important;
+  cursor: pointer !important;
+  font: 400 22px/1 var(--font-ui) !important;
+  font-size: 0 !important;
+  line-height: 0 !important;
+}
+
+:root[data-theme] body .prism-support-close svg {
+  display: block !important;
+  width: 18px !important;
+  height: 18px !important;
+}
+
+:root[data-theme] body .prism-support-close:hover {
+  border-color: color-mix(in srgb, currentColor 52%, transparent) !important;
+  background: color-mix(in srgb, currentColor 9%, transparent) !important;
+  transform: none !important;
+}
+
+.prism-support-code {
+  display: block;
+  width: min(100%, 260px);
+  margin: 0 auto 14px;
+  border-radius: 14px;
+}
+
+.prism-support-code img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+
+.prism-support-instruction {
+  margin-bottom: 10px !important;
+}
+
+.prism-support-note {
+  padding-top: 10px;
+  border-top: 1px solid var(--prism-support-dialog-note-border);
+}
+
+:root {
+  --prism-form-control-radius: 9px;
+  --prism-radius-action: 12px;
+  --prism-radius-disclosure: 12px;
+  --prism-radius-card: 16px;
+  --prism-radius-pill: 999px;
+}
+
+/* 全站文本输入统一为圆角矩形，首页搜索框单独保留胶囊形。 */
+:root body :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]):not([type="file"]):not([type="hidden"]):not([type="button"]):not([type="submit"]):not([type="reset"]), textarea) {
+  box-sizing: border-box !important;
+  border: 1px solid var(--search-border, rgba(61, 81, 102, 0.16)) !important;
+  border-radius: var(--prism-form-control-radius) !important;
+  background-color: var(--search-bg, #ffffff) !important;
+  color: var(--ink, #1a2332) !important;
+  padding: 12px 16px !important;
+  font-family: inherit !important;
+  font-size: 14px !important;
+  line-height: 1.2 !important;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+:root body textarea {
+  min-height: 7em;
+  border-radius: var(--prism-form-control-radius) !important;
+  resize: vertical;
+}
+
+:root body #cardSearch {
+  border-radius: var(--prism-radius-pill) !important;
+}
+
+:root body :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]):not([type="file"]):not([type="hidden"]):not([type="button"]):not([type="submit"]):not([type="reset"]), textarea)::placeholder {
+  color: var(--search-placeholder, #64788c) !important;
+  opacity: 1;
+}
+
+:root body :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]):not([type="file"]):not([type="hidden"]):not([type="button"]):not([type="submit"]):not([type="reset"]), textarea):focus {
+  border-color: var(--search-focus-border, rgba(61, 81, 102, 0.32)) !important;
+  box-shadow: 0 0 0 3px var(--search-focus-ring, rgba(61, 81, 102, 0.12)) !important;
+}
+
+:root[data-theme="dark"] body :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]):not([type="file"]):not([type="hidden"]):not([type="button"]):not([type="submit"]):not([type="reset"]), textarea) {
+  border-color: var(--search-border, var(--prism-input-border, rgba(180, 193, 206, 0.22))) !important;
+  background-color: var(--search-bg, var(--prism-input-bg, #161d26)) !important;
+  color: var(--ink, var(--prism-input-text, #e7edf3)) !important;
+}
+
+:root[data-theme="dark"] body :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]):not([type="file"]):not([type="hidden"]):not([type="button"]):not([type="submit"]):not([type="reset"]), textarea)::placeholder {
+  color: var(--search-placeholder, var(--prism-input-placeholder, #a3b1bf)) !important;
+}
+
+:root[data-theme="dark"] body :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]):not([type="file"]):not([type="hidden"]):not([type="button"]):not([type="submit"]):not([type="reset"]), textarea):focus {
+  border-color: var(--search-focus-border, var(--prism-input-focus-border, rgba(180, 193, 206, 0.42))) !important;
+  box-shadow: 0 0 0 3px var(--search-focus-ring, var(--prism-input-focus-ring, rgba(180, 193, 206, 0.14))) !important;
+}
+
+:root body input[type="search"]::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  margin: 0;
+  background-color: #737373;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m4 4 8 8m0-8-8 8' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m4 4 8 8m0-8-8 8' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
+  cursor: pointer;
+}
+
+:root body input[type="search"]::-webkit-search-cancel-button:hover {
+  background-color: #525252;
+}
+
+:root[data-theme="dark"] body input[type="search"]::-webkit-search-cancel-button {
+  background-color: #a3a3a3;
+}
+
+:root[data-theme="dark"] body input[type="search"]::-webkit-search-cancel-button:hover {
+  background-color: #d4d4d4;
+}
+
+@media (max-width: 640px) {
+  :root body :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]):not([type="file"]):not([type="hidden"]):not([type="button"]):not([type="submit"]):not([type="reset"]), textarea) {
+    padding-top: 12px !important;
+    padding-bottom: 12px !important;
+  }
+}
+
+/* 全站下拉框统一外观：去掉系统箭头，改用随文字颜色变化的细箭头；底色与边框仍由各分类样式决定。 */
+:root body select:not([multiple]):not([size]) {
+  -webkit-appearance: none !important;
+  appearance: none !important;
+  border-radius: var(--prism-form-control-radius) !important;
+  padding-right: 42px !important;
+  background-image:
+    linear-gradient(45deg, transparent 50%, color-mix(in srgb, currentColor 62%, transparent) 50%),
+    linear-gradient(135deg, color-mix(in srgb, currentColor 62%, transparent) 50%, transparent 50%) !important;
+  background-position: calc(100% - 22px) calc(50% + 2px), calc(100% - 16px) calc(50% + 2px) !important;
+  background-size: 6px 6px, 6px 6px !important;
+  background-repeat: no-repeat !important;
+  cursor: pointer;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+:root body select:not([multiple]):not([size]):hover:not(:disabled) {
+  border-color: color-mix(in srgb, #2f8f78 55%, transparent) !important;
+}
+
+:root[data-theme="dark"] select {
+  color-scheme: dark;
+}
+
+/* 手机端阅读提示：沿用支持弹窗外观，不设关闭按钮，只在底部放一个确认按钮。 */
+.prism-device-dialog .prism-support-dialog-header {
+  margin-bottom: 24px;
+  padding-right: 0;
+}
+
+/* 打开时焦点落在弹窗本身，按钮的焦点框只在键盘切换到它时出现。 */
+.prism-device-dialog:focus {
+  outline: none;
+}
+
+.prism-device-dialog .prism-support-dialog-header p {
+  font-size: 14px !important;
+}
+
+.prism-device-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+:root[data-theme] body .prism-device-confirm {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-width: 112px !important;
+  height: 42px !important;
+  margin: 0 !important;
+  padding: 0 20px !important;
+  border: 1px solid var(--prism-support-primary) !important;
+  border-radius: var(--prism-radius-pill) !important;
+  background: var(--prism-support-primary) !important;
+  color: #fff !important;
+  box-shadow: none !important;
+  cursor: pointer !important;
+  font: 600 14px/1 var(--font-ui) !important;
+}
+
+:root[data-theme] body .prism-device-confirm:hover {
+  background: color-mix(in srgb, var(--prism-support-primary) 86%, #000) !important;
+  transform: none !important;
+}
+
+:root[data-theme] body .prism-device-confirm:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--prism-support-primary) 32%, transparent) !important;
+  outline-offset: 3px !important;
+}
+
+:root[data-theme="dark"] body .prism-device-confirm {
+  color: #0f1a16 !important;
+}
+
+@media (max-width: 620px) {
+  :root[data-theme] body .prism-device-confirm {
+    width: 100% !important;
+  }
+}
+
+:root[data-theme="dark"] .prism-support-cta {
+  --prism-support-primary: var(--prism-support-page-primary);
+  --prism-support-primary-ink: color-mix(in srgb, var(--prism-support-primary) 38%, #e7edf3);
+  --prism-support-secondary-ink: color-mix(in srgb, var(--prism-support-secondary) 38%, #e7edf3);
+  --prism-support-fallback-surface: var(--bg-color, #161d26);
+  --prism-support-page-surface: var(
+    --analysis-surface,
+    var(
+      --scale-surface,
+      var(
+        --panel,
+        var(
+          --block-bg-color,
+          var(
+            --cream,
+            var(
+              --paper,
+              var(
+                --bg-card,
+                var(--bingo-dk-lv25-bg, var(--bg-color, #161d26))
+              )
+            )
+          )
+        )
+      )
+    )
+  );
+  --prism-support-border: color-mix(in srgb, var(--prism-support-primary) 58%, transparent);
+  border-color: var(--prism-support-border);
+  color: #d9e2ee;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.24);
+}
+
+:root[data-theme="dark"] .prism-support-content p {
+  color: #c5d0dc !important;
+}
+
+:root[data-theme="dark"] .prism-support-content strong {
+  color: var(--prism-support-primary-ink) !important;
+}
+
+:root[data-theme="dark"] .prism-support-dialog {
+  --prism-support-primary: #43b88c;
+  --prism-support-dialog-muted: #8a99a8;
+  --prism-support-dialog-note-border: rgba(255, 255, 255, 0.1);
+  background: #161d26;
+  color: #e7edf3;
+}
+
+@media (max-width: 620px) {
+  .prism-support-cta {
+    width: calc(100% - 32px);
+    margin-bottom: 32px;
+    padding: 18px;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 13px;
+    border-radius: 16px;
+  }
+
+  .scale-result + .prism-support-cta,
+  #summary.summary-card + .prism-support-cta {
+    width: 100%;
+  }
+
+  .prism-support-cta--guide,
+  .prism-support-cta--embedded,
+  .prism-support-cta--scale {
+    width: 100%;
+    margin: 20px 0 0;
+  }
+
+  :root[data-theme] body .prism-support-button {
+    grid-column: 1 / -1;
+    width: 100% !important;
+    min-height: 42px !important;
+  }
+
+  .prism-support-dialog {
+    width: calc(100vw - 28px);
+  }
+
+  .prism-support-dialog-inner {
+    padding: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .theme-toggle,
+  .prism-back-home,
+  .toc-toggle-btn {
+    transition: none !important;
+  }
+
+  .theme-toggle:hover,
+  .prism-back-home:hover,
+  .toc-toggle-btn:hover,
+  .theme-toggle:active,
+  .prism-back-home:active,
+  .toc-toggle-btn:active {
+    transform: none !important;
+  }
+}
+
+@media (max-width: 1200px) {
+  body.scale-page .global-progress {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 9998 !important;
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-rows: 44px !important;
+    column-gap: 7px !important;
+    row-gap: 0 !important;
+    align-items: center !important;
+    min-height: calc(60px + env(safe-area-inset-top, 0px)) !important;
+    margin: 0 -14px 18px !important;
+    padding: calc(8px + env(safe-area-inset-top, 0px)) 12px 8px !important;
+    overflow: hidden !important;
+    border-radius: 0 0 var(--prism-radius-card) var(--prism-radius-card) !important;
+    background: var(--scale-surface, #ffffff) !important;
+    box-shadow: none !important;
+  }
+
+  body.scale-page.scale-result-visible .global-progress {
+    position: sticky !important;
+    top: 0 !important;
+  }
+
+  body.scale-page .global-progress .progress {
+    grid-column: 1;
+    grid-row: 1;
+    align-self: center;
+    justify-self: stretch;
+    margin: 0 !important;
+    padding: 0 4px !important;
+    color: var(--scale-muted, #64748b) !important;
+    font-size: 0.9rem !important;
+    font-weight: 500 !important;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.2 !important;
+    text-align: center !important;
+  }
+
+  body.scale-page .global-progress .progress-bar {
+    position: absolute !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 4px !important;
+    margin: 0 !important;
+    border-radius: 0 !important;
+    background: color-mix(in srgb, var(--scale-accent) 14%, var(--scale-surface, #ffffff)) !important;
+  }
+
+  body.scale-page .global-progress .progress-bar-fill {
+    height: 4px !important;
+    border-radius: 0 999px 999px 0 !important;
+  }
+
+  body.scale-page .global-progress .theme-toggle {
+    position: static !important;
+    inset: auto !important;
+    display: grid !important;
+    place-items: center !important;
+    align-self: center !important;
+    flex: 0 0 44px !important;
+    width: 44px !important;
+    min-width: 44px !important;
+    max-width: 44px !important;
+    height: 44px !important;
+    min-height: 44px !important;
+    max-height: 44px !important;
+    aspect-ratio: 1 / 1 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+    border-radius: 50% !important;
+    box-shadow: none !important;
+  }
+
+  body.scale-page .global-progress .theme-toggle {
+    grid-column: 2;
+    grid-row: 1;
+  }
+}
+
+@media (min-width: 651px) and (max-width: 1200px) {
+  body.scale-page .global-progress {
+    min-height: calc(64px + env(safe-area-inset-top, 0px)) !important;
+    margin: 0 0 24px !important;
+    padding:
+      calc(10px + env(safe-area-inset-top, 0px))
+      max(14px, env(safe-area-inset-right, 0px))
+      10px
+      max(14px, env(safe-area-inset-left, 0px)) !important;
+    border-radius: 0 0 var(--prism-radius-card) var(--prism-radius-card) !important;
+  }
+
+  body.scale-page .global-progress .progress {
+    font-size: 0.95rem !important;
+  }
+}
+
+@media (min-width: 1201px) {
+  body.scale-page .global-progress {
+    padding-right: 72px !important;
+    padding-left: 72px !important;
+  }
+}
+
+/* Dialog close buttons share the support dialog close control. */
+:root[data-theme] body .modal-close,
+:root[data-theme] body .qr-dialog-close {
+  position: absolute !important;
+  top: 16px !important;
+  right: 16px !important;
+  z-index: 2 !important;
+  flex: none !important;
+  width: 34px !important;
+  min-width: 34px !important;
+  height: 34px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: inline-grid !important;
+  place-items: center !important;
+  border: 1px solid color-mix(in srgb, currentColor 30%, transparent) !important;
+  border-radius: 10px !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  cursor: pointer !important;
+  font: 400 22px/1 var(--font-ui) !important;
+  font-size: 0 !important;
+  line-height: 0 !important;
+  transform: none !important;
+  transform-origin: 50% 50% !important;
+  transition: color 0.16s ease, border-color 0.16s ease, background 0.16s ease !important;
+}
+
+:root[data-theme] body .modal-close svg,
+:root[data-theme] body .qr-dialog-close svg {
+  display: block !important;
+  width: 18px !important;
+  height: 18px !important;
+}
+
+:root[data-theme] body .modal-close:hover,
+:root[data-theme] body .modal-close:active,
+:root[data-theme] body .qr-dialog-close:hover,
+:root[data-theme] body .qr-dialog-close:active {
+  border-color: color-mix(in srgb, currentColor 52%, transparent) !important;
+  background: color-mix(in srgb, currentColor 9%, transparent) !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+:root[data-theme="light"] body .modal-close,
+:root[data-theme="light"] body .qr-dialog-close {
+  color: #526176 !important;
+}
+
+:root[data-theme="dark"] body .modal-close,
+:root[data-theme="dark"] body .qr-dialog-close {
+  color: #c4cedb !important;
+}
+
+/* Shared themed scrollbars. */
+:root {
+  --prism-scrollbar-source: var(
+    --scale-accent,
+    var(
+      --guide-control-border-strong,
+      var(
+        --analysis-accent,
+        var(
+          --bingo-accent,
+          var(
+            --glossary-accent,
+            var(--teal, var(--primary-color, var(--accent, #2f6f73)))
+          )
+        )
+      )
+    )
+  );
+  --prism-scrollbar-thumb: color-mix(in srgb, var(--prism-scrollbar-source) 38%, white);
+  --prism-scrollbar-thumb-hover: var(--prism-scrollbar-source);
+  --prism-accent-solid: var(--prism-scrollbar-source);
+  --prism-link: color-mix(in srgb, var(--prism-accent-solid) 48%, #9aa8b8);
+  --prism-link-hover: color-mix(in srgb, var(--prism-accent-solid) 92%, #000);
+}
+
+:root[data-theme="dark"] {
+  --prism-scrollbar-source: var(
+    --scale-accent,
+    var(
+      --guide-control-border-strong,
+      var(
+        --analysis-accent,
+        var(
+          --bingo-dk-accent,
+          var(
+            --glossary-accent,
+            var(--teal, var(--primary-color, var(--accent, #5fd0a4)))
+          )
+        )
+      )
+    )
+  );
+  --prism-accent-solid: var(--prism-scrollbar-source);
+  --prism-link: color-mix(in srgb, var(--prism-accent-solid) 54%, #64748b);
+  --prism-link-hover: color-mix(in srgb, var(--prism-accent-solid) 82%, white);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--prism-scrollbar-thumb) transparent;
+}
+
+@supports selector(::-webkit-scrollbar) {
+  * {
+    scrollbar-width: auto;
+    scrollbar-color: auto;
+  }
+}
+
+*::-webkit-scrollbar {
+  width: 6px !important;
+  height: 6px !important;
+  background: transparent !important;
+}
+
+*::-webkit-scrollbar-track,
+*::-webkit-scrollbar-corner {
+  background: transparent !important;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: var(--prism-scrollbar-thumb) !important;
+  border-radius: 999px !important;
+}
+
+*::-webkit-scrollbar-button {
+  display: none !important;
+}
+
+*::-webkit-scrollbar-thumb:hover,
+*::-webkit-scrollbar-thumb:active {
+  background: var(--prism-scrollbar-thumb-hover) !important;
+}
+
+/* 移动端滚动条仅在滑动时显现 */
+@media (hover: none), (pointer: coarse) {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: transparent transparent;
+  }
+
+  @supports selector(::-webkit-scrollbar) {
+    * {
+      scrollbar-width: auto;
+      scrollbar-color: auto;
+    }
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background: transparent !important;
+    transition: background 0.25s ease;
+  }
+
+  html.is-scrolling *::-webkit-scrollbar-thumb {
+    background: var(--prism-scrollbar-thumb) !important;
+  }
+
+  html.is-scrolling * {
+    scrollbar-color: var(--prism-scrollbar-thumb) transparent;
+  }
+}
+
+html.prism-overlay-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html.prism-overlay-scrollbar::-webkit-scrollbar {
+  width: 0 !important;
+  height: 0 !important;
+  display: none !important;
+}
+
+/* 拖动自绘滚动条时关闭平滑滚动，让页面位置直接跟随鼠标，避免阻尼和跳变。 */
+html.prism-overlay-scrollbar.is-scrollbar-dragging {
+  scroll-behavior: auto !important;
+}
+
+.prism-overlay-thumb {
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 900;
+  width: 6px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: var(--prism-scrollbar-thumb);
+  touch-action: none;
+}
+
+.prism-overlay-thumb:hover,
+.prism-overlay-thumb:active,
+.prism-overlay-thumb.is-dragging {
+  background: var(--prism-scrollbar-thumb-hover);
+}
+
+.prism-overlay-thumb:focus {
+  outline: none;
+}
+
+.prism-overlay-thumb:focus-visible {
+  outline: 2px solid var(--prism-scrollbar-thumb-hover);
+  outline-offset: 1px;
+}
+
+.prism-overlay-thumb[hidden] {
+  display: none !important;
+}
+
+@media print {
+  .prism-overlay-thumb {
+    display: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  html.prism-overlay-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: CanvasText Canvas;
+  }
+
+  html.prism-overlay-scrollbar::-webkit-scrollbar {
+    display: block !important;
+    width: 6px !important;
+    height: 6px !important;
+  }
+
+  .prism-overlay-thumb {
+    display: none !important;
+  }
+}

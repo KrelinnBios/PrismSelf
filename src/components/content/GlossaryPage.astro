@@ -1,0 +1,205 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import '@/styles/categories/glossaries.css';
+import ContentLayout from '@/layouts/ContentLayout.astro';
+import SupportCta from '@/components/shared/SupportCta.astro';
+import {
+  GlossaryBrowser,
+  type GlossaryBrowserLabels,
+  type GlossaryTermItem,
+} from '@/features/glossaries/components/GlossaryBrowser';
+import {
+  buildBilingualSearchText,
+  convertHtmlToTraditional,
+  localizeText,
+} from '@/i18n/opencc';
+import type { Locale } from '@/i18n/types';
+
+interface Props {
+  entry: CollectionEntry<'glossaries'>;
+  locale: Locale;
+}
+
+const { entry, locale } = Astro.props;
+const { data } = entry;
+
+const locText = (text: string) => localizeText(text, locale);
+const locHtml = (html: string) => (locale === 'zh-Hant' ? convertHtmlToTraditional(html) : html);
+
+const categories = data.categories.map((c) => ({
+  key: c.key,
+  name: locText(c.name),
+  intro: locText(c.intro),
+}));
+const catNameByKey = Object.fromEntries(categories.map((c) => [c.key, c.name]));
+
+const splitAliases = (val: string) =>
+  String(val || '')
+    .split(/[、，,;/]/)
+    .map((part) => part.trim())
+    .filter(Boolean);
+
+const preparedTerms: GlossaryTermItem[] = data.terms.map((t) => {
+  const seen = new Set<string>();
+  const aliasesList = splitAliases(t.aliases)
+    .filter((item) => {
+      const k = item.toLowerCase();
+      if (!k || k === t.zh.toLowerCase() || k === t.en.toLowerCase() || seen.has(k)) {
+        return false;
+      }
+      seen.add(k);
+      return true;
+    })
+    .map(locText);
+
+  const tagKey = t.cardTag || t.cat;
+  const tagName = locText(t.tag || '') || catNameByKey[tagKey] || catNameByKey[t.cat] || locText('术语');
+  const zh = locText(t.zh);
+  const desc = locText(t.desc);
+  const note = locText(t.note);
+
+  return {
+    id: t.id,
+    zh,
+    en: t.en,
+    aliases: locText(t.aliases),
+    aliasesList,
+    cat: t.cat,
+    cardTag: t.cardTag,
+    tagName,
+    desc,
+    note,
+    related: t.related,
+    searchZh: buildBilingualSearchText(t.zh),
+    searchEn: t.en.toLowerCase().trim(),
+    searchAliases: aliasesList.map((a) => buildBilingualSearchText(a)),
+    searchBody: buildBilingualSearchText(t.desc, t.note),
+    searchAll: buildBilingualSearchText(t.zh, t.en, t.aliases, t.desc, t.note),
+  };
+});
+
+const labels: GlossaryBrowserLabels = {
+  allFilter: locText('全部'),
+  searchPlaceholder: locText(data.searchPlaceholder),
+  searchAria: locText('搜索术语'),
+  clearSearchAria: locText('清空搜索'),
+  filtersAria: locText('分类筛选'),
+  sectionTitle: locText('术语检索'),
+  resultsUnit: locText('个结果'),
+  emptyState: locText('没有找到匹配的术语。可以换一个关键词，或切回“全部”。'),
+  aliasesPrefix: locText('别名/又译/近译：'),
+  relatedPrefix: locText('关联术语：'),
+};
+const pageCss = [
+  data.customCss || '',
+  `
+    .term-anchor-link {
+      color: inherit;
+      text-decoration: none;
+    }
+    .term-anchor-link:hover {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .term-card--highlighted {
+      border-color: var(--teal, #2f6f73);
+      box-shadow: 0 0 0 3px color-mix(in srgb, var(--teal, #2f6f73) 22%, transparent);
+    }
+    .term-related {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--line, rgba(24, 33, 47, 0.12));
+      font-size: 0.82rem;
+    }
+    .term-related-label {
+      color: var(--ink-soft, #64748b);
+    }
+    .term-related-link {
+      padding: 2px 8px;
+      border: 1px solid var(--line, rgba(24, 33, 47, 0.14));
+      border-radius: 999px;
+      background: transparent;
+      color: var(--teal, #2f6f73);
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+    .term-related-link:hover {
+      background: color-mix(in srgb, var(--teal, #2f6f73) 10%, transparent);
+    }
+    :root[data-theme="dark"] .term-related-link {
+      color: #5fd0a4;
+    }
+  `,
+]
+  .filter(Boolean)
+  .join('\n');
+---
+
+<ContentLayout
+  locale={locale}
+  path={data.originalPath}
+  title={data.title}
+  description={data.description}
+  themeColor={data.themeColor}
+  structuredDataType="DefinedTermSet"
+  headline={data.title}
+  showSupport={false}
+  pageCss={pageCss}
+>
+  <header>
+    <div class="hero">
+      <div>
+        <p class="eyebrow">{data.eyebrow}</p>
+        <h1>{locText(data.title)}</h1>
+        <p class="lede">{locText(data.lede)}</p>
+      </div>
+      <aside class="summary-panel" aria-label={locText('术语表摘要')}>
+        <p>{locText(data.summaryText)}</p>
+        <div class="stats">
+          <div class="stat">
+            <b id="termCount">{preparedTerms.length}</b>
+            <span>{locText('收录术语')}</span>
+          </div>
+          <div class="stat">
+            <b>{categories.length}</b>
+            <span>{locText('筛选分类')}</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <main>
+    <section id="glossary" aria-labelledby="glossary-title">
+      <p class="notice">{locText(data.noticeText)}</p>
+      <GlossaryBrowser
+        client:load
+        categories={categories}
+        terms={preparedTerms}
+        labels={labels}
+      />
+    </section>
+
+    <section class="appendix" id="usage" aria-label={locText('使用提醒与延伸阅读')}>
+      <div class="section-panel">
+        <h2>{locText(data.usageTitle)}</h2>
+        <ul>
+          {data.usageTipsHtml.map((tip) => <li set:html={locHtml(tip)} />)}
+        </ul>
+      </div>
+
+      <div class="section-panel" id="sources">
+        <h2>{locText(data.sourcesTitle)}</h2>
+        <ol class="source-list">
+          {data.sourcesHtml.map((src) => <li set:html={locHtml(src)} />)}
+        </ol>
+      </div>
+    </section>
+
+    <SupportCta locale={locale} variant="embedded" />
+  </main>
+</ContentLayout>

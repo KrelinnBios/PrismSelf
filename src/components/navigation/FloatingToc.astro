@@ -1,0 +1,200 @@
+---
+import { localizeText } from '@/i18n/opencc';
+import type { Locale } from '@/i18n/types';
+
+interface TocItem {
+  id: string;
+  title: string;
+}
+
+interface Props {
+  sections: TocItem[];
+  locale: Locale;
+  isBdsm?: boolean;
+}
+
+const { sections, locale, isBdsm = false } = Astro.props;
+const openLabel = localizeText(isBdsm ? '打开目录导航' : '打开目录', locale);
+const panelAria = localizeText('章节目录', locale);
+const headingText = localizeText('目录', locale);
+const closeLabel = localizeText('关闭目录', locale);
+---
+
+<div class="floating-toc">
+  <button
+    type="button"
+    class="toc-toggle-btn"
+    aria-label={openLabel}
+    aria-controls="guideTocPanel"
+    aria-expanded="false"
+  >
+    ≡
+  </button>
+  <div
+    class="toc-panel"
+    id="guideTocPanel"
+    role="dialog"
+    aria-label={panelAria}
+    aria-hidden="true"
+  >
+    <div class="toc-panel-header">
+      <span>{headingText}</span>
+      {
+        isBdsm && (
+          <span
+            class="toc-close-icon"
+            id="closeTocBtn"
+            role="button"
+            tabindex="0"
+            aria-label={closeLabel}
+          >
+            ✕
+          </span>
+        )
+      }
+    </div>
+    <ul class="toc-list">
+      {
+        sections.map((sec, idx) => (
+          <li>
+            <a href={sec.id ? `#${sec.id}` : '#'}>
+              <span class="toc-index">{idx + 1}</span>
+              <span class="toc-title">{localizeText(sec.title, locale)}</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</div>
+
+<script>
+  (() => {
+    const floating = document.querySelector('.floating-toc');
+    if (!floating) return;
+    const btn = floating.querySelector('.toc-toggle-btn') as HTMLButtonElement | null;
+    const panel = floating.querySelector('#guideTocPanel') as HTMLElement | null;
+    const closeBtn = floating.querySelector('#closeTocBtn') as HTMLElement | null;
+    const tocLinks = Array.from(floating.querySelectorAll('.toc-list a')) as HTMLAnchorElement[];
+    if (!btn || !panel) return;
+
+    const isOpen = () => panel.classList.contains('open');
+    const open = () => {
+      panel.classList.add('open');
+      panel.setAttribute('aria-hidden', 'false');
+      btn.setAttribute('aria-expanded', 'true');
+      const target =
+        (panel.querySelector('a[aria-current="true"]') as HTMLElement | null) ||
+        (panel.querySelector('a') as HTMLElement | null);
+      target?.focus({ preventScroll: true });
+    };
+    const close = (restoreFocus = false) => {
+      panel.classList.remove('open');
+      panel.setAttribute('aria-hidden', 'true');
+      btn.setAttribute('aria-expanded', 'false');
+      if (restoreFocus) btn.focus();
+    };
+
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (isOpen()) close(false);
+      else open();
+    });
+
+    closeBtn?.addEventListener('click', () => close(true));
+    closeBtn?.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        close(true);
+      }
+    });
+
+    panel.addEventListener('click', (e) => {
+      if ((e.target as Element)?.closest?.('a')) close(false);
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && isOpen()) {
+        close(panel.contains(document.activeElement));
+      }
+    });
+    document.addEventListener('click', (e) => {
+      if (!isOpen()) return;
+      const t = e.target as Node;
+      if (t !== btn && !panel.contains(t)) close(false);
+    });
+    panel.addEventListener('focusout', (e) => {
+      const next = (e as FocusEvent).relatedTarget as Node | null;
+      if (isOpen() && next && !panel.contains(next) && next !== btn) close(false);
+    });
+
+    // Track active section in viewport
+    const sectionEls = Array.from(document.querySelectorAll('.main-content .category-section'));
+    const setCurrent = (id: string) => {
+      tocLinks.forEach((a) => a.setAttribute('aria-current', a.getAttribute('href') === `#${id}` ? 'true' : 'false'));
+    };
+
+    if ('IntersectionObserver' in window && sectionEls.length > 0) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          const visible = entries
+            .filter((e) => e.isIntersecting)
+            .sort((a, b) => (a.boundingClientRect.top > b.boundingClientRect.top ? 1 : -1))[0];
+          if (visible?.target?.id) setCurrent(visible.target.id);
+        },
+        { root: null, rootMargin: '-20% 0px -70% 0px', threshold: 0.01 },
+      );
+      sectionEls.forEach((s) => {
+        if (s.id) observer.observe(s);
+      });
+    }
+
+    const initialId = window.location.hash
+      ? decodeURIComponent(window.location.hash.slice(1))
+      : sectionEls[0]?.id;
+    if (initialId) setCurrent(initialId);
+
+    // Enable mouse drag scrolling for overflowing wide tables
+    document.querySelectorAll('.table-figure').forEach((box) => {
+      const el = box as HTMLElement;
+      if (el.scrollWidth <= el.clientWidth) return;
+      el.classList.add('guide-drag-scroll');
+      let pending = false;
+      let dragging = false;
+      let startX = 0;
+      let startScroll = 0;
+      let pointerId: number | null = null;
+      const endDrag = () => {
+        if (!pending && !dragging) return;
+        pending = false;
+        dragging = false;
+        el.classList.remove('is-dragging');
+        pointerId = null;
+      };
+      el.addEventListener('pointerdown', (e) => {
+        if (e.pointerType !== 'mouse' || e.button !== 0) return;
+        if ((e.target as Element)?.closest?.('a, button')) return;
+        pending = true;
+        startX = e.clientX;
+        startScroll = el.scrollLeft;
+        pointerId = e.pointerId;
+      });
+      el.addEventListener('pointermove', (e) => {
+        if (!pending && !dragging) return;
+        const dx = e.clientX - startX;
+        if (!dragging) {
+          if (Math.abs(dx) < 5) return;
+          pending = false;
+          dragging = true;
+          el.classList.add('is-dragging');
+          if (pointerId != null) el.setPointerCapture(pointerId);
+        }
+        e.preventDefault();
+        el.scrollLeft = startScroll - dx;
+      });
+      el.addEventListener('pointerup', endDrag);
+      el.addEventListener('pointercancel', endDrag);
+      el.addEventListener('lostpointercapture', endDrag);
+    });
+  })();
+</script>

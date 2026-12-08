@@ -1,0 +1,49 @@
+---
+import '@/styles/categories/scales.css';
+import ScaleRunner from '@/features/scales/components/ScaleRunner';
+import type { ScaleSlug } from '@/features/scales/engines';
+import { getScaleMeta } from '@/features/scales/registry';
+import { getLocalizedScaleBundle } from '@/features/scales/texts';
+import type { Locale } from '@/i18n/types';
+import InteractiveLayout from '@/layouts/InteractiveLayout.astro';
+
+interface Props {
+  slug: ScaleSlug;
+  locale: Locale;
+}
+
+const { slug, locale } = Astro.props;
+const meta = getScaleMeta(slug);
+
+if (!meta) {
+  throw new Error(`Unknown scale slug: ${slug}`);
+}
+
+const bundle = getLocalizedScaleBundle(slug, locale, meta.legacyStorageKeys);
+---
+
+<InteractiveLayout
+  locale={locale}
+  path={meta.originalPath}
+  title={meta.title}
+  description={meta.description}
+  themeColor={meta.themeColor}
+  headline={meta.title}
+  bodyClass="scale-page"
+>
+  {
+    bundle.definition.customCss && (
+      <style slot="head" set:html={bundle.definition.customCss} />
+    )
+  }
+  <ScaleRunner
+    client:load
+    slug={slug}
+    definition={bundle.definition}
+    enginePayload={bundle.enginePayload}
+    phraseMap={bundle.phraseMap}
+    runnerCopy={bundle.runnerCopy}
+    radarEmptyText={bundle.radarEmptyText}
+    supportCopy={bundle.supportCopy}
+  />
+</InteractiveLayout>

@@ -1,0 +1,111 @@
+---
+import type { UpdateRecordView } from '@/config/catalog';
+import { localizeText } from '@/i18n/opencc';
+import type { Locale } from '@/i18n/types';
+import { getUiCopy } from '@/i18n/ui';
+
+interface Props {
+  locale: Locale;
+  updateRecords: UpdateRecordView[];
+}
+
+const { locale, updateRecords } = Astro.props;
+const ui = getUiCopy(locale);
+const updatesAria = localizeText('站点更新记录', locale);
+const footerNote = localizeText('本站内容用于学习与自我探索，不替代医疗、心理或法律等专业意见。', locale);
+const recordsJson = JSON.stringify(updateRecords);
+---
+
+<footer>
+  <div class="footer-note-block">
+    <div class="footer-updates" aria-label={updatesAria}>
+      <div class="footer-update-line">
+        <span class="footer-update-label">{ui.footerUpdatesLabel}</span>
+        <div class="footer-update-marquee" aria-hidden="true">
+          <div class="footer-update-track" id="footerUpdateList" data-records={recordsJson}></div>
+        </div>
+      </div>
+    </div>
+    <p class="footer-note-text">{footerNote}</p>
+  </div>
+  <p class="footer-hosting">
+    {ui.footerHostingPrefix}{' '}
+    <a
+      href="https://www.cloudflare.com/products/workers/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Cloudflare Workers
+    </a>
+  </p>
+</footer>
+
+<script is:inline>
+  (() => {
+    const updateList = document.getElementById('footerUpdateList');
+    if (!updateList) return;
+    let records = [];
+    try {
+      records = JSON.parse(updateList.getAttribute('data-records') || '[]');
+    } catch {
+      records = [];
+    }
+    if (!records.length) return;
+
+    const marquee = updateList.closest('.footer-update-marquee');
+    const createGroup = () => {
+      const group = document.createElement('span');
+      group.className = 'footer-update-group';
+      records.forEach((record) => {
+        const item = document.createElement('span');
+        item.className = 'footer-update-item';
+        item.textContent = `${record.title} ${record.dateLabel}`;
+        group.append(item);
+      });
+      return group;
+    };
+
+    const restartMarquee = () => {
+      updateList.style.animation = 'none';
+      void updateList.offsetWidth;
+      updateList.style.animation = '';
+    };
+
+    const renderUpdateMarquee = () => {
+      updateList.replaceChildren(createGroup());
+      const firstGroup = updateList.querySelector('.footer-update-group');
+      if (!firstGroup || !marquee) return;
+      const groupWidth = firstGroup.getBoundingClientRect().width;
+      const marqueeWidth = marquee.getBoundingClientRect().width;
+      if (groupWidth <= 0 || marqueeWidth <= 0) return;
+      const groupCount = Math.max(2, Math.ceil((marqueeWidth * 2 + groupWidth) / groupWidth));
+      for (let i = 1; i < groupCount; i++) {
+        updateList.append(createGroup());
+      }
+      updateList.style.setProperty('--footer-marquee-distance', `${groupWidth}px`);
+      restartMarquee();
+    };
+
+    let renderPending = false;
+    const scheduleRender = () => {
+      if (renderPending) return;
+      renderPending = true;
+      requestAnimationFrame(() => {
+        renderPending = false;
+        renderUpdateMarquee();
+      });
+    };
+
+    scheduleRender();
+    window.addEventListener('resize', scheduleRender, { passive: true });
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(scheduleRender).catch(() => {});
+    }
+    if (marquee && typeof ResizeObserver === 'function') {
+      new ResizeObserver(scheduleRender).observe(marquee);
+    }
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden) restartMarquee();
+    });
+  })();
+</script>

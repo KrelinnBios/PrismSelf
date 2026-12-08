@@ -1,0 +1,20 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import GlossaryPage from '@/components/content/GlossaryPage.astro';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('glossaries');
+  return entries.map((entry) => ({
+    params: { slug: entry.data.slug },
+    props: { entry },
+  }));
+}
+
+interface Props {
+  entry: CollectionEntry<'glossaries'>;
+}
+
+const { entry } = Astro.props;
+---
+
+<GlossaryPage entry={entry} locale="zh-Hant" />

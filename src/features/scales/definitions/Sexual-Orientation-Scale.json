@@ -1,0 +1,2005 @@
+{
+  "slug": "Sexual-Orientation-Scale",
+  "title": "性取向自评量表",
+  "formId": "sexualOrientationQuiz",
+  "resultId": "result",
+  "storageKey": "sexualOrientationQuizAnswers",
+  "totalQuestions": 60,
+  "introHtml": "<h2>关键概念与使用指南</h2>\n\t\t<p><strong>性吸引（Sexual Attraction）</strong>：通常指对特定对象产生的性方面的吸引或欲望。它与一般性欲、生理唤起、幻想和实际行为并不相同；有吸引不等于愿意行动，身体反应或某个幻想也不能单独证明吸引或同意。性吸引与浪漫吸引可以同时出现，也可以分开。</p>\n\t\t<p><strong>为了更好地理解和区分性吸引与其他类型的吸引，下面简要介绍几种常见吸引类型：</strong></p>\n\t\t<details class=\"scale-concept-details\">\n\t\t\t<summary>点击展开（附解释说明）</summary>\n\t\t\t<div class=\"scale-concept-content\">\n\t\t<ul>\n\t\t\t<li><strong>浪漫吸引（Romantic Attraction）</strong>：通常指对特定对象产生、被本人理解为浪漫的吸引，可能伴随发展浪漫关系的愿望。牵手、思念、陪伴或共同生活也可出现在非浪漫关系中；排他性、仪式感和强烈心跳都不是必要条件，不能仅凭行为判定吸引类型。</li>\n\t\t\t<li><strong>情感吸引（Emotional Attraction）</strong>：被某人的内心世界、性格、思想或情感深度吸引，并希望与对方建立信任、倾诉、理解和情绪支持的深层连接。情感吸引可以构成亲密关系的重要基础，但本身不必然包含浪漫或性欲望。</li>\n\t\t\t<li><strong>柏拉图式吸引（Platonic Attraction）</strong>：渴望与某人建立深厚、稳定且非浪漫的友谊关系，强调陪伴、共同兴趣、价值观契合和彼此同行。它可能非常强烈，却不一定指向恋爱或性接触。</li>\n\t\t\t<li><strong>审美吸引（Aesthetic Attraction）</strong>：单纯地欣赏他人的外貌、气质、风格、声音、肢体语言或整体美感，觉得对方“好看”“有魅力”或“像艺术品一样值得欣赏”，这种欣赏本身不要求想恋爱、触碰或发生性关系，也可以与其他吸引同时出现。</li>\n\t\t\t<li><strong>感官吸引（Sensual Attraction）</strong>：渴望与某人进行非性的身体亲密接触，例如拥抱、牵手、依偎、轻抚或靠近，以获得舒适、安全感、温暖或放松。感官吸引的核心是触觉亲密，不必然涉及性唤起或性欲望。</li>\n\t\t</ul>\n\t\t\t</div>\n\t\t</details>\n\t\t<p><strong>重要提示：</strong>这些吸引类型可以独立存在，也可以同时发生。例如：你可能对某人同时产生浪漫吸引和审美吸引，但没有性吸引；也可能对某人产生性吸引，却并不想与其建立浪漫关系。本量表专门评估<strong>性吸引的方向与触发线索</strong>，请在做题时尽量专注于这种特定类型的吸引。\n\t\t\t若相关题组得分较低，本表可能按预设规则显示无性恋谱系提示，但低分本身不能确认或排除身份；也可阅读 <a href=\"./Asexual-Spectrum-Scale.html\">无性恋谱系自评量表</a> 进一步探索。\n\t\t</p>\n\t\t<p><strong>性取向（Sexual\n\t\t\t\tOrientation）</strong>：在本量表中主要指“性吸引的方向”与“被什么线索触发”。它不等同于性经历、性幻想题材、自慰内容、恋爱意愿、婚育选择、道德立场或社会期待。一个人可以没有相关性经历但仍然清楚自己的性吸引方向，也可能有过某类性经历但并不真正对该类对象产生稳定性吸引。\n\t\t\t性取向并不总是只由“对方身份标签”决定。有些人的性吸引更受性别认同影响，有些人更受性别表达（女性气质、男性气质、中性/混合表达）、身体性征、声音、气味、肢体语言、互动方式或关系张力影响。本量表会分别评估女性/女性气质、男性/男性气质、非二元/中性/混合表达，以及更具体的身体性征、气质和互动线索如何参与性吸引。以下是常见性取向与相关术语：\n\t\t</p>\n\t\t<details class=\"scale-concept-details\">\n\t\t\t<summary>点击展开（附解释说明）</summary>\n\t\t\t<div class=\"scale-concept-content\">\n\t\t\t<p>以下术语主要用来概括性吸引可能指向哪些性别，以及性别在吸引形成中可能扮演怎样的角色。取向标签通常综合长期吸引体验、自我理解与社群归属，并不由某一次心动、幻想、性行为或伴侣经历单独决定。不同术语之间可能重叠，具体含义也会因个人与社群语境而略有差异。</p>\n\t\t\t<ul>\n\t\t\t\t<li><strong>异性恋（Heterosexual）</strong>：性吸引主要指向与自己不同的性别，常见表述包括“女性主要被男性吸引”或“男性主要被女性吸引”。这个词通常在二元性别语境中使用；跨性别或非二元者是否使用该标签，应以其自身理解为准，不能只根据伴侣外表替对方判断。</li>\n\t\t\t\t<li><strong>同性恋（Gay / Lesbian）</strong>：性吸引主要指向与自己相同或相近的性别。例如，女性主要被女性吸引可自称女同性恋，男性主要被男性吸引可自称男同性恋；也有部分非二元者会依据自身经历使用“女同”“男同”或 Gay 等标签。</li>\n\t\t\t\t<li><strong>双性恋（Bisexual）</strong>：性吸引可指向两个或以上性别，且这些吸引不必完全对称。一个双性恋者可能更常被某一性别吸引，但仍然真实地对其他性别产生性吸引。双性恋并不意味着“一定只承认男女二元”，许多双性恋者也会将非二元/多元性别纳入自己的吸引范围。\n\t\t\t\t</li>\n\t\t\t\t<li><strong>多元性取向谱系（Multisexual / M-spec）</strong>：用于统称可能被不止一个性别吸引的取向，包括双性恋、泛性恋、多性恋和全性恋等。它更多是一个便于讨论共同经验的伞式概念，不要求使用者放弃更具体的自我标签。</li>\n\t\t\t\t<li><strong>多性恋（Polysexual）</strong>：性吸引可指向多个性别或多种性别表达，但不一定指向所有性别。它强调吸引范围的多元性，同时保留“某些性别更容易触发吸引、某些性别较少或不会触发”的可能性。\n\t\t\t\t</li>\n\t\t\t\t<li><strong>泛性恋（Pansexual）</strong>：性吸引不以对方性别作为核心筛选条件，更容易被“这个人本身”、气质、互动、关系张力或整体人格吸引。泛性恋并不等于“对所有人都有吸引”，而是指性别分类对吸引产生的影响较小或不是第一位。\n\t\t\t\t</li>\n\t\t\t\t<li><strong>全性恋（Omnisexual）</strong>：可能对所有或几乎所有性别产生吸引，同时仍能感受到不同性别在吸引方式、强度或偏好上的差异。它与泛性恋存在重叠；有些人用“泛”强调性别不是关键条件，用“全”强调性别仍会参与塑造吸引。</li>\n\t\t\t\t<li><strong>酷儿（Queer）</strong>：一种较开放、反规范、可包含多种非主流性取向经验的自我描述。它适合那些不想被异/同/双/泛等标签完全框住，或认为自己的吸引体验具有复杂性、流动性、政治性或反分类意味的人。这个词曾被用于侮辱，后来被部分社群重新认领，因此不宜在对方未自称时擅自用它称呼对方。\n\t\t\t\t</li>\n\t\t\t\t<li><strong>有性恋（Allosexual）</strong>：在无性恋社群语境中，通常指不处于无性恋谱系、能够较稳定地体验指向他人的性吸引者。它描述的是是否体验性吸引，不表示性欲一定更强、性行为一定更多，也不代替异性恋、同性恋、双性恋等方向标签。</li>\n\t\t\t\t<li><strong>无性恋（Asexual）</strong>：完全或几乎不体验指向他人的性吸引，但可能仍有浪漫、情感、审美、感官吸引，也可能有亲密关系、伴侣关系或不同的性行为态度。无性恋不等于没有爱、没有身体感受、没有性欲、不能恋爱或不能建立关系。\n\t\t\t\t</li>\n\t\t\t\t<li><strong>灰性恋（Greysexual）</strong>：性吸引很少、很弱、模糊、短暂或只在少数特殊情境下出现。灰性恋常位于无性恋与有性恋之间，不一定能用“有/没有性吸引”二分描述。</li>\n\t\t\t\t<li><strong>半性恋（Demisexual）</strong>：仅在建立情感联结后才可能出现性吸引；信任或长期熟悉不必然构成这种联结，联结也不保证吸引会出现。半性恋并不是“比较慢热”这么简单，重点是没有情感联结时通常不会产生性吸引。\n\t\t\t\t</li>\n\t\t\t\t<li><strong>探索中 /\n\t\t\t\t\t\t疑问中（Questioning）</strong>：尚未确定自己的性吸引方向，或正在重新理解过去经验与当下感受的人。探索中不是“不成熟”或“没有答案”，而是一种有效的自我认识阶段。</li>\n\t\t\t\t<li><strong>流动性取向（Sexually\n\t\t\t\t\t\tFluid）</strong>：性吸引的方向、强度或标签在不同人生阶段、关系情境、心理状态或社会环境中发生变化。流动并不等于“不真实”，而是说明你的吸引模式可能更像一条随时间变化的轨迹。\n\t\t\t\t</li>\n\t\t\t\t<li><strong>无标签 / 开放标签（Unlabeled /\n\t\t\t\t\t\tLabel-Open）</strong>：不使用固定取向标签，或只用“目前主要被……吸引”“也可能被……吸引”“暂时不确定”等描述性语言来理解自己。对于体验复杂、低频、流动或仍在探索的人，这种方式可能比强行选择单一标签更贴近真实。\n\t\t\t\t</li>\n\t\t\t</ul>\n\t\t\t<p>这些标签的作用是帮助描述与沟通，而不是要求每个人必须选出唯一且永久不变的答案。一个人可以同时使用伞式与具体标签，也可以在理解变化后更换标签、暂时保持探索，或完全不使用标签；本量表结果只能提供观察线索，不能替你决定身份。</p>\n\t\t\t</div>\n\t\t</details>\n\t\t<p><strong>计分与解释边界：</strong>本页为本站自编问卷，未提供信度、效度或常模研究。方向名称、综合分数与类型提示来自本站自设规则，不是取向概率或身份判定。本页部分题组同时包含性别认同、性别表达和身体线索，三者不能相互推断；非二元者不一定呈中性外表，任何性别的人都可能有女性化或男性化表达。不要用题组分数认定对象的性别，也不要用分数区分双性恋、泛性恋或多性恋。</p>\n\t\t<p><strong>概念来源与用途：</strong><a href=\"https://www.nationalacademies.org/read/26424/chapter/1\" target=\"_blank\" rel=\"noopener noreferrer\">NASEM《Measuring Sex, Gender Identity, and Sexual Orientation》（2022）</a>用于区分性别、吸引、行为和身份；<a href=\"https://rcsgd.sa.ucsb.edu/resources/lgbtqia-informational-resources/asexualaromantic/asexualaromantic-glossary\" target=\"_blank\" rel=\"noopener noreferrer\">UCSB 性与性别多样性资源中心术语表</a>用于补充无性恋谱系概念。资料支持概念区分，不验证本页合并题组、权重或分界值。</p>\n\t\t<p><strong>站内延伸阅读：</strong><a href=\"../Guides/Gender-Concepts-Comprehensive-Guide.html\">性别概念全景指南</a>。指南用于理解概念及其语境，不能验证本问卷的分数或类型。</p>\n\t\t<p><strong>使用指南：</strong>本量表共包含 60 道题目，分为五个部分。请根据过去几年中较稳定、较自然的真实体验选择 0–5 分（0 分＝完全不符合，5 分＝完全符合）。点击题目可展开详细解释，按“本题用意”和“具体案例”两部分呈现。完成所有题目后，点击“计算结果”即可查看吸引方向、整体强度、分维度分析和个性化建议。本工具用于学习和自我探索，不是标准化心理测验，也不用于诊断、筛查或证明任何身份。</p>\n\t\t<p><strong>温馨提示：</strong>作答进度仅暂存在当前标签页，刷新后可继续；返回主页、离开或关闭页面后清除。隐私模式或浏览器存储受限时，进度可能丢失。建议使用电脑浏览器，手机也可作答。</p>",
+  "customCss": "/* 页面主题层：仅保留仍生效的旧样式；统一皮肤见 scale-common.css（在其后加载并覆盖同名规则）。 */\n    :root {\n      --accent: var(--scale-accent);\n      --accent-2: var(--scale-accent-2);\n      --accent-dark: var(--scale-accent-dark);\n      --tint: var(--scale-tint);\n      --tint-2: var(--scale-tint-2);\n      --ink: var(--scale-ink);\n      --soft: var(--scale-muted);\n      --line: var(--scale-line);\n    }\n\n    body {\n      line-height: 1.7;\n      max-width: 1100px;\n      margin: 0 auto;\n      padding: 20px;\n    }\n\n    .intro,\n    .explanation,\n    .note-box {\n      padding: 20px 24px;\n      margin-bottom: 20px;\n      font-size: 0.95em;\n    }\n\n    .question {\n      margin-bottom: 28px;\n    }\n\n    .question-title {\n      display: block;\n      font-weight: 600;\n      margin-bottom: 8px;\n      font-size: 1.05em;\n      cursor: pointer;\n      user-select: none;\n      padding: 10px 14px;\n    }\n\n    .q-number {\n      font-weight: 700;\n      margin-right: 8px;\n    }\n\n    .question select {\n      width: 220px;\n      padding: 10px;\n      font-size: 1em;\n    }\n\n    .explanation {\n      display: none;\n      margin-top: 12px;\n    }\n\n    .explanation.show {\n      display: block;\n    }\n\n    .global-progress {\n      position: sticky;\n      top: 0;\n      z-index: 10;\n    }\n\n    .progress-bar {\n      width: 100%;\n    }\n\n    details {\n      margin-bottom: 15px;\n      background-color: #f9fbfd;\n      padding: 10px;\n      border-radius: 6px;\n    }\n\n    summary {\n      cursor: pointer;\n      font-weight: 700;\n    }\n\n    button {\n      padding: 12px 28px;\n      cursor: pointer;\n      margin-right: 15px;\n      margin-bottom: 8px;\n      font-size: 0.95em;\n      font-weight: 500;\n    }\n\n    .result {\n      display: none;\n      padding: 40px;\n      margin-top: 40px;\n    }\n\n    .result table {\n      width: 100%;\n      border-collapse: collapse;\n      margin-top: 20px;\n      border-radius: 12px;\n      overflow: hidden;\n      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);\n    }\n\n    .result th,\n    .result td {\n      padding: 14px 16px;\n      text-align: left;\n      border: none;\n    }\n\n    .result td {\n      border-bottom: 1px solid var(--line);\n    }\n\n    .analysis-scoreline {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 8px;\n      align-items: baseline;\n      margin-bottom: 10px;\n      color: var(--soft);\n      font-size: 0.92rem;\n    }\n\n    .direction-ranking {\n      display: grid;\n      grid-template-columns: repeat(3, minmax(0, 1fr));\n      gap: 12px;\n      margin: 18px 0 0;\n    }\n\n    .direction-rank-item {\n      padding: 15px;\n      border: 1px solid var(--line);\n      border-radius: 12px;\n    }\n\n    .direction-rank-item span,\n    .direction-rank-item strong {\n      display: block;\n    }\n\n    .direction-rank-item span {\n      margin-bottom: 5px;\n      color: var(--soft);\n      font-size: 0.8rem;\n    }\n\n    .direction-rank-item strong {\n      font-size: 1.03rem;\n    }\n\n\t.orientation-cross-grid {\n\t\tdisplay: grid;\n\t\tgrid-template-columns: repeat(2, minmax(0, 1fr));\n\t\tgap: 12px;\n\t\tmargin-top: 20px;\n\t}\n\n\t.orientation-cross-card {\n\t\tmin-width: 0;\n\t\tpadding: 17px 18px;\n\t\tborder: 1px solid var(--scale-line);\n\t\tborder-radius: 12px;\n\t\tbackground: var(--scale-tint-2);\n\t}\n\n\t.orientation-cross-card strong {\n\t\tdisplay: block;\n\t\tmargin-bottom: 7px;\n\t}\n\n\t.orientation-cross-card p {\n\t\tmargin: 0;\n\t\tcolor: var(--scale-muted);\n\t\tfont-size: .91rem;\n\t\tline-height: 1.72;\n\t}\n\n    @media (max-width: 650px) {\n      body {\n        padding: 14px;\n      }\n\n      .question select {\n        width: 100%;\n      }\n\n      .direction-ranking {\n        grid-template-columns: 1fr;\n      }\n\n\t  .orientation-cross-grid {\n\t\tgrid-template-columns: 1fr;\n\t  }\n\n    }",
+  "actions": {
+    "submitLabel": "计算结果",
+    "resetLabel": "重置问卷",
+    "exportLabel": "保存结果图片"
+  },
+  "resultTitle": "性取向自评结果",
+  "resultEyebrow": "本次性吸引画像",
+  "resultSlots": [
+    {
+      "id": "scoreSummary",
+      "heading": ""
+    },
+    {
+      "id": "typeJudgment",
+      "heading": ""
+    },
+    {
+      "id": "currentProfileAnalysis",
+      "heading": ""
+    },
+    {
+      "id": "mainInterpretation",
+      "heading": ""
+    },
+    {
+      "id": "deepPersonalAnalysis",
+      "heading": ""
+    },
+    {
+      "id": "sectionScores",
+      "heading": ""
+    },
+    {
+      "id": "personalizedSuggestions",
+      "heading": ""
+    }
+  ],
+  "resultDisclaimerHtml": "",
+  "sections": [
+    {
+      "id": "sec-1",
+      "title": "第一部分：女性及女性气质相关性吸引（1-12 题）",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q1",
+          "title": "1.我曾对女性产生明确的性吸引：想与对方发生性行为或带有性意味的亲密接触。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里问的是您是否曾经出现过明确的性吸引。重点不是您是否发生过性行为、是否愿意立刻行动、是否有过相关关系经验，而是这类对象是否曾经进入您的性欲望范围。可以参考自发性幻想、想发生性意味触碰、身体兴奋、关系中自然包含性的想象等线索。</p>\n\t\t<p><strong>具体案例：</strong>例一：您见到一位女性同事时，会自然想象与她接吻或发生带有性意味的触碰，并明确感到欲望，可选 4–5 分；例二：只对极少数女性偶尔有过类似冲动，可选 2–3 分；例三：即使很欣赏女性，也从未想与她们发生性接触，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "title": "2.我看到某些女性时，会自发出现带有性意味的幻想或画面。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里把自发幻想作为线索。自发幻想通常比刻意测试或为了证明自己而强迫想象更能反映吸引方向。若关于某类对象的幻想只在您努力想象“自己应该喜欢对方”时出现，而平时没有自然浮现，分数应更保守。</p>\n\t\t<p><strong>具体案例：</strong>例一：在街上、聚会或作品中看到某些女性时，性相关画面会不经刻意测试就自己出现，可选 4–5 分；例二：只在特定关系或少数时刻出现，可选 2–3 分；例三：只有为了验证取向而努力想象时才有画面，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "title": "3.我会把女性视为可能产生性吸引或发展性关系的对象，而不仅是欣赏或好感。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里关注的是某一性别方向是否进入您的性吸引范围，而不是要求您对任何人的身份进行额外分类。请按您对女性或男性相关对象的真实性吸引经验作答，重点看是否会产生性幻想、欲望、身体兴奋或性意味亲密想象。</p>\n\t\t<p><strong>具体案例：</strong>例一：即使目前不准备约会，您仍会把某些女性自然地视为可能发生性关系的对象，可选 4–5 分；例二：只对非常特定的女性如此，可选 2–3 分；例三：女性只会进入朋友、偶像或审美欣赏范围，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q4",
+          "title": "4.女性化的身体线索、气质或肢体语言会触发我明显的性兴奋。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里关注身体或心理层面的性兴奋。它可以是生理唤起，也可以是明确的欲望感、被点燃的性幻想，或想靠近并发生带有性意味的触碰。请把它与紧张、害羞、崇拜、害怕、审美震撼或社交兴奋区分开。</p>\n\t\t<p><strong>具体案例：</strong>例一：某些女性的身体线条、声音或女性化肢体语言会直接点燃性兴奋，可选 4–5 分；例二：需要暧昧互动配合才偶尔出现，可选 2–3 分；例三：您会觉得这些线索很好看，却没有性唤起或性接触冲动，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q5",
+          "title": "5.如果与女性建立亲密关系，我会把“性”视为自然可能发生的一部分。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里问的是关系想象中的“性是否可以自然发生”。您不需要真的想立即发生性行为，也不需要认同性关系必须发生；题目只评估当您想象与这类对象建立亲密关系时，性是否会自然成为可能选项。</p>\n\t\t<p><strong>具体案例：</strong>例一：想象与喜欢的女性建立关系时，性会自然成为您期待探索的一部分，可选 4–5 分；例二：是否想要性取决于关系深度或当时状态，可选 2–3 分；例三：您能想象约会、陪伴与承诺，却很难想象自己想和她发生性行为，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q6",
+          "title": "6.在过去几年里，我对女性产生性吸引的频率不算罕见。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里看频率而不是单次强度。低频不等于不存在，但如果几年内几乎没有可回忆的例子，分数就应该更低。若出现次数少但每次都很明确，可以在本题保守作答，并在第 58 题反映“低频但明确”。</p>\n\t\t<p><strong>具体案例：</strong>例一：过去几年中，您对不同女性反复出现过明确性吸引，而非只有一次例外，可选 4–5 分；例二：一年内只有少数几次或集中在一段关系中，可选 2–3 分；例三：多年里几乎找不到明确例子，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q7",
+          "title": "7.女性气质、女性化表达或相关互动方式，会让我产生带有性意味的靠近或触碰冲动。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里的靠近或触碰需要带有性意味。普通亲近、想拥抱取暖、想获得认可、想被照顾或想成为朋友，不能直接算作高分。更可靠的线索是触碰想象本身伴随欲望、身体兴奋或性幻想。</p>\n\t\t<p><strong>具体案例：</strong>例一：某位女性靠近、调情或展现女性气质时，您会想以带有性意味的方式触碰她，可选 4–5 分；例二：只有在双方已经很亲密时偶尔出现，可选 2–3 分；例三：您只想拥抱、牵手或靠近取暖，没有性唤起，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q8",
+          "title": "8.我对女性相关线索的性吸引并不限于某一种女性类型，而是可能被多种女性风格触发。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里不是要求吸引在所有类型间平均分布，而是看吸引是否只依赖一个非常狭窄的模板。若您会被多种女性或男性风格吸引，说明该方向较稳定；若只对极少数高度特定的类型有效，可以给中低分。</p>\n\t\t<p><strong>具体案例：</strong>例一：成熟、运动、中性或柔和等多种女性风格都可能让您产生性吸引，可选 4–5 分；例二：只有一两种很具体的女性类型会触发，可选 2–3 分；例三：没有哪类女性风格会进入您的性吸引范围，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q9",
+          "title": "9.与女性拥抱、亲吻或进行更亲密的触碰时，我能明确感到其中带有性意味。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里用亲密触碰来区分性吸引与感官吸引。拥抱、亲吻、依偎可以是非性的，也可以带有性意味。关键不是动作本身，而是您是否感到欲望、性兴奋、想继续走向更性化的接触。</p>\n\t\t<p><strong>具体案例：</strong>例一：与有吸引力的女性接吻或更亲密触碰时，您会明确感到欲望被增强并想继续，可选 4–5 分；例二：有时像性吸引、有时只是亲密舒适，可选 2–3 分；例三：这些动作对您主要意味着温暖或感情，不带性意味，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q10",
+          "title": "10.当女性向我表达暧昧或性兴趣时，我的性吸引通常会增强，或更容易出现。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里捕捉回应性吸引。有些人的性吸引不是先自发出现，而是在对方表达暧昧、欲望、邀请或明确兴趣后被唤起。若您经常需要对方信号作为触发条件，这一题可以较高。</p>\n\t\t<p><strong>具体案例：</strong>例一：原本只是注意到某位女性，当她明确调情或表达性兴趣后，您的性吸引会被明显唤起，可选 4–5 分；例二：只在少数对象身上出现回应性吸引，可选 2–3 分；例三：对方的兴趣通常只让您感到被认可、紧张或有压力，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q11",
+          "title": "11.我能区分“我喜欢女性的外貌和风格”与“我想和女性发生性关系”。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里是在做证据校准。认同、欣赏、羡慕、支持、审美喜欢、希望被对方认可，都不必自动等于性吸引。高分表示您能把这些体验拆开，而不是把所有强烈感受都归入性吸引。</p>\n\t\t<p><strong>具体案例：</strong>例一：您能欣赏女演员或朋友的外貌，却清楚知道自己是否真的想与她发生性接触，可选 4–5 分；例二：有时会把“她很美”误当成性吸引，可选 2–3 分；例三：您很难分清欣赏、羡慕与性欲望，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q12",
+          "title": "12.想到与女性发生性行为时，我的整体感受更偏向期待或兴奋，而不是强烈抗拒或毫无感觉。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里看您面对“与这类对象发生性行为”的总体情绪基调。期待、兴奋、好奇、平静、空白、压力、抗拒都可以如实反映。题目不要求您真的想行动，而是看这种想象是否与欲望相容。</p>\n\t\t<p><strong>具体案例：</strong>例一：想象与有吸引力的女性发生性行为时，整体感受是期待、兴奋或愿意靠近，可选 4–5 分；例二：既有好奇也有空白或犹豫，可选 2–3 分；例三：通常只有抗拒、压力或完全没有内在吸引，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "title": "第二部分：男性及男性气质相关性吸引（13-24 题）",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q13",
+          "title": "13.我曾对男性产生明确的性吸引：想与对方发生性行为或带有性意味的亲密接触。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里问的是您是否曾经出现过明确的性吸引。重点不是您是否发生过性行为、是否愿意立刻行动、是否有过相关关系经验，而是这类对象是否曾经进入您的性欲望范围。可以参考自发性幻想、想发生性意味触碰、身体兴奋、关系中自然包含性的想象等线索。</p>\n\t\t<p><strong>具体案例：</strong>例一：您曾对男性产生明确的性欲望，例如想接吻、抚摸或发生性行为，可选 4–5 分；例二：只对极少数男性或特定关系偶尔出现，可选 2–3 分；例三：即使认可或亲近男性，也没有想进行性接触的冲动，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q14",
+          "title": "14.我看到某些男性时，会自发出现带有性意味的幻想或画面。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里把自发幻想作为线索。自发幻想通常比刻意测试或为了证明自己而强迫想象更能反映吸引方向。若关于某类对象的幻想只在您努力想象“自己应该喜欢对方”时出现，而平时没有自然浮现，分数应更保守。</p>\n\t\t<p><strong>具体案例：</strong>例一：看到某些男性时，带有性意味的画面会自然出现，不需要先说服自己应该喜欢他，可选 4–5 分；例二：只在少数情境或对象身上出现，可选 2–3 分；例三：只有刻意做取向测试时才勉强想象，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q15",
+          "title": "15.我会把男性视为可能产生性吸引或发展性关系的对象，而不仅是欣赏或好感。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里关注的是某一性别方向是否进入您的性吸引范围，而不是要求您对任何人的身份进行额外分类。请按您对女性或男性相关对象的真实性吸引经验作答，重点看是否会产生性幻想、欲望、身体兴奋或性意味亲密想象。</p>\n\t\t<p><strong>具体案例：</strong>例一：您会自然把某些男性纳入潜在性伴侣范围，即使现实中未必行动，可选 4–5 分；例二：只有非常具体的一类男性能进入范围，可选 2–3 分；例三：男性只会成为朋友、榜样或浪漫对象，性并不会进入想象，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q16",
+          "title": "16.男性化的身体线索、气质或肢体语言会触发我明显的性兴奋。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里关注身体或心理层面的性兴奋。它可以是生理唤起，也可以是明确的欲望感、被点燃的性幻想，或想靠近并发生带有性意味的触碰。请把它与紧张、害羞、崇拜、害怕、审美震撼或社交兴奋区分开。</p>\n\t\t<p><strong>具体案例：</strong>例一：某些男性的体态、声音、气味或男性气质会直接引发性兴奋，可选 4–5 分；例二：需要对方回应或深度熟悉后才偶尔出现，可选 2–3 分；例三：这些线索只带来欣赏、紧张或安全感，没有性欲望，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q17",
+          "title": "17.如果与男性建立亲密关系，我会把“性”视为自然可能发生的一部分。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里问的是关系想象中的“性是否可以自然发生”。您不需要真的想立即发生性行为，也不需要认同性关系必须发生；题目只评估当您想象与这类对象建立亲密关系时，性是否会自然成为可能选项。</p>\n\t\t<p><strong>具体案例：</strong>例一：想象与喜欢的男性建立亲密关系时，性会自然成为您可能期待的一部分，可选 4–5 分；例二：只在关系很深或条件合适时才可能想要，可选 2–3 分；例三：您能想象恋爱与陪伴，却不想与他发生性接触，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q18",
+          "title": "18.在过去几年里，我对男性产生性吸引的频率不算罕见。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里看频率而不是单次强度。低频不等于不存在，但如果几年内几乎没有可回忆的例子，分数就应该更低。若出现次数少但每次都很明确，可以在本题保守作答，并在第 58 题反映“低频但明确”。</p>\n\t\t<p><strong>具体案例：</strong>例一：过去几年里，您曾多次对不同男性出现明确性吸引，可选 4–5 分；例二：出现次数很少或只集中在一个对象上，可选 2–3 分；例三：多年里几乎没有可确认的男性方向性吸引，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q19",
+          "title": "19.男性气质、男性化表达或相关互动方式，会让我产生带有性意味的靠近或触碰冲动。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里的靠近或触碰需要带有性意味。普通亲近、想拥抱取暖、想获得认可、想被照顾或想成为朋友，不能直接算作高分。更可靠的线索是触碰想象本身伴随欲望、身体兴奋或性幻想。</p>\n\t\t<p><strong>具体案例：</strong>例一：某位男性靠近、调情或展现男性气质时，您会出现带有欲望的触碰冲动，可选 4–5 分；例二：只有在关系安全时偶尔出现，可选 2–3 分；例三：您想拥抱或依靠他，但触碰并不带性意味，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q20",
+          "title": "20.我对男性相关线索的性吸引并不限于某一种男性类型，而是可能被多种男性风格触发。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里不是要求吸引在所有类型间平均分布，而是看吸引是否只依赖一个非常狭窄的模板。若您会被多种女性或男性风格吸引，说明该方向较稳定；若只对极少数高度特定的类型有效，可以给中低分。</p>\n\t\t<p><strong>具体案例：</strong>例一：温柔、硬朗、运动或文艺等多种男性风格都可能触发您的性吸引，可选 4–5 分；例二：只有一个很狭窄的男性模板有效，可选 2–3 分；例三：没有哪种男性表达会让您产生性欲望，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q21",
+          "title": "21.与男性拥抱、亲吻或进行更亲密的触碰时，我能明确感到其中带有性意味。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里用亲密触碰来区分性吸引与感官吸引。拥抱、亲吻、依偎可以是非性的，也可以带有性意味。关键不是动作本身，而是您是否感到欲望、性兴奋、想继续走向更性化的接触。</p>\n\t\t<p><strong>具体案例：</strong>例一：与有吸引力的男性接吻或亲密触碰时，您会明确感到性欲被增强并想继续，可选 4–5 分；例二：有时带性意味、有时只是感官舒适，可选 2–3 分；例三：触碰主要意味着亲密与安心，不会引发性冲动，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q22",
+          "title": "22.当男性向我表达暧昧或性兴趣时，我的性吸引通常会增强，或更容易出现。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里捕捉回应性吸引。有些人的性吸引不是先自发出现，而是在对方表达暧昧、欲望、邀请或明确兴趣后被唤起。若您经常需要对方信号作为触发条件，这一题可以较高。</p>\n\t\t<p><strong>具体案例：</strong>例一：当某位男性明确表达暧昧或性兴趣后，您原本不明显的性吸引会被唤起，可选 4–5 分；例二：只对少数已经有好感的人如此，可选 2–3 分；例三：对方示好只让您觉得开心、紧张或有压力，不会产生性欲望，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q23",
+          "title": "23.我能区分“我认可或欣赏男性”与“我确实想和男性发生性关系”。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里是在做证据校准。认同、欣赏、羡慕、支持、审美喜欢、希望被对方认可，都不必自动等于性吸引。高分表示您能把这些体验拆开，而不是把所有强烈感受都归入性吸引。</p>\n\t\t<p><strong>具体案例：</strong>例一：您能喜欢男演员的外形、认可能力或羡慕体态，同时清楚这些是否伴随性接触欲望，可选 4–5 分；例二：有时会把崇拜或想被认可混成吸引，可选 2–3 分；例三：很难区分欣赏男性与想和男性发生性接触，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q24",
+          "title": "24.想到与男性发生性行为时，我的整体感受更偏向期待或兴奋，而不是强烈抗拒或毫无感觉。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里看您面对“与这类对象发生性行为”的总体情绪基调。期待、兴奋、好奇、平静、空白、压力、抗拒都可以如实反映。题目不要求您真的想行动，而是看这种想象是否与欲望相容。</p>\n\t\t<p><strong>具体案例：</strong>例一：想象与有吸引力的男性发生性行为时，整体感受偏期待或兴奋，可选 4–5 分；例二：好奇、犹豫和空白同时存在，可选 2–3 分；例三：通常是抗拒、压力，或只能想象自己在配合社会期待，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "title": "第三部分：非二元、中性及混合表达相关性吸引（25-36 题）",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q25",
+          "title": "25.我曾对非二元、性别酷儿、流动性别或难以二分的人产生明确的性吸引。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里问的是您是否曾经出现过明确的性吸引。重点不是您是否发生过性行为、是否愿意立刻行动、是否有过相关关系经验，而是这类对象是否曾经进入您的性欲望范围。可以参考自发性幻想、想发生性意味触碰、身体兴奋、关系中自然包含性的想象等线索。</p>\n\t\t<p><strong>具体案例：</strong>例一：您曾对一位非二元或性别酷儿对象产生明确的性幻想与触碰欲望，可选 4–5 分；例二：只有一次或只在特定表达上出现，可选 2–3 分；例三：您能支持、欣赏或亲近非二元者，但从未产生性吸引，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q26",
+          "title": "26.中性、双性化、混合表达或不易被二分的性别表达可能触发我的性吸引。",
+          "explanationHtml": "<p><strong>本题用意：</strong>请按近几年较稳定、较真实的体验作答。少见不等于不真实，但反复出现的体验权重更高；一次非常特殊的例外可以参考，但不应压过长期模式。</p>\n\t\t<p><strong>具体案例：</strong>例一：某人的中性穿搭、混合气质或双性化表达本身会引发您的性兴奋，可选 4–5 分；例二：只有某些特定组合偶尔有效，可选 2–3 分；例三：您觉得这种表达很美或很酷，却没有性欲望，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q27",
+          "title": "27.我会把非二元、中性或混合表达的人视为可能产生性吸引或发展性关系的对象。",
+          "explanationHtml": "<p><strong>本题用意：</strong>请按近几年较稳定、较真实的体验作答。少见不等于不真实，但反复出现的体验权重更高；一次非常特殊的例外可以参考，但不应压过长期模式。</p>\n\t\t<p><strong>具体案例：</strong>例一：您会自然把某些非二元或中性表达对象视为潜在性伴侣，而不只是朋友或审美对象，可选 4–5 分；例二：只有极少数具体对象会进入范围，可选 2–3 分；例三：这类对象不会进入您的性关系想象，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q28",
+          "title": "28.当对方不适合被简单归为男性或女性时，我的性吸引不会自动消失。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里问性别分类是否是吸引发生的前置条件。若您必须先确认对方属于某个性别才会继续产生吸引，分数可偏低；若吸引常常先于分类出现，或您并不需要清楚知道对方性别，分数可偏高。</p>\n\t\t<p><strong>具体案例：</strong>例一：您先被某人吸引，后来得知对方不是男性或女性时，原有性吸引仍然存在，可选 4–5 分；例二：会明显动摇但不一定消失，可选 2–3 分；例三：一旦无法把对方归入预期性别，性吸引通常中断，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q29",
+          "title": "29.中性或混合的身体、气质、声音、穿着或肢体语言可能让我产生性兴奋。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里关注身体或心理层面的性兴奋。它可以是生理唤起，也可以是明确的欲望感、被点燃的性幻想，或想靠近并发生带有性意味的触碰。请把它与紧张、害羞、崇拜、害怕、审美震撼或社交兴奋区分开。</p>\n\t\t<p><strong>具体案例：</strong>例一：中性声音、混合身体线索或不易二分的姿态会直接点燃性欲望，可选 4–5 分；例二：需要暧昧互动或特定对象配合才出现，可选 2–3 分；例三：这些线索只带来好奇或审美欣赏，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q30",
+          "title": "30.在过去几年里，我不止一次对非二元、中性或混合表达的对象产生过性吸引。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里看频率而不是单次强度。低频不等于不存在，但如果几年内几乎没有可回忆的例子，分数就应该更低。若出现次数少但每次都很明确，可以在本题保守作答，并在第 58 题反映“低频但明确”。</p>\n\t\t<p><strong>具体案例：</strong>例一：过去几年里，您不止一次对不同的非二元、中性或混合表达对象产生过性吸引，可选 4–5 分；例二：只有一两次明确经历，可选 2–3 分；例三：没有可回忆的例子，且不只是因为现实中从未接触，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q31",
+          "title": "31.即使我不能立即判断对方的性别，我仍可能对对方产生性吸引。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里问性别分类是否是吸引发生的前置条件。若您必须先确认对方属于某个性别才会继续产生吸引，分数可偏低；若吸引常常先于分类出现，或您并不需要清楚知道对方性别，分数可偏高。</p>\n\t\t<p><strong>具体案例：</strong>例一：在知道某人的性别认同之前，您已经因对方的气质、动作或互动产生明确性吸引，可选 4–5 分；例二：有时可以先被吸引，之后仍想确认性别，可选 2–3 分；例三：必须先确认对方属于某个性别，吸引才可能继续，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q32",
+          "title": "32.当非二元、中性或混合表达的人向我表达暧昧或性兴趣时，我也可能产生相应的性吸引。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里捕捉回应性吸引。有些人的性吸引不是先自发出现，而是在对方表达暧昧、欲望、邀请或明确兴趣后被唤起。若您经常需要对方信号作为触发条件，这一题可以较高。</p>\n\t\t<p><strong>具体案例：</strong>例一：一位非二元或中性表达对象向您明确调情后，您会出现相应的性兴奋与靠近冲动，可选 4–5 分；例二：只对少数已经熟悉的人如此，可选 2–3 分；例三：对方的兴趣只让您感到被喜欢或不知所措，不会唤起性吸引，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q33",
+          "title": "33.与非二元、中性或混合表达的人亲密触碰时，我也可能感到其中带有性意味。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里用亲密触碰来区分性吸引与感官吸引。拥抱、亲吻、依偎可以是非性的，也可以带有性意味。关键不是动作本身，而是您是否感到欲望、性兴奋、想继续走向更性化的接触。</p>\n\t\t<p><strong>具体案例：</strong>例一：与有吸引力的非二元对象接吻或亲密触碰时，您会明确感到性意味并想继续，可选 4–5 分；例二：有时是性欲、有时只是拥抱的舒适，可选 2–3 分；例三：亲密触碰对您可以很温暖，却不会转成性冲动，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q34",
+          "title": "34.当我对某人产生性吸引时，我不需要先把对方归类成男性或女性。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里问性别分类是否是吸引发生的前置条件。若您必须先确认对方属于某个性别才会继续产生吸引，分数可偏低；若吸引常常先于分类出现，或您并不需要清楚知道对方性别，分数可偏高。</p>\n\t\t<p><strong>具体案例：</strong>例一：您可能先被某人的声音、表情或互动吸引，完全不需要先判断对方是男性还是女性，可选 4–5 分；例二：偶尔如此，但多数时候仍会先分类，可选 2–3 分；例三：性别类别是您判断性吸引能否发生的必要前提，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q35",
+          "title": "35.我能区分“认同和支持多元性别”与“确实会被非二元、中性或混合表达触发性吸引”。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里是在做证据校准。认同、欣赏、羡慕、支持、审美喜欢、希望被对方认可，都不必自动等于性吸引。高分表示您能把这些体验拆开，而不是把所有强烈感受都归入性吸引。</p>\n\t\t<p><strong>具体案例：</strong>例一：您可以积极支持非二元权益、欣赏中性风格，同时准确判断自己是否真的想和某位对象发生性接触，可选 4–5 分；例二：两种感受有时会混在一起，可选 2–3 分；例三：常把价值认同或审美喜欢直接当成性吸引证据，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q36",
+          "title": "36.想到与非二元、中性或混合表达的人发生性行为时，我的整体感受更偏向期待或兴奋，而不是抗拒或毫无感觉。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这里看您面对“与这类对象发生性行为”的总体情绪基调。期待、兴奋、好奇、平静、空白、压力、抗拒都可以如实反映。题目不要求您真的想行动，而是看这种想象是否与欲望相容。</p>\n\t\t<p><strong>具体案例：</strong>例一：想象与有吸引力的非二元或混合表达对象发生性行为时，整体感受偏期待与兴奋，可选 4–5 分；例二：好奇和犹豫并存，可选 2–3 分；例三：通常只有抗拒、空白，或完全无法把性放进想象，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "title": "第四部分：身体性征、性别气质与吸引触发点（37-48 题）",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q37",
+          "title": "37.对我来说，身体性征（如胸部、阴茎、外阴、体毛、体态等）会明显影响性吸引是否出现。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这一组关注身体性征、气质、声音、气味、姿态、动作方式、互动张力等线索如何影响性吸引。它们用于补足“只按性别身份分类”的不足，因为很多人的吸引不是被抽象标签触发，而是被具体身体和表达线索触发。</p>\n\t\t<p><strong>具体案例：</strong>例一：即使对方身份符合您的取向，某些身体性征也会明显增强或削弱您的性吸引，可选 4–5 分；例二：身体线索有影响但不是决定性条件，可选 2–3 分；例三：身体性征很少影响吸引是否出现，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q38",
+          "title": "38.我会被女性气质、男性气质、中性气质或混合气质本身触发性吸引。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这一组关注身体性征、气质、声音、气味、姿态、动作方式、互动张力等线索如何影响性吸引。它们用于补足“只按性别身份分类”的不足，因为很多人的吸引不是被抽象标签触发，而是被具体身体和表达线索触发。</p>\n\t\t<p><strong>具体案例：</strong>例一：同一个人改变性别表达后，您的性吸引会随其女性化、男性化或中性气质明显变化，可选 4–5 分；例二：只对部分表达敏感，可选 2–3 分；例三：气质变化几乎不影响您对这个人的性吸引，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q39",
+          "title": "39.声音、气味、姿态、动作方式或肢体语言，比抽象性别标签更能触发我的性吸引。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这一组关注身体性征、气质、声音、气味、姿态、动作方式、互动张力等线索如何影响性吸引。它们用于补足“只按性别身份分类”的不足，因为很多人的吸引不是被抽象标签触发，而是被具体身体和表达线索触发。</p>\n\t\t<p><strong>具体案例：</strong>例一：某人的低沉声音、气味、走路姿态或说话动作会比身份标签更快触发您的性欲望，可选 4–5 分；例二：只有在整体氛围合适时偶尔有效，可选 2–3 分；例三：这些细节不会单独引发性吸引，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q40",
+          "title": "40.同一性别内部，不同身体性征或气质表达会让我产生非常不同的性吸引反应。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这一组关注身体性征、气质、声音、气味、姿态、动作方式、互动张力等线索如何影响性吸引。它们用于补足“只按性别身份分类”的不足，因为很多人的吸引不是被抽象标签触发，而是被具体身体和表达线索触发。</p>\n\t\t<p><strong>具体案例：</strong>例一：同为男性、女性或非二元者，不同身体与气质表达会让您从强烈吸引变成完全无感，可选 4–5 分；例二：有差异但范围不大，可选 2–3 分；例三：只要性别方向符合，具体表达通常不太影响吸引，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q41",
+          "title": "41.我更看重具体的人、气质与互动，而不是“这个性别我能不能喜欢”。",
+          "explanationHtml": "<p><strong>本题用意：</strong>请按近几年较稳定、较真实的体验作答。少见不等于不真实，但反复出现的体验权重更高；一次非常特殊的例外可以参考，但不应压过长期模式。</p>\n\t\t<p><strong>具体案例：</strong>例一：您常常是先被某人的幽默、互动张力和相处感受吸引，后来才注意到性别，可选 4–5 分；例二：性别与个体互动同样重要，可选 2–3 分；例三：只有先符合特定性别类别，个体魅力才可能继续起作用，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q42",
+          "title": "42.即使对方的性别标签符合我的取向，如果身体性征或气质线索不对，我也很难产生性吸引。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这一组关注身体性征、气质、声音、气味、姿态、动作方式、互动张力等线索如何影响性吸引。它们用于补足“只按性别身份分类”的不足，因为很多人的吸引不是被抽象标签触发，而是被具体身体和表达线索触发。</p>\n\t\t<p><strong>具体案例：</strong>例一：即使某人的性别标签完全符合您的取向，身体、声音或互动方式不对时，您仍然不会产生性吸引，可选 4–5 分；例二：具体线索会影响强弱但不决定有无，可选 2–3 分；例三：标签符合时通常就足以进入吸引范围，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q43",
+          "title": "43.即使对方的性别标签不是我原本预期会被吸引的类型，如果气质、身体或互动方式强烈触发我，我仍可能产生性吸引。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这一组关注身体性征、气质、声音、气味、姿态、动作方式、互动张力等线索如何影响性吸引。它们用于补足“只按性别身份分类”的不足，因为很多人的吸引不是被抽象标签触发，而是被具体身体和表达线索触发。</p>\n\t\t<p><strong>具体案例：</strong>例一：您原以为自己不会被某类性别吸引，却因某人的气质、身体或互动而明确点燃了性欲望，可选 4–5 分；例二：只发生过少数模糊例外，可选 2–3 分；例三：标签不在预期范围时，再合适的具体线索也不会触发，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q44",
+          "title": "44.我对性吸引的判断常常来自身体反应、欲望画面或想触碰的冲动，而不是先想对方属于哪个身份。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这一组关注身体性征、气质、声音、气味、姿态、动作方式、互动张力等线索如何影响性吸引。它们用于补足“只按性别身份分类”的不足，因为很多人的吸引不是被抽象标签触发，而是被具体身体和表达线索触发。</p>\n\t\t<p><strong>具体案例：</strong>例一：您常先出现身体兴奋、性幻想或想触碰的冲动，之后才意识到对方是什么身份，可选 4–5 分；例二：身体反应与身份判断几乎同时发生，可选 2–3 分；例三：您通常先完成性别分类，再决定自己能否被吸引，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q45",
+          "title": "45.我曾因为社会期待、家庭或同伴压力，而怀疑或修正过自己的性吸引判断。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这一组评估社会脚本和安全压力。高分不说明您的吸引“不真实”，而是提示家庭、同伴、宗教、圈层期待、强制异性恋或身份标签压力可能干扰了您的判断。解读时应提高自发身体经验的权重。</p>\n\t\t<p><strong>具体案例：</strong>例一：因为家人、同伴或社群期待，您曾把真实吸引解释成“只是欣赏”或强迫自己喜欢另一类人，可选 4–5 分；例二：只在公开表达时会修正说法，可选 2–3 分；例三：外界期待很少改变您对内在吸引的判断，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q46",
+          "title": "46.我可能因为“应该喜欢某类人”的脚本，而高估或低估过自己的真实吸引。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这一组评估社会脚本和安全压力。高分不说明您的吸引“不真实”，而是提示家庭、同伴、宗教、圈层期待、强制异性恋或身份标签压力可能干扰了您的判断。解读时应提高自发身体经验的权重。</p>\n\t\t<p><strong>具体案例：</strong>例一：您曾因“这个性别才是我应该喜欢的”而反复检查、放大或否认自己的感受，可选 4–5 分；例二：偶尔会受脚本影响但能重新分辨，可选 2–3 分；例三：您通常不会用应该不应该替代真实吸引证据，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q47",
+          "title": "47.我可能因为羞耻、恐惧或内化偏见，而压抑或否认自己对某些性别、性征或气质的性吸引。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这一组评估社会脚本和安全压力。高分不说明您的吸引“不真实”，而是提示家庭、同伴、宗教、圈层期待、强制异性恋或身份标签压力可能干扰了您的判断。解读时应提高自发身体经验的权重。</p>\n\t\t<p><strong>具体案例：</strong>例一：对某类对象产生性冲动后，您会因羞耻或害怕后果而立即压下冲动、否认吸引，甚至回避相关对象，可选 4–5 分；例二：只在不安全环境中会压抑，可选 2–3 分；例三：您很少因内化偏见否认已经出现的吸引，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q48",
+          "title": "48.如果不考虑家庭、同伴、宗教、社会评价或安全风险，我对自己性吸引触发点的判断会更清楚。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这一组评估社会脚本和安全压力。高分不说明您的吸引“不真实”，而是提示家庭、同伴、宗教、圈层期待、强制异性恋或身份标签压力可能干扰了您的判断。解读时应提高自发身体经验的权重。</p>\n\t\t<p><strong>具体案例：</strong>例一：想象没有家庭、宗教、同伴评价与安全代价时，您会立刻更清楚自己真正想靠近谁，可选 4–5 分；例二：会清楚一些但仍有疑问，可选 2–3 分；例三：去除外部评价后，您对吸引方向的判断基本没有变化，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "title": "第五部分：整体性吸引强度、无性恋线索与标签整合（49-60 题）",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q49",
+          "title": "49.我能把“是否有过性经历”和“我会被哪些人性吸引”分开看待。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这一组用于区分性经历、幻想、浪漫、审美、感官亲密与性吸引。它们可能彼此重叠，但不能简单等同。辨别越清楚，结果越适合作为方向判断；辨别越模糊，结果越适合作为进一步自我观察的线索。</p>\n\t\t<p><strong>具体案例：</strong>例一：您没有和某类人发生过性行为，但仍能根据自发幻想与欲望判断自己会不会被该类人吸引，可选 4–5 分；例二：仍会把经历当成重要证明，可选 2–3 分；例三：您认为没有实践就完全不能知道取向，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q50",
+          "title": "50.我能区分性幻想中的内容与现实中真正想接近或发生性关系的对象。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这一组用于区分性经历、幻想、浪漫、审美、感官亲密与性吸引。它们可能彼此重叠，但不能简单等同。辨别越清楚，结果越适合作为方向判断；辨别越模糊，结果越适合作为进一步自我观察的线索。</p>\n\t\t<p><strong>具体案例：</strong>例一：您能欣赏或使用某类幻想题材，同时知道现实中并不想与相同对象发生性关系，可选 4–5 分；例二：有时能区分、有时会直接套用，可选 2–3 分；例三：您通常把幻想出现过什么直接当成现实取向结论，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q51",
+          "title": "51.我能区分浪漫心动、想谈恋爱与想发生性接触之间的差别。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这一组用于区分性经历、幻想、浪漫、审美、感官亲密与性吸引。它们可能彼此重叠，但不能简单等同。辨别越清楚，结果越适合作为方向判断；辨别越模糊，结果越适合作为进一步自我观察的线索。</p>\n\t\t<p><strong>具体案例：</strong>例一：您会想和某人约会、成为彼此特别的人，却不想进行任何性接触，并能清楚区分两者，可选 4–5 分；例二：心动与性欲常一起出现、偶尔难分，可选 2–3 分；例三：只要想恋爱就默认等于有性吸引，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q52",
+          "title": "52.我能区分觉得某人好看、有魅力与想和对方发生带有性意味的亲密接触。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这一组用于区分性经历、幻想、浪漫、审美、感官亲密与性吸引。它们可能彼此重叠，但不能简单等同。辨别越清楚，结果越适合作为方向判断；辨别越模糊，结果越适合作为进一步自我观察的线索。</p>\n\t\t<p><strong>具体案例：</strong>例一：您可以长时间欣赏某人的脸、穿搭或气质，却明确没有想接吻或发生性行为的冲动，可选 4–5 分；例二：欣赏有时会转成欲望，可选 2–3 分；例三：只要觉得好看就会直接判定为性吸引，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q53",
+          "title": "53.我能区分想拥抱或依偎的舒适感与带有性唤起或性欲望的触碰冲动。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这一组用于区分性经历、幻想、浪漫、审美、感官亲密与性吸引。它们可能彼此重叠，但不能简单等同。辨别越清楚，结果越适合作为方向判断；辨别越模糊，结果越适合作为进一步自我观察的线索。</p>\n\t\t<p><strong>具体案例：</strong>例一：您会很想与朋友拥抱、依偎或牵手来获得安心，同时清楚这不带性唤起，可选 4–5 分；例二：部分触碰是感官亲密、部分会变成性欲，可选 2–3 分；例三：您很难区分想贴近身体与想发生性接触，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q54",
+          "title": "54.我很少或几乎不会对任何性别、性征或性别气质产生自发的性吸引。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这一组用于识别无性恋谱系线索：整体性吸引很少、低频、微弱、条件性强，或需要深度情感联结后才出现。高分不代表“有问题”，而是说明您的性吸引可能不符合主流有性恋脚本。</p>\n\t\t<p><strong>具体案例：</strong>例一：无论面对女性、男性或非二元对象，您都很少出现指向对方的自发性欲望，几年里也几乎没有明确例子，可选 4–5 分；例二：偶尔、微弱地出现过，可选 2–3 分；例三：性吸引是较常规且容易识别的体验，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q55",
+          "title": "55.我即使能欣赏某些人的外貌、气质或魅力，也通常不会进一步产生性欲望。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这一组用于识别无性恋谱系线索：整体性吸引很少、低频、微弱、条件性强，或需要深度情感联结后才出现。高分不代表“有问题”，而是说明您的性吸引可能不符合主流有性恋脚本。</p>\n\t\t<p><strong>具体案例：</strong>例一：您会觉得很多人漂亮、有魅力，甚至愿意长时间欣赏，但这些感受通常停在观看与赞叹，不会转成性接触欲望，可选 4–5 分；例二：只有少数欣赏会转成欲望，可选 2–3 分；例三：审美吸引常自然伴随性欲，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q56",
+          "title": "56.我的性吸引如果出现，通常也很低频、短暂、微弱或高度依赖特殊条件。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这一组用于识别无性恋谱系线索：整体性吸引很少、低频、微弱、条件性强，或需要深度情感联结后才出现。高分不代表“有问题”，而是说明您的性吸引可能不符合主流有性恋脚本。</p>\n\t\t<p><strong>具体案例：</strong>例一：您的性吸引可能一年只出现几次、很快消退，或必须满足非常特殊的氛围与对象条件，可选 4–5 分；例二：频率比多数人少但并非罕见，可选 2–3 分；例三：性吸引通常稳定、频繁且不依赖特殊条件，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q57",
+          "title": "57.我通常需要深度情感连接、信任或长期熟悉后，才可能出现性吸引。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这一组用于识别无性恋谱系线索：整体性吸引很少、低频、微弱、条件性强，或需要深度情感联结后才出现。高分不代表“有问题”，而是说明您的性吸引可能不符合主流有性恋脚本。</p>\n\t\t<p><strong>具体案例：</strong>例一：外貌再符合偏好，如果没有长期信任与深度情感联结，您也不会产生性吸引；联结建立后才可能出现，可选 4–5 分；例二：情感联结会增强但不是必要条件，可选 2–3 分；例三：您常在尚未熟悉对方时就能产生明确性吸引，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q58",
+          "title": "58.我对某些性别、性征或气质的吸引可能很少出现，但一旦出现就很明确。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这一组帮助整合结果。低频但明确的吸引、稳定的证据标准和开放的标签态度，都会影响结果呈现方式。您可以使用“主要、也会、很少、需要条件、暂时不确定”等描述，而不是强迫自己立刻固定身份。</p>\n\t\t<p><strong>具体案例：</strong>例一：您可能几年只对一两个人产生性吸引，但每次出现时身体反应、幻想和触碰欲望都很明确，可选 4–5 分；例二：低频且信号仍有些模糊，可选 2–3 分；例三：您的吸引要么频繁，要么即使出现也难以确认，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q59",
+          "title": "59.我对自己的性吸引证据有相对稳定的判断标准，例如自发幻想、身体反应、想触碰、关系脚本等。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这一组帮助整合结果。低频但明确的吸引、稳定的证据标准和开放的标签态度，都会影响结果呈现方式。您可以使用“主要、也会、很少、需要条件、暂时不确定”等描述，而不是强迫自己立刻固定身份。</p>\n\t\t<p><strong>具体案例：</strong>例一：判断吸引时，您会稳定参考自发幻想、性唤起、性接触意愿和关系脚本，而不是只凭经历或标签，可选 4–5 分；例二：有几条标准但容易随焦虑改变，可选 2–3 分；例三：常需要外界定义或单一事件替您决定，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q60",
+          "title": "60.无论最终使用哪个标签，我都希望结果帮助我更准确地理解自己，而不是把自己固定住。",
+          "explanationHtml": "<p><strong>本题用意：</strong>这一组帮助整合结果。低频但明确的吸引、稳定的证据标准和开放的标签态度，都会影响结果呈现方式。您可以使用“主要、也会、很少、需要条件、暂时不确定”等描述，而不是强迫自己立刻固定身份。</p>\n\t\t<p><strong>具体案例：</strong>例一：即使结果给出某个倾向，您也会把它当成整理经验的地图，未来有新体验时允许调整，可选 4–5 分；例二：希望有结论但也能保留例外，可选 2–3 分；例三：更希望测试一次性证明身份，此后所有经历都必须服从标签，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 基本不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 偶尔符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

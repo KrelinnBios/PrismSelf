@@ -1,57 +1,48 @@
-# PrismSelf · 维护脚本、索引检查、开发环境与实机验收
+# PrismSelf · 构建脚本、自动化测试与实机验收
 
 本文件是本仓库的专项维护规则。根目录 [AGENTS.md](../../AGENTS.md) 的项目状态与全局边界继续有效。
 
-## 维护脚本
-
-本地静态预览：
+## 常用开发与验证命令
 
 ```powershell
-node .\scripts\static-server.mjs
+npm run dev             # Astro 本地开发服务器
+npm run typecheck       # Astro check + TypeScript 严格检查
+npm run lint            # Oxlint 静态规范检查
+npm run test:unit       # Vitest 单元测试（62 用例：量表 45 场景零偏差、简繁转换、内容与存储兼容）
+npm run build           # 生成 70 个静态页面与 dist/sitemap.xml
+npm run verify:content  # 运行 scripts/verify-content-parity.mjs 校验基线与客户端边界
+npm run test:e2e        # 运行 Playwright 端到端回归（桌面 1280×800 + 移动 390×844）
 ```
 
-默认地址为 `http://localhost:8123`，可通过 `PORT` 环境变量覆盖。
-
-大型指南空白清理：
+组合检查命令：
 
 ```powershell
-.\scripts\cleanup-guide-whitespace.ps1
-.\scripts\cleanup-guide-whitespace.ps1 -Apply
+npm run verify:all
 ```
 
-- 只扫描 `Guides/` 下不小于 64 KiB 的 HTML。
-- 默认只报告变化；只有 `-Apply` 会写入文件。
-- 只移除行尾空白并压缩重复空行，跳过 `script`、`style`、`pre` 和 `textarea`。
-- 先检查 dry-run 输出，应用后再审阅 Git diff。
-- 执行策略受限时可使用 `powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\cleanup-guide-whitespace.ps1` 执行同一 dry-run。
+本地模拟 Cloudflare Workers Static Assets（端口与路由、状态码、缓存头验证）：
 
-品牌图片生成：
+```powershell
+npm run preview:cf
+```
+
+品牌 OG 图片重绘：
 
 ```powershell
 .\scripts\render-brand-assets.ps1
 ```
 
-该脚本生成 `og-image/image.png`；本地 favicon 预览文件由 `.gitignore` 排除。
+默认输出至 `public/og-image/image.png`。
 
-## 验证
+## 验收检查清单
 
-根据改动范围执行：
+修改代码或内容并提交前，应确认以下项目全部通过：
 
-```powershell
-node --check .\update-records.js
-node --check .\scripts\static-server.mjs
-.\scripts\cleanup-guide-whitespace.ps1
-```
-
-并人工确认：
-
-- 相关页面能通过本地静态服务器打开，控制台无新增错误。
-- 首页入口、站内链接、目录锚点和返回导航有效。
-- 页面在窄屏和宽屏下没有明显溢出。
-- 浅色与深色主题的文字、边框和交互状态可辨认。
-- 键盘可以到达主要控件，焦点状态清晰。
-- 新增页面已更新首页、更新记录和站点地图。
-- 修改共享资源后，所有受影响页面的版本号已同步。
-- Git diff 只包含本次任务所需内容，没有批量格式化或临时生成文件。
-
-仓库目前没有自动化测试套件，对读者可见的页面改动以本地浏览器检查为主要验证方式。
+1. `npm run typecheck` 与 `npm run lint` 均报告 0 errors / 0 warnings。
+2. `npm run test:unit` 全部通过；若改动量表计分或文案，确保 `tests/unit/scales-scoring.test.ts` 与 `tests/unit/i18n-opencc.test.ts` 通过。
+3. `npm run build; npm run verify:content` 确认全部 70 个 HTML 页面存在且无 OpenCC 客户端泄漏、无静态页面 React Island 泄漏。
+4. `npm run test:e2e` 通过，确认桌面端与移动端下：
+   - 0 `console.error` 与 0 `pageerror`；
+   - 0 横向滚动溢出；
+   - 浅/深色主题、简繁切换、搜索筛选、弹窗与工具/量表/共鸣刻度主流程正常。
+5. 若修改 `wrangler.jsonc`、`public/_headers` 或 `public/_redirects`，通过 `npx wrangler dev` 实机验证 `/`, `/zh-hant/`, `/zh-hant`, `.html` 规范化重定向、404 与 `/_astro/*` 响应头。

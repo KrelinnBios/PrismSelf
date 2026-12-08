@@ -1,0 +1,37 @@
+---
+import type { Locale } from '@/i18n/types';
+import { getUiCopy } from '@/i18n/ui';
+
+interface Props {
+  locale: Locale;
+  variant?: 'default' | 'guide' | 'embedded' | 'scale';
+}
+
+const { locale, variant = 'embedded' } = Astro.props;
+const ui = getUiCopy(locale);
+
+const variantClass =
+  variant === 'guide'
+    ? 'prism-support-cta--guide'
+    : variant === 'scale'
+      ? 'prism-support-cta--scale'
+      : variant === 'embedded'
+        ? 'prism-support-cta--embedded'
+        : '';
+---
+
+<aside class={`prism-support-cta ${variantClass}`.trim()} aria-label={ui.supportTitle}>
+  <span class="prism-support-heart" aria-hidden="true">♡</span>
+  <div class="prism-support-content">
+    <strong>{ui.supportTitle}</strong>
+    <p>{ui.supportSummary}</p>
+  </div>
+  <button
+    class="prism-support-button"
+    type="button"
+    data-prism-support-open
+    aria-controls="prismSupportDialog"
+  >
+    {ui.supportButton}
+  </button>
+</aside>

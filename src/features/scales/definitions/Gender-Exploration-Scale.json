@@ -1,0 +1,1729 @@
+{
+  "slug": "Gender-Exploration-Scale",
+  "title": "多元性别认同与探索自评量表",
+  "formId": "genderQuiz",
+  "resultId": "result",
+  "storageKey": "genderQuizAnswersV2",
+  "totalQuestions": 45,
+  "introHtml": "<h2>关键概念与使用指南</h2>\n    <p><strong>性别认同（Gender Identity）</strong>：指一个人对自身性别的内在理解与体验。它与性别表达、性别角色、身体性别特征、出生时指派性别和性取向是不同维度，不能彼此直接推断。一个人可以使用某个身份标签，也可以暂时不使用标签；认同是否清晰、是否变化，以及是否愿意公开，都由当事人自己决定。</p>\n    <p><strong>为了更好地理解本量表涉及的概念，下面简要介绍相关术语：</strong></p>\n    <details class=\"scale-concept-details\">\n      <summary>点击展开（附解释说明）</summary>\n      <div class=\"scale-concept-content\">\n        <ul>\n          <li><strong>性别认同</strong>：对自身性别的内在理解。它可以清晰、模糊、变化或暂时难以命名，不能由外貌、出生证明、身体特征或他人判断替代。</li>\n          <li><strong>出生时指派性别</strong>：出生时根据当时可观察的信息，由他人或制度作出的分类记录；它不是性别认同的同义词，也不能单独决定一个人的身份。</li>\n          <li><strong>跨性别与顺性别</strong>：跨性别通常指性别认同与出生时指派性别不一致的伞状概念；顺性别通常指两者大体一致。两者都不要求特定外表、痛苦程度或医疗经历。</li>\n          <li><strong>非二元</strong>：不完全属于“仅男性”或“仅女性”的身份和体验范围。非二元不是未决定、过渡阶段或必须追求中性表达。</li>\n          <li><strong>性别表达与性别角色</strong>：衣着、发型、声音、行为、兴趣和社会期待属于表达或角色维度，不能用来推断性别认同。</li>\n          <li><strong>性别愉悦与性别相关不适</strong>：符合自身体验时的舒适、确认或喜悦，以及与性别相关的不适，都是可能出现的线索；不适不是确认性别身份的必要条件，本工具也不用于诊断。</li>\n        </ul>\n      </div>\n    </details>\n    <p><strong>使用边界：</strong>本页面是自编、未经过信度和效度验证的自我反思工具，没有常模、诊断界值或身份判定能力。性别认同、性别表达、身体感受、社会待遇、角色压力和探索行为彼此不能替代；不适用选项不会计为零分，结果仅反映你在本次作答和当前情境下的回答。</p>\n    <p><strong>使用指南：</strong>共 45 题，分为九个观察维度。按题目描述选择 0–5 分（0＝完全不符合，5＝完全符合）；如没有相关经历、不适用或难以判断，请选择“不适用 / 难以判断”。点击题目可查看本题观察对象和解释边界。全部题目均需选择一个选项后才能计算，但不适用项不会进入平均值。回答在当前标签页自动暂存，返回主页、离开或关闭页面后清除；不要在不安全或共用设备上填写敏感内容。</p>\n    <p><strong>概念依据与边界：</strong><a href=\"https://www.nationalacademies.org/read/26424/chapter/1\" target=\"_blank\" rel=\"noopener noreferrer\">NASEM《Measuring Sex, Gender Identity, and Sexual Orientation》（2022）</a>用于区分性别认同、性别表达、身体特征与性取向；<a href=\"https://www.apa.org/news/press/releases/2015/08/working-transgender.html\" target=\"_blank\" rel=\"noopener noreferrer\">APA 跨性别与性别不符合规范人群心理实践指南介绍（2015）</a>用于参考尊重性别多样性的实践原则。以上资料与站内<a href=\"../Guides/Gender-Concepts-Comprehensive-Guide.html\">性别概念全景指南</a>均不能验证本站问卷的信度、效度或解释阈值。</p>\n    <p><strong>温馨提示：</strong>作答进度仅暂存在当前标签页，刷新后可继续；返回主页、离开或关闭页面后清除。隐私模式或浏览器存储受限时，进度可能丢失。建议使用电脑浏览器，手机也可作答。</p>",
+  "customCss": "/* 页面主题层：仅保留仍生效的旧样式；统一皮肤见 scale-common.css（在其后加载并覆盖同名规则）。 */\n    body {\n      line-height: 1.7;\n      max-width: 1100px;\n      margin: 0 auto;\n      padding: 20px;\n    }\n\n    h3 {\n      border-bottom: 2px solid #4a148c;\n      padding-bottom: 5px;\n      margin-top: 30px;\n    }\n\n    .section {\n      transition: box-shadow 0.2s;\n    }\n\n    .section:hover {\n      box-shadow: 0 8px 20px rgba(106, 27, 154, 0.12);\n    }\n\n    .question {\n      margin-bottom: 30px;\n    }\n\n    .question-title {\n      display: block;\n      font-weight: 600;\n      margin-bottom: 8px;\n      font-size: 1.1em;\n      cursor: pointer;\n      user-select: none;\n      padding: 10px 14px;\n      transition: all 0.2s ease;\n    }\n\n    .q-number {\n      font-weight: bold;\n      margin-right: 8px;\n    }\n\n    .question select {\n      width: 220px;\n      padding: 10px;\n      font-size: 1em;\n    }\n\n    .intro,\n    .explanation {\n      padding: 20px 24px;\n      margin-bottom: 20px;\n      font-size: 0.95em;\n    }\n\n    .explanation {\n      margin-top: 12px;\n    }\n\n    .explanation[hidden] {\n      display: none;\n    }\n\n    .result {\n      display: none;\n      padding: 30px;\n      margin-top: 30px;\n    }\n\n    .result table {\n      width: 100%;\n      border-collapse: collapse;\n      margin-top: 20px;\n      border-radius: 16px;\n      overflow: hidden;\n      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);\n    }\n\n    .result th {\n      padding: 14px;\n      font-weight: 600;\n    }\n\n    .result td {\n      padding: 12px;\n      border-bottom: 1px solid #e9e0f0;\n      border-left: none;\n      border-right: none;\n    }\n\n    .result tr:last-child td {\n      border-bottom: none;\n    }\n\n    button {\n      padding: 12px 28px;\n      cursor: pointer;\n      margin-right: 15px;\n      margin-bottom: 8px;\n      font-size: 0.95em;\n      font-weight: 500;\n      transition: all 0.2s ease;\n    }\n\n    button:hover {\n      transform: translateY(-1px);\n    }\n\n    .progress-bar {\n      width: 100%;\n    }\n\n    .global-progress {\n      position: sticky;\n      top: 0;\n      z-index: 10;\n    }\n\n    details {\n      margin-bottom: 15px;\n      background-color: #fbf9fc;\n      padding: 10px;\n      border-radius: 6px;\n    }\n\n    summary {\n      cursor: pointer;\n      font-weight: bold;\n    }\n\n    summary:hover {\n      color: #4a148c;\n    }\n\n    .dimension-analysis {\n      padding: 15px;\n      margin-bottom: 20px;\n    }\n\n    .disclaimer {\n      margin-top: 20px;\n      padding: 15px;\n      font-size: 0.9em;\n    }\n\n    .reflection-hint {\n      background-color: var(--scale-tint-2);\n      padding: 10px;\n      margin-top: 8px;\n      border-left: 3px solid var(--scale-accent);\n      font-size: 0.9em;\n      border-radius: 8px;\n    }\n\n    .reflection-hint strong {\n      color: var(--scale-accent-dark);\n    }\n\n    .cultural-note {\n      background-color: var(--scale-tint);\n      padding: 8px;\n      margin-top: 5px;\n      font-size: 0.85em;\n      border-radius: 8px;\n      border-left: 3px solid var(--scale-accent);\n      color: var(--scale-ink);\n    }\n\n    .expanded-content {\n      font-size: 0.95em;\n      line-height: 1.6;\n      margin-top: 10px;\n      padding: 8px;\n      background-color: var(--scale-tint-2);\n      border-radius: 8px;\n      color: var(--scale-ink);\n    }\n\n    .resource-network-step {\n      display: grid;\n      grid-template-columns: 34px minmax(0, 1fr);\n      gap: 12px;\n      align-items: start;\n      margin: 0 0 26px !important;\n      padding: 0 !important;\n      list-style: none;\n    }\n\n    .resource-network-index {\n      display: grid;\n      place-items: center;\n      width: 32px;\n      height: 32px;\n      border: 1px solid rgba(62, 90, 128, 0.24);\n      border-radius: 50%;\n      background: var(--scale-tint);\n      color: var(--scale-accent-dark);\n      font-size: 0.92rem;\n      font-weight: 700;\n    }\n\n    .resource-network-content {\n      min-width: 0;\n    }\n\n    .resource-network-title {\n      display: block;\n      margin: 2px 0 14px;\n      color: var(--scale-ink);\n      font-size: 1.12em;\n    }\n\n    .resource-network-grid {\n      display: grid;\n      grid-template-columns: repeat(3, minmax(0, 1fr));\n      gap: 12px;\n    }\n\n    .resource-network-card {\n      min-width: 0;\n      padding: 17px 18px;\n      border: 1px solid var(--scale-line);\n      border-radius: 12px;\n      background: var(--scale-surface);\n    }\n\n    .resource-network-card h5 {\n      margin: 0 0 12px;\n      padding-bottom: 9px;\n      border-bottom: 1px solid var(--scale-line);\n      color: var(--scale-accent-dark);\n      font-size: 0.95rem;\n    }\n\n    .resource-network-card ul {\n      margin: 0;\n      padding-left: 1.15rem;\n      color: var(--scale-ink);\n      line-height: 1.75;\n      overflow-wrap: anywhere;\n    }\n\n    .resource-network-card li+li {\n      margin-top: 5px;\n    }\n\n    @media (max-width: 900px) {\n      .resource-network-grid {\n        grid-template-columns: 1fr;\n      }\n    }\n\n    @media (max-width: 650px) {\n      button {\n        margin-bottom: 10px;\n        border-radius: 30px;\n      }\n\n      .question select {\n        width: 100%;\n      }\n\n    }",
+  "actions": {
+    "submitLabel": "计算结果",
+    "resetLabel": "重置问卷",
+    "exportLabel": "保存结果图片"
+  },
+  "resultTitle": "性别认同与相关体验：描述性自评结果",
+  "resultEyebrow": "本次回答中的性别体验维度",
+  "resultSlots": [
+    {
+      "id": "scoreSummary",
+      "heading": ""
+    },
+    {
+      "id": "typeJudgment",
+      "heading": ""
+    },
+    {
+      "id": "mainInterpretation",
+      "heading": ""
+    },
+    {
+      "id": "detailedAnalysis",
+      "heading": ""
+    },
+    {
+      "id": "sectionScores",
+      "heading": ""
+    },
+    {
+      "id": "personalizedSuggestions",
+      "heading": ""
+    }
+  ],
+  "resultDisclaimerHtml": "<strong>免责声明：</strong>本工具仅用于学习和自我反思，不是标准化心理测验，不提供筛查、诊断、身份认证、身份排除或风险预测，也不能替代心理、医疗或法律专业意见。性别认同、性别表达、身体感受和社会压力可能彼此相关，但不能由本结果相互推断。若相关困扰持续影响睡眠、情绪、社交或日常功能，可以寻找尊重性别多样性的专业支持；如出现即时人身安全危险，请联系当地急救或危机支持服务。",
+  "sections": [
+    {
+      "id": "sec-1",
+      "title": "第 1 部分：核心认同的清晰度",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q1",
+          "title": "1.我能用自己的语言描述当前的性别认同，即使不使用现成的身份标签。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察你是否能以自己的方式理解和描述性别认同。任何性别认同都可能更清晰或更模糊，清晰度也会随时间变化。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "title": "2.我能分辨自己是否认同出生时被指派的性别，而不是只根据他人的期待来回答。",
+          "explanationHtml": "<p><strong>本题用意：</strong>把内在认同与外界期待分开。暂时无法判断也是真实且有意义的回答，不需要强行选择一个结论。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "title": "3.我使用的性别标签（如果有）能够较好地贴合我的内在体验。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察现有标签与自我体验的贴合程度。没有使用标签、正在更换标签或不想使用标签，都不代表认同不真实。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q4",
+          "title": "4.即使不考虑家庭、文化和社会期待，我也能分辨自己的性别感受与性别角色要求。",
+          "explanationHtml": "<p><strong>本题用意：</strong>区分“我是谁”与“社会希望我怎样表现”。不符合性别角色本身不能证明任何特定的性别认同。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q5",
+          "title": "5.我能描述哪些性别称呼或身份语言贴合自己，哪些不贴合自己。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察对自己体验的描述，不考察术语知识。任何人都不需要先熟悉性别概念，就能拥有真实的性别认同。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "title": "第 2 部分：超出单一二元的体验",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q6",
+          "title": "6.“男性”或“女性”单独一个标签都无法完整描述我的性别体验。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察二元标签是否足够描述你的体验。分数高只表示描述得不够充分，不自动等同于某个非二元身份。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q7",
+          "title": "7.我感觉自己位于男性和女性之间、两者之外，或不属于单一性别。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察是否存在超出单一二元位置的性别体验。不同人的“之间”和“之外”含义可能完全不同。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q8",
+          "title": "8.“没有性别”或“性别不适用于我”这样的描述，与我的内在体验有共鸣。",
+          "explanationHtml": "<p><strong>本题用意：</strong>单独观察无性别或性别疏离相关体验，不把性别表达中性、对性别议题缺乏兴趣或不喜欢刻板印象与无性别认同混为一谈。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q9",
+          "title": "9.我曾认真考虑过使用非二元、性别酷儿、无性别或其他不属于单一男女性别的词语描述自己。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察身份语言是否提供了有用的自我理解框架。考虑过一个词语不等于必须采用它。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q10",
+          "title": "10.即使没有人要求我选择性别，我仍不会只把自己理解为男性或女性其中之一。",
+          "explanationHtml": "<p><strong>本题用意：</strong>把对外部表格和规范的不满，与更持久的自我性别理解区分开。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "title": "第 3 部分：性别认同的变化",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q11",
+          "title": "11.我的性别认同会随着时间发生变化。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察性别认同本身是否随时间变化。题目不把变化视为混乱或缺乏真实性。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q12",
+          "title": "12.在不同情境下，我的内在性别感会发生变化，而不只是外在表达发生变化。",
+          "explanationHtml": "<p><strong>本题用意：</strong>区分“当天换一种穿搭”与“内在性别感发生变化”。两者都可以存在，但不是同一个现象。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q13",
+          "title": "13.我会在不同时间感到自己更接近不同性别、多个性别，或没有性别。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察变化的方向和范围。流动的频率可以是每天、每周、每月或间隔更长时间一次，不需要符合固定模式。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q14",
+          "title": "14.我的性别感受变化对我来说是内在体验的变化，而不只是为了适应他人的要求。",
+          "explanationHtml": "<p><strong>本题用意：</strong>帮助区分“认同在流动”与“出于安全、工作或关系需要而调整表达”。两种情况都值得记录，但含义不同。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q15",
+          "title": "15.我希望别人允许我在不同阶段使用不同的称呼、名字、代词或性别表达。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察对灵活表达和被灵活对待的需要。表达需求不单独决定性别认同。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "title": "第 4 部分：性别确认与愉悦",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q16",
+          "title": "16.别人使用符合我感受的称呼或代词时，我会感到舒适、轻松或被准确看见。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察性别被确认时的积极体验。没有固定称呼或代词偏好，也可以选择较低分。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q17",
+          "title": "17.以符合我性别感受的方式呈现自己时，我会感觉更自在。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察性别表达与内在体验相互贴合时的舒适感，而不是评价表达是否符合某种性别规范。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q18",
+          "title": "18.想象自己以更符合内在感受的性别生活，会带来持续的轻松或喜悦。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察性别愉悦和未来想象。积极体验可以提供线索，但并不是必须有的“证明”。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q19",
+          "title": "19.在安全场景中被当作我认同的性别对待时，我会产生明显的“这样才对”的感觉。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察社会确认带来的正确感或归属感。若从未有安全的尝试机会，可以选择“不适用/难以判断”。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q20",
+          "title": "20.我能指出至少一种具体的称呼、表达方式或身体状态，会让我在性别上更自在。",
+          "explanationHtml": "<p><strong>本题用意：</strong>把抽象的身份思考连接到可观察的生活体验，帮助发现对自己有帮助的条件，而不是寻找单一答案。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "title": "第 5 部分：性别相关不一致与不适",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q21",
+          "title": "21.在不考虑他人评价时，我仍觉得出生时被指派性别的某些方面与我不一致。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察内在不一致感，而不是把外界歧视造成的不适直接当作认同本身。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q22",
+          "title": "22.身体的某些性征让我感到与自己的性别体验不一致或疏离。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察身体相关的不一致体验。没有身体不适并不否定任何跨性别或非二元认同。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q23",
+          "title": "23.想到一生都按照出生时被指派的性别生活时，我会感到明显的不安、空虚或抗拒。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察对长期生活方向的感受。想象题受当前处境、信息和安全条件影响，不能单独用于身份判断。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q24",
+          "title": "24.性别相关的不适会影响我的情绪、社交、学习、工作或日常生活。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察体验对功能的影响，而不是把痛苦当作认同真实性的必要条件。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q25",
+          "title": "25.即使没有外界评价，我仍会对某些性别相关的身体或社会身份感到不适。",
+          "explanationHtml": "<p><strong>本题用意：</strong>进一步区分内在不一致与单纯害怕被评价、被歧视或不符合性别规范。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-6",
+      "title": "第 6 部分：社会性别化体验与压力",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q26",
+          "title": "26.在称谓、代词、性别分组或他人归类中，我常感到自己被错误理解。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察社会性别化带来的错位体验。这个维度受语言和社会环境影响很大。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q27",
+          "title": "27.他人对我“应该怎样表现”的期待，让我感到性别方面受限。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察性别角色压力，不把对性别角色的反感直接等同于性别认同变化。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q28",
+          "title": "28.我会因为性别认同或表达而担心被误解、嘲笑、排斥或区别对待。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察社会风险和预期压力。高分可能反映环境不安全，并不说明你的认同更强或更真实。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q29",
+          "title": "29.在安全环境中被以我希望的方式对待，会明显改善我的舒适度。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察社会确认对生活体验的影响。没有安全环境时，不要把缺少机会当成没有需求。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q30",
+          "title": "30.我需要隐藏或调整性别相关的表达，以维持居住、人际、学习、工作或人身安全。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察少数压力和现实约束。这个分数更多描述环境与策略，不是身份分类指标。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-7",
+      "title": "第 7 部分：身体关系与改变偏好",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q31",
+          "title": "31.我希望身体的某些性征更接近符合自己性别感受的状态。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察身体改变的方向性需要，不要求对整个身体都感到不适。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q32",
+          "title": "32.我会通过衣物、发型、轮廓、体毛处理或其他方式，减轻身体或性别相关的不适。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察已经采用的应对方式。采用这些方式可能出于表达、舒适或安全等不同原因。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q33",
+          "title": "33.我对激素、手术或其他身体改变的兴趣，主要与自己的身体和性别体验有关。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察医疗或身体改变意向与自我体验之间的主观关联。兴趣、好奇、愿望和具体计划是不同程度，不能混为一谈。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q34",
+          "title": "34.我希望身体减少被他人快速归类为男性或女性的线索，或更接近中性状态。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察中性化需求。没有中性化愿望并不否定非二元认同，二元跨性别者也可能只希望部分改变。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q35",
+          "title": "35.我会因为性别相关的身体特征产生不同于一般外貌不满意的持续不适。",
+          "explanationHtml": "<p><strong>本题用意：</strong>帮助区分一般外貌焦虑与性别相关身体不一致。两者也可能同时存在，不能通过本题自行诊断。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-8",
+      "title": "第 8 部分：表达自主与性别角色压力",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q36",
+          "title": "36.我的服装、发型、声音、行为或兴趣有时不符合出生时被指派性别的常见规范。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察性别表达的多样性。不符合性别规范本身不是性别认同，也不是心理问题。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q37",
+          "title": "37.我会因为不符合性别规范而感到受限、被评价或需要自我审查。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察性别规范带来的压力，而不是评价你的表达是否“正确”。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q38",
+          "title": "38.他人会把我的服装、发型、气质或兴趣误当成我性别认同的证据。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察表达与认同被混淆的经历。表达可以与认同一致，也可以不一致。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q39",
+          "title": "39.我希望不必通过服装、行为或外貌来证明或否定自己的性别。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察对表达自主权的需要。任何性别认同都可以有多种表达方式。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q40",
+          "title": "40.我会因为性别角色要求而压抑自己的真实偏好或生活方式。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察角色规范造成的限制。高分说明需要更多表达空间，不直接指向某个身份标签。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-9",
+      "title": "第 9 部分：探索条件与现实约束",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q41",
+          "title": "41.我难以找到足够可靠、适合自己处境的性别认同相关资料。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察信息资源是否可及。高分表示资料获取存在困难，不代表对性别缺乏兴趣或认同较低。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q42",
+          "title": "42.我因为现实安全、家庭、经济、工作、学习或法律条件，难以尝试想要的性别表达或生活方式。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察现实约束对探索和表达的限制。高分描述的是环境障碍，不代表认同较弱或不够确定。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q43",
+          "title": "43.我缺少可以尊重地讨论性别问题的人、社群或专业支持渠道。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察支持资源不足这一现实条件；高分表示可用支持较少，而不是身份认同或探索意愿较低。没有寻找支持的需要时，可以选择“不适用 / 难以判断”。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q44",
+          "title": "44.我因为时间、金钱、医疗可及性或其他现实条件，难以进一步了解或实践自己想要的性别方向。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察现实条件对探索和实践的限制。高分描述的是资源或机会障碍，不代表认同较弱或不够确定。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        },
+        {
+          "id": "q45",
+          "title": "45.我担心公开或探索性别会带来失去关系、居住、学习、工作或经济支持等后果。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察现实风险和对失去支持的担忧。高分描述的是环境压力，不代表认同较弱或不够确定。</p>\n            <p><strong>回答边界：</strong>请按题干所描述的体验作答。分数只描述这一题相关体验的频率或符合程度，不能单独推出身份；没有相关经历时请选择“不适用 / 难以判断”。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 大多不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 比较符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 大多符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            },
+            {
+              "value": "na",
+              "label": "不适用 / 难以判断 / 没有相关经历"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

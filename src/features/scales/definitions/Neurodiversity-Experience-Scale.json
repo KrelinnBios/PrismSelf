@@ -1,0 +1,3946 @@
+{
+  "slug": "Neurodiversity-Experience-Scale",
+  "title": "神经多样性体验自评量表",
+  "formId": "neurodiversityQuiz",
+  "resultId": "result",
+  "storageKey": "neurodiversityExperienceAnswersV3",
+  "totalQuestions": 120,
+  "introHtml": "<h2>关键概念与使用指南</h2>\n    <p>神经多样性（Neurodiversity）用于描述人类在感知、注意、学习、沟通、行动和调节方式上的自然差异。本量表参考 NIH Style Guide 的 <a href=\"https://www.nih.gov/nih-style-guide/autism\" target=\"_blank\" rel=\"noopener noreferrer\"><em>Autism</em></a> 条目、美国国家心理健康研究所的 <a href=\"https://www.nimh.nih.gov/health/publications/autism-spectrum-disorder\" target=\"_blank\" rel=\"noopener noreferrer\"><em>Autism Spectrum Disorder</em></a> 与 <a href=\"https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know\" target=\"_blank\" rel=\"noopener noreferrer\"><em>Attention-Deficit/Hyperactivity Disorder: What You Need to Know</em></a> 概览，以及 MacLennan, O’Brien, and Tavassoli (2022) 的 <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9213348/\" target=\"_blank\" rel=\"noopener noreferrer\"><em>In Our Own Words: The Complex Sensory Experiences of Autistic Adults</em></a> 和 Hull et al. (2019) 的 <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC6394586/\" target=\"_blank\" rel=\"noopener noreferrer\"><em>Development and Validation of the Camouflaging Autistic Traits Questionnaire (CAT-Q)</em></a> 所提供的研究框架。</p>\n    <p><strong>神经多样性并非一种单一诊断或固定类型</strong>，不同体验可能彼此交错，也可能受到年龄、环境要求、睡眠、压力和可用支持影响。本量表不设置“神经多样性总分”，而是分别呈现八个连续变化的观察维度。分数高低描述相应体验出现的频率、强度或支持需求，不代表缺陷、能力高低或身份归属。</p>\n    <p><strong>为便于理解，下面简要介绍量表涉及的八个核心观察维度：</strong></p>\n    <details class=\"scale-concept-details\">\n      <summary>点击展开（附解释说明）</summary>\n      <div class=\"scale-concept-content\">\n        <ul>\n          <li><strong>感官加工（Sensory Processing）</strong>：观察声音、光线、触感、气味、身体内部信号与刺激寻求。</li>\n          <li><strong>注意调节（Attention Regulation）</strong>：观察注意启动、维持、转移、兴趣驱动和刺激需求。</li>\n          <li><strong>执行功能（Executive Functioning）</strong>：观察任务分解、工作记忆、时间感、步骤排序和外部支持。</li>\n          <li><strong>沟通加工（Communication Processing）</strong>：观察暗示理解、表达组织、交流节奏和沟通媒介偏好。</li>\n          <li><strong>规律与转换（Routine and Transition）</strong>：观察计划变化、活动切换、陌生环境和决策负荷。</li>\n          <li><strong>活动与冲动调节（Activity and Impulse Regulation）</strong>：观察身体活动、等待、回应抑制、行动节奏和风险复核。</li>\n          <li><strong>情绪过载（Emotional Overload）</strong>：观察负荷累积、表达能力变化、早期信号和恢复时间。</li>\n          <li><strong>掩饰与恢复（Masking and Recovery）</strong>：观察模仿、监控、隐藏需要及维持社会表现的成本。</li>\n        </ul>\n      </div>\n    </details>\n    <p><strong>重要提示：</strong>这些体验也可能受到焦虑、抑郁、创伤、慢性压力、身体状况、药物或生活环境影响。自闭症和 ADHD 等正式评估需要结合发展史、多个生活场景、功能影响及其他可能原因，不能由本站结果替代。请把结果理解为整理环境负荷、自我调节方式和支持需求的线索；如果相关体验持续造成明显困扰或功能受损，可以考虑向合适的专业人员求助。</p>\n    <p><strong>计分与解释边界：</strong>本页为本站自编问卷，未提供信度、效度、常模或筛查准确性研究。八个维度不是神经多样性的完整分类，也不是自闭症或 ADHD 的诊断分量表。题目同时涉及体验、偏好、困难与环境影响，均值不能单独量化频率、严重程度或支持需求；“高频或高负荷”等分档仅为本站阅读提示。高分不能确认诊断，低分也不能排除实际困难。</p>\n    <p><strong>概念来源与用途：</strong>上文 NIMH 资料用于说明自闭症与 ADHD 的基本概念；感官研究用于理解相关经验，CAT-Q 研究针对其自身问卷。它们均未验证本站这 120 道题、八维结构、组合解释或分档界值。</p>\n    <p><strong>使用指南：</strong>本量表共包含 120 道题目，分为八个部分，每个部分对应一个观察维度并包含 15 题。全部中文情境题均由本站独立编写，并非任何临床量表的官方中文版，也未经相关机构或作者认证。请根据过去六个月中较稳定、较自然的真实体验选择 0–5 分（0 分＝完全不符合，5 分＝完全符合）。点击题目可展开详细解释，按“本题用意”和“具体案例”两部分呈现。完成所有题目后，点击“计算结果”即可查看八维体验画像、分维度分析和支持建议。本工具用于学习和自我探索，不是标准化心理测验，也不用于诊断、筛查或证明任何身份。</p>\n    <p><strong>温馨提示：</strong>作答进度仅暂存在当前标签页，刷新后可继续；返回主页、离开或关闭页面后清除。隐私模式或浏览器存储受限时，进度可能丢失。建议使用电脑浏览器，手机也可作答。</p>",
+  "customCss": "body {\n      line-height: 1.7;\n      max-width: 1100px;\n      margin: 0 auto;\n      padding: 20px;\n    }\n\n    *,\n    *::before,\n    *::after {\n      box-sizing: border-box;\n    }\n\n    .result-top-grid > *,\n    .radar-wrapper,\n    .radar-wrapper canvas {\n      min-width: 0;\n      max-width: 100% !important;\n    }\n\n    .question {\n      margin-bottom: 28px;\n    }\n\n    .question-title {\n      display: block;\n      margin-bottom: 8px;\n      padding: 10px 14px;\n      font-size: 1.05rem;\n      font-weight: 600;\n      line-height: 1.65;\n      cursor: pointer;\n      user-select: none;\n    }\n\n    .q-number {\n      margin-right: 8px;\n      font-weight: 700;\n    }\n\n    .question select {\n      width: 220px;\n      padding: 10px;\n      font-size: 1rem;\n    }\n\n    button {\n      padding: 12px 28px;\n      cursor: pointer;\n      font-size: 0.95rem;\n      font-weight: 500;\n      transition: transform 0.2s ease;\n    }\n\n    button:hover {\n      transform: translateY(-1px);\n    }\n\n    .intro,\n    .explanation {\n      padding: 20px 24px;\n      margin-bottom: 20px;\n    }\n\n    .explanation {\n      display: none;\n      margin-top: 12px;\n    }\n\n    .explanation.show {\n      display: block;\n    }\n\n    .result {\n      display: none;\n      padding: 40px;\n      margin-top: 40px;\n    }\n\n    .global-progress {\n      position: sticky;\n      top: 0;\n      z-index: 10;\n    }\n\n    .dimension-intro {\n      margin: -4px 0 24px;\n      color: var(--scale-muted);\n    }\n\n    .result-top-grid {\n      display: grid;\n      grid-template-columns: 3fr 2fr;\n      align-items: stretch;\n      gap: 22px;\n      margin-bottom: 14px;\n    }\n\n    .radar-container {\n      padding: 20px;\n      border: 1px solid var(--scale-line);\n      border-radius: 14px;\n      display: flex;\n      justify-content: center;\n      align-items: center;\n      background: var(--scale-surface);\n    }\n\n    .radar-wrapper {\n      width: 100%;\n      max-width: 340px;\n      aspect-ratio: 1 / 1;\n    }\n\n    .result table {\n      width: 100%;\n      border-collapse: collapse;\n      margin-top: 20px;\n      border-radius: 12px;\n      overflow: hidden;\n      box-shadow: 0 2px 8px rgba(0, 0, 0, .04);\n    }\n\n    .result th {\n      padding: 14px 16px;\n      font-weight: 600;\n      text-align: left;\n    }\n\n    .result td {\n      padding: 14px 16px;\n      border-bottom: 1px solid var(--scale-line);\n      font-size: .95em;\n      vertical-align: top;\n    }\n\n    .result tr:last-child td {\n      border-bottom: none;\n    }\n\n    .insight-card {\n      padding: 18px 22px;\n      margin: 14px 0;\n      border: 1px solid var(--scale-line);\n      border-radius: 14px;\n      background: var(--scale-surface);\n    }\n\n    .insight-card h3 {\n      margin-top: 0;\n      margin-bottom: 12px;\n      border-bottom: none;\n    }\n\n    .action-box {\n      padding: 28px;\n      margin-top: 15px;\n    }\n\n    .nd-reflection-actions {\n      margin-bottom: 0;\n    }\n\n    .nd-action-item + .nd-action-item {\n      margin-top: 18px;\n    }\n\n    .nd-action-item h4 {\n      margin: 0 0 8px;\n      font-size: 1.02em;\n      line-height: 1.55;\n    }\n\n    .nd-action-item p {\n      margin: 0;\n    }\n\n    #currentProfileAnalysis > .insight-card,\n    #mainInterpretation > .insight-card,\n    #deepPersonalAnalysis > .insight-card {\n      min-height: 0 !important;\n      height: auto !important;\n    }\n\n    .result .insight-card > :last-child,\n    .result .action-box > :last-child {\n      margin-bottom: 0 !important;\n    }\n\n\n    #currentProfileAnalysis > .insight-card:first-child,\n    #mainInterpretation > .insight-card:first-child,\n    #deepPersonalAnalysis > .insight-card:first-child,\n    #personalizedSuggestions > .insight-card:first-child {\n      margin-top: 14px !important;\n      padding-top: 18px !important;\n    }\n\n    .result .insight-card > .result-section-heading:first-child {\n      margin-top: 0 !important;\n      padding-top: 0 !important;\n    }\n\n    #typeJudgment {\n      margin-top: 18px;\n    }\n\n    #typeJudgment p {\n      margin: 0;\n      line-height: 1.8;\n    }\n\n    #typeJudgment p + p {\n      margin-top: 8px;\n    }\n\n    .result .insight-card p,\n    .result .action-box p,\n    .result .insight-card li {\n      letter-spacing: .035em;\n      line-height: 1.72;\n    }\n\n    .nd-judgment {\n      margin-top: 18px;\n      padding: 18px 20px;\n      border: 1px solid var(--scale-line);\n      border-radius: 12px;\n      background: var(--scale-tint-2);\n    }\n\n\n\n    /* 结果首屏摘要：组件使用纯文本渲染，关键词在渲染后由 JS 安全加粗 */\n    .result-summary-panel #scoreSummary p strong {\n      font-weight: 700;\n      color: var(--scale-text, inherit);\n    }\n\n    .nd-judgment strong {\n      color: var(--scale-accent-dark);\n    }\n\n    .nd-judgment-kicker {\n      margin: 0 0 4px !important;\n      color: var(--scale-muted);\n      font-size: .82rem;\n      font-weight: 700;\n      letter-spacing: .08em;\n    }\n\n    .nd-judgment h3 {\n      margin: 0 0 10px;\n      border: 0;\n      padding: 0;\n      font-size: 1.18rem;\n    }\n\n    .nd-summary-points {\n      display: grid;\n      grid-template-columns: repeat(3, minmax(0, 1fr));\n      gap: 10px;\n      margin-top: 16px;\n    }\n\n    .nd-summary-point {\n      min-width: 0;\n      padding: 12px 14px;\n      border: 1px solid var(--scale-line);\n      border-radius: 10px;\n      background: var(--scale-surface);\n    }\n\n    .nd-summary-point span {\n      display: block;\n      margin-bottom: 4px;\n      color: var(--scale-muted);\n      font-size: .78rem;\n    }\n\n    .nd-summary-point strong {\n      display: block;\n      font-size: .9rem;\n      line-height: 1.5;\n    }\n\n    .nd-judgment-note {\n      margin-top: 14px !important;\n      color: var(--scale-muted);\n      font-size: .88rem;\n    }\n\n    .nd-profile-row {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin: 12px 0 16px;\n    }\n\n    .nd-combination-card {\n      margin-top: 0;\n    }\n\n    .nd-combination-title {\n      margin: 0 0 10px;\n      font-size: 1.08em;\n    }\n\n    .nd-dimension-detail {\n      margin-top: 14px;\n      padding: 20px 24px;\n      min-height: 0 !important;\n      height: auto !important;\n      align-self: start;\n    }\n\n    .nd-dimension-detail > p:first-of-type {\n      margin-top: 10px;\n      margin-bottom: 12px;\n    }\n\n    .nd-dimension-detail > :last-child {\n      margin-bottom: 0 !important;\n    }\n\n    .nd-signal-grid {\n      display: grid;\n      grid-template-columns: repeat(3, minmax(0, 1fr));\n      gap: 12px;\n      margin-top: 12px;\n    }\n\n    .nd-signal-card {\n      min-width: 0;\n      padding: 15px 16px;\n      border: 1px solid var(--scale-line);\n      border-radius: 12px;\n      background: var(--scale-tint-2);\n      min-height: 0;\n    }\n\n    .nd-signal-card h4 {\n      margin: 0 0 7px;\n      font-size: 1em;\n    }\n\n    .nd-signal-card p {\n      margin: 0;\n      font-size: .92em;\n      line-height: 1.62;\n    }\n\n    .nd-dimension-detail > p:not(:first-of-type) {\n      margin-top: 12px;\n      margin-bottom: 0;\n    }\n\n    .nd-dimension-reflection {\n      margin-top: 12px !important;\n      margin-bottom: 0 !important;\n      padding-top: 12px;\n      border-top: 1px solid var(--scale-line);\n    }\n\n    .nd-context-grid {\n      display: grid;\n      grid-template-columns: repeat(2, minmax(0, 1fr));\n      gap: 14px;\n      margin-top: 18px;\n    }\n\n    .nd-context-card {\n      padding: 20px 22px;\n      border: 1px solid var(--scale-line);\n      border-radius: 14px;\n      background: var(--scale-surface);\n    }\n\n    .nd-context-card h4 {\n      margin: 0 0 10px;\n    }\n\n    .nd-context-card p {\n      margin: 8px 0 0;\n      line-height: 1.75;\n    }\n\n    .nd-support-grid {\n      display: grid;\n      grid-template-columns: repeat(3, minmax(0, 1fr));\n      gap: 14px;\n      margin-top: 18px;\n    }\n\n    .nd-support-card {\n      min-width: 0;\n      padding: 20px;\n      border: 1px solid var(--scale-line);\n      border-radius: 14px;\n      background: var(--scale-surface);\n    }\n\n    .nd-support-card h4 {\n      margin: 0 0 8px;\n    }\n\n    .nd-support-card ul {\n      margin-bottom: 0;\n      padding-left: 1.2em;\n    }\n\n    .nd-method-bands {\n      display: grid;\n      grid-template-columns: repeat(4, minmax(0, 1fr));\n      gap: 10px;\n      margin: 16px 0;\n    }\n\n    .nd-method-band {\n      padding: 12px 14px;\n      border: 1px solid var(--scale-line);\n      border-radius: 10px;\n      background: var(--scale-surface);\n      font-size: .9em;\n    }\n\n    @media (max-width: 850px) {\n      .result-top-grid {\n        grid-template-columns: 1fr;\n      }\n\n      .radar-wrapper {\n        max-width: 420px;\n      }\n\n      .nd-signal-grid,\n      .nd-support-grid,\n      .nd-context-grid,\n      .nd-method-bands,\n      .nd-summary-points {\n        grid-template-columns: 1fr;\n      }\n    }\n\n    @media (max-width: 650px) {\n      .intro,\n      .result {\n        padding: 20px 16px;\n      }\n\n      .question-title {\n        padding-inline: 8px;\n      }\n\n      .question select {\n        width: 100%;\n      }\n    }\n/* Result cards: keep the same compact, content-driven rhythm as the Big Five report. */\n    .result #currentProfileAnalysis > .insight-card,\n    .result #mainInterpretation > .insight-card,\n    .result #deepPersonalAnalysis > .insight-card,\n    .result #personalizedSuggestions > .action-box {\n      min-height: 0 !important;\n      height: auto !important;\n      padding: 18px 22px !important;\n      margin: 16px 0 !important;\n    }\n\n    .result #currentProfileAnalysis > .insight-card > :first-child,\n    .result #mainInterpretation > .insight-card > :first-child,\n    .result #deepPersonalAnalysis > .insight-card > :first-child,\n    .result #personalizedSuggestions > .action-box > :first-child {\n      margin-top: 0 !important;\n      padding-top: 0 !important;\n    }\n\n    .result #currentProfileAnalysis .result-section-heading,\n    .result #mainInterpretation .result-section-heading,\n    .result #personalizedSuggestions + .result-section-heading,\n    .result .nd-dimension-detail .result-section-heading {\n      margin-top: 0 !important;\n      padding-top: 0 !important;\n    }\n\n    .result #currentProfileAnalysis > .insight-card > h3,\n    .result #mainInterpretation > .insight-card > h3 {\n      margin: 0 0 12px !important;\n    }\n\n    .result #currentProfileAnalysis > .insight-card > p,\n    .result #mainInterpretation > .insight-card > p {\n      margin: 8px 0 0 !important;\n    }\n\n    .result #currentProfileAnalysis > .insight-card > h3 + p,\n    .result #mainInterpretation > .insight-card > h3 + p {\n      margin-top: 0 !important;\n    }\n\n    .result .nd-dimension-detail {\n      padding: 18px 22px !important;\n      margin: 12px 0 !important;\n      min-height: 0 !important;\n      height: auto !important;\n    }\n\n    .result .nd-dimension-detail > :first-child {\n      margin-top: 0 !important;\n      padding-top: 0 !important;\n    }\n\n    .result .nd-dimension-detail > p:first-of-type {\n      margin: 8px 0 10px !important;\n    }\n\n    .result .nd-signal-grid {\n      margin-top: 10px !important;\n      gap: 10px !important;\n    }\n\n    .result .nd-signal-card {\n      padding: 13px 15px !important;\n      min-height: 0 !important;\n      height: auto !important;\n    }\n\n    .result .nd-dimension-reflection {\n      margin-top: 10px !important;\n      padding-top: 10px !important;\n    }\n\n    .result .nd-action-item + .nd-action-item {\n      margin-top: 18px !important;\n    }",
+  "actions": {
+    "submitLabel": "计算结果",
+    "resetLabel": "重置问卷",
+    "exportLabel": "保存结果"
+  },
+  "resultTitle": "神经多样性体验自评结果",
+  "resultEyebrow": "本次多维体验画像",
+  "resultSlots": [
+    {
+      "id": "scoreSummary",
+      "heading": ""
+    },
+    {
+      "id": "typeJudgment",
+      "heading": ""
+    },
+    {
+      "id": "currentProfileAnalysis",
+      "heading": ""
+    },
+    {
+      "id": "mainInterpretation",
+      "heading": ""
+    },
+    {
+      "id": "deepPersonalAnalysis",
+      "heading": ""
+    },
+    {
+      "id": "sectionScores",
+      "heading": ""
+    },
+    {
+      "id": "personalizedSuggestions",
+      "heading": ""
+    }
+  ],
+  "resultDisclaimerHtml": "",
+  "sections": [
+    {
+      "id": "sec-1",
+      "title": "第一部分：感官加工（1–15题）",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q1",
+          "title": "1.在多人交谈、交通工具或开放办公区等声音复杂的环境中，我很难过滤背景声音。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察听觉信息同时出现时的筛选负荷。判断重点不是刺激是否客观强烈，而是筛选、察觉或调节它时需要多少额外精力，以及环境调整能否明显改变表现。</p><p><strong>具体案例：</strong>例一：能听见每桌谈话，却难以跟上眼前的人，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "title": "2.某些光线、衣物材质、触碰、气味或温度会让我明显不适，甚至需要立刻离开。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察不同感官通道的高敏感体验。判断重点不是刺激是否客观强烈，而是筛选、察觉或调节它时需要多少额外精力，以及环境调整能否明显改变表现。</p><p><strong>具体案例：</strong>例一：荧光灯、衣领标签或香水让我难以继续手头活动，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "title": "3.我会注意到别人似乎没有察觉的细小声音、视觉变化、气味或触感。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察对细微刺激的察觉程度。判断重点不是刺激是否客观强烈，而是筛选、察觉或调节它时需要多少额外精力，以及环境调整能否明显改变表现。</p><p><strong>具体案例：</strong>例一：先听见电器声，或很快发现房间陈设的变化，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q4",
+          "title": "4.我有时很晚才察觉饥饿、口渴、疲劳、疼痛或需要上厕所。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察对身体内部信号的察觉是否延迟或不稳定。判断重点不是刺激是否客观强烈，而是筛选、察觉或调节它时需要多少额外精力，以及环境调整能否明显改变表现。</p><p><strong>具体案例：</strong>例一：直到头痛、发抖或非常疲惫时才意识到需要休息，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q5",
+          "title": "5.我会主动寻找特定声音、触感、压力、动作或视觉刺激来保持清醒或平静。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察感官寻求和自我调节方式。判断重点不是刺激是否客观强烈，而是筛选、察觉或调节它时需要多少额外精力，以及环境调整能否明显改变表现。</p><p><strong>具体案例：</strong>例一：反复听同一段音乐、转笔、走动或使用有重量的物品，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q6",
+          "title": "6.如果不能调整声音、光线、座位、衣物或活动节奏，我完成事情会困难很多。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察环境适配对日常功能的影响。判断重点不是刺激是否客观强烈，而是筛选、察觉或调节它时需要多少额外精力，以及环境调整能否明显改变表现。</p><p><strong>具体案例：</strong>例一：换到安静角落或戴耳机后，专注和耐受度明显改善，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q7",
+          "title": "7.同时出现多种感官输入时，我会很快疲惫、烦躁或难以组织行动。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察多通道刺激叠加后的整体负荷。判断重点不是刺激是否客观强烈，而是筛选、察觉或调节它时需要多少额外精力，以及环境调整能否明显改变表现。</p><p><strong>具体案例：</strong>例一：商场里的灯光、音乐、人群和气味叠加后，让我难以继续购物，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q8",
+          "title": "8.我对刺激的需求并不固定，有时主动寻找强烈输入，有时又必须完全避开。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察感官阈值是否随状态和情境变化。判断重点不是刺激是否客观强烈，而是筛选、察觉或调节它时需要多少额外精力，以及环境调整能否明显改变表现。</p><p><strong>具体案例：</strong>例一：清醒时喜欢大声音乐，疲惫时同样音量却难以忍受，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q9",
+          "title": "9.某些重复、尖锐或突发的声音会迅速占满我的注意，使我难以继续思考。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察特定听觉刺激是否产生强烈且难以忽略的反应。判断重点不是刺激是否客观强烈，而是筛选、察觉或调节它时需要多少额外精力，以及环境调整能否明显改变表现。</p><p><strong>具体案例：</strong>例一：钟表声、咀嚼声或突然的提示音出现后，原本正在进行的阅读便无法继续，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q10",
+          "title": "10.别人主动触碰我时，我的反应可能与自己主动接触同样材质时很不一样。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察刺激是否可预测、可控制，以及这对触觉耐受度的影响。判断重点不是刺激是否客观强烈，而是筛选、察觉或调节它时需要多少额外精力，以及环境调整能否明显改变表现。</p><p><strong>具体案例：</strong>例一：自己盖毯子很舒适，但没有预告的拍肩会让身体立刻紧绷，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q11",
+          "title": "11.身体不舒服时，我有时知道“哪里不对”，却很难判断是疼痛、疲劳、焦虑还是其他需要。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察内部身体信号的辨认与命名难度。判断重点不是刺激是否客观强烈，而是筛选、察觉或调节它时需要多少额外精力，以及环境调整能否明显改变表现。</p><p><strong>具体案例：</strong>例一：整晚坐立不安，后来才发现自己其实是胃痛或过度疲劳，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q12",
+          "title": "12.我可能没有及时察觉环境过冷、过热或身体已经出现轻微受伤。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察对温度、疼痛和身体变化的低察觉经验。判断重点不是刺激是否客观强烈，而是筛选、察觉或调节它时需要多少额外精力，以及环境调整能否明显改变表现。</p><p><strong>具体案例：</strong>例一：别人已经觉得房间很冷，我直到手脚僵硬才注意到需要加衣，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q13",
+          "title": "13.为了入睡、工作或恢复，我常需要非常具体且可重复的感官条件。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察稳定感官配置对进入某种状态的重要性。判断重点不是刺激是否客观强烈，而是筛选、察觉或调节它时需要多少额外精力，以及环境调整能否明显改变表现。</p><p><strong>具体案例：</strong>例一：只有固定亮度、背景声音、被褥触感或室温合适时，才比较容易放松，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q14",
+          "title": "14.离开高刺激环境后，声音、光线或触感带来的紧张仍会在身体里持续一段时间。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察感官负荷是否会延迟消退、不断累积。判断重点不是刺激是否客观强烈，而是筛选、察觉或调节它时需要多少额外精力，以及环境调整能否明显改变表现。</p><p><strong>具体案例：</strong>例一：已经回到安静房间，耳边仍像很吵，身体也难以马上松下来，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q15",
+          "title": "15.当刺激较轻或别人没有明确提醒时，我可能没有注意到有人叫我、气味变化或物品碰到身体。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察对部分外部刺激的低反应或察觉延迟。判断重点不是刺激是否客观强烈，而是筛选、察觉或调节它时需要多少额外精力，以及环境调整能否明显改变表现。</p><p><strong>具体案例：</strong>例一：专注做事时别人连续叫了几次名字，我直到对方走近才发现，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "title": "第二部分：注意与兴趣调节（16–30题）",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q16",
+          "title": "16.即使任务很重要，只要它重复、模糊或缺少即时反馈，我也很难开始或持续投入。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察注意是否更依赖兴趣、清晰度和即时反馈。判断重点不是“是否足够认真”，而是注意能否按意愿启动、维持和转移，以及兴趣、紧迫感或外部结构会怎样改变表现。</p><p><strong>具体案例：</strong>例一：知道必须回复邮件，却不断延后打开，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q17",
+          "title": "17.周围的声音、通知、动作或脑中的想法很容易把我的注意带走。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察外部与内部刺激造成的分心。判断重点不是“是否足够认真”，而是注意能否按意愿启动、维持和转移，以及兴趣、紧迫感或外部结构会怎样改变表现。</p><p><strong>具体案例：</strong>例一：读一段文字时被提示音打断，之后很难接回原处，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q18",
+          "title": "18.遇到感兴趣的内容时，我会专注很久，并忽略时间、身体需要或其他安排。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察高度专注对时间和任务切换的影响。判断重点不是“是否足够认真”，而是注意能否按意愿启动、维持和转移，以及兴趣、紧迫感或外部结构会怎样改变表现。</p><p><strong>具体案例：</strong>例一：研究一个主题数小时，直到很晚才发现没有吃饭，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q19",
+          "title": "19.我的注意状态波动很大：同一件事有时能迅速完成，有时却几乎无法推进。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察注意调节随情境与状态变化的程度。判断重点不是“是否足够认真”，而是注意能否按意愿启动、维持和转移，以及兴趣、紧迫感或外部结构会怎样改变表现。</p><p><strong>具体案例：</strong>例一：昨天能完成的例行任务，今天需要很大启动成本，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q20",
+          "title": "20.保持静坐或等待时，我常需要活动身体、摆弄物品或获得额外刺激。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察活动和刺激是否帮助维持唤醒与注意。判断重点不是“是否足够认真”，而是注意能否按意愿启动、维持和转移，以及兴趣、紧迫感或外部结构会怎样改变表现。</p><p><strong>具体案例：</strong>例一：开会时涂画、转笔或走动反而更能听进去，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q21",
+          "title": "21.阅读、听课或对话进行一段时间后，我会发现自己失去了内容线索。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察持续注意和信息跟踪。判断重点不是“是否足够认真”，而是注意能否按意愿启动、维持和转移，以及兴趣、紧迫感或外部结构会怎样改变表现。</p><p><strong>具体案例：</strong>例一：听见每句话，却突然不知道前后在讨论什么，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q22",
+          "title": "22.即使我想转移注意，也常被当前兴趣、念头或活动牢牢吸住。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察注意能否按意愿转移。判断重点不是“是否足够认真”，而是注意能否按意愿启动、维持和转移，以及兴趣、紧迫感或外部结构会怎样改变表现。</p><p><strong>具体案例：</strong>例一：已经决定去睡觉，却仍不断继续查同一主题，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q23",
+          "title": "23.临近截止、内容新鲜或有人一起时，我的专注和行动力会明显提高。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察紧迫感、新奇性和共同参与对注意的调节作用。判断重点不是“是否足够认真”，而是注意能否按意愿启动、维持和转移，以及兴趣、紧迫感或外部结构会怎样改变表现。</p><p><strong>具体案例：</strong>例一：平时难以开始的任务，在最后期限或共同工作时迅速推进，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q24",
+          "title": "24.处理细节时，我可能投入很多注意，却忘记当前任务真正要完成的目标。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察注意是否容易停留在局部信息而偏离整体方向。判断重点不是“是否足够认真”，而是注意能否按意愿启动、维持和转移，以及兴趣、紧迫感或外部结构会怎样改变表现。</p><p><strong>具体案例：</strong>例一：为文档格式调整很久，最后才发现主要内容还没有写完，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q25",
+          "title": "25.听到包含多个步骤的口头说明时，我常在后半段失去前面的信息。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察持续注意与工作记忆同时承载信息时的负荷。判断重点不是“是否足够认真”，而是注意能否按意愿启动、维持和转移，以及兴趣、紧迫感或外部结构会怎样改变表现。</p><p><strong>具体案例：</strong>例一：对方说完取物、填写和提交三个步骤后，我只记得最后一个，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q26",
+          "title": "26.一旦被消息或临时问题打断，我往往需要很久才能重新进入原来的专注状态。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察注意中断后的恢复与重新定位成本。判断重点不是“是否足够认真”，而是注意能否按意愿启动、维持和转移，以及兴趣、紧迫感或外部结构会怎样改变表现。</p><p><strong>具体案例：</strong>例一：回复一条消息只用两分钟，回到报告时却要重新读很久，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q27",
+          "title": "27.任务是否有趣，常常比它是否重要更能决定我能不能集中注意。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察注意分配是否明显受到兴趣和即时回报驱动。判断重点不是“是否足够认真”，而是注意能否按意愿启动、维持和转移，以及兴趣、紧迫感或外部结构会怎样改变表现。</p><p><strong>具体案例：</strong>例一：可以连续研究兴趣主题，却很难专心处理当天必须完成的表格，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q28",
+          "title": "28.刺激太少时，我会不自觉地切换页面、寻找新内容或同时做几件事。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察低刺激环境下主动寻找新输入的倾向。判断重点不是“是否足够认真”，而是注意能否按意愿启动、维持和转移，以及兴趣、紧迫感或外部结构会怎样改变表现。</p><p><strong>具体案例：</strong>例一：看节奏较慢的课程时不断查看手机，加入涂画或走动后反而更能听进去，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q29",
+          "title": "29.我可能反复读同一段文字或听同一句话，却发现内容没有真正进入理解。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察注意在表面停留但信息没有持续加工的情况。判断重点不是“是否足够认真”，而是注意能否按意愿启动、维持和转移，以及兴趣、紧迫感或外部结构会怎样改变表现。</p><p><strong>具体案例：</strong>例一：眼睛已经读完一页，回头却说不出这一页讲了什么，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q30",
+          "title": "30.使用计时器、背景声音、身体活动或与人共同工作时，我的专注表现会像换了一个状态。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察外部调节条件对注意稳定性的显著影响。判断重点不是“是否足够认真”，而是注意能否按意愿启动、维持和转移，以及兴趣、紧迫感或外部结构会怎样改变表现。</p><p><strong>具体案例：</strong>例一：独自安静写作很难推进，开着固定音乐与朋友一起工作时却能持续完成，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "title": "第三部分：执行功能与日常组织（31–45题）",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q31",
+          "title": "31.面对步骤很多或定义不清的任务时，我很难判断从哪里开始。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察任务分解和行动启动。判断重点是从知道该做什么到实际完成之间需要多少外部支架，而不是把困难简单归结为懒惰或缺乏责任心。</p><p><strong>具体案例：</strong>例一：“整理房间”过于庞大，直到有人帮忙拆成小步骤才开始，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q32",
+          "title": "32.进行一项活动时，我容易忘记刚才准备做什么，或遗漏中间步骤。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察工作记忆在实际任务中的负荷。判断重点是从知道该做什么到实际完成之间需要多少外部支架，而不是把困难简单归结为懒惰或缺乏责任心。</p><p><strong>具体案例：</strong>例一：走进另一个房间后忘记来意，做饭时漏掉一个步骤，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q33",
+          "title": "33.我常低估或高估事情所需时间，也不容易感觉时间已经过去多久。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察时间估计和时间流逝感。判断重点是从知道该做什么到实际完成之间需要多少外部支架，而不是把困难简单归结为懒惰或缺乏责任心。</p><p><strong>具体案例：</strong>例一：以为十分钟能完成的准备实际用了四十分钟，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q34",
+          "title": "34.如果没有提醒、固定位置或外部系统，我容易忘记物品、约定或截止时间。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察日常记忆对外部支持的依赖。判断重点是从知道该做什么到实际完成之间需要多少外部支架，而不是把困难简单归结为懒惰或缺乏责任心。</p><p><strong>具体案例：</strong>例一：看见物品才想起任务，收进柜子后便不再想到，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q35",
+          "title": "35.同时处理多个步骤、优先级或规则时，我容易卡住、漏项或反复确认。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察排序、切换和多步骤协调负荷。判断重点是从知道该做什么到实际完成之间需要多少外部支架，而不是把困难简单归结为懒惰或缺乏责任心。</p><p><strong>具体案例：</strong>例一：需要比较多个条件的行政流程让我迟迟无法提交，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q36",
+          "title": "36.即使我清楚想做什么，也经常需要清单、计时器、陪伴或固定流程才能落实。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察意图与行动之间是否需要外部支架。判断重点是从知道该做什么到实际完成之间需要多少外部支架，而不是把困难简单归结为懒惰或缺乏责任心。</p><p><strong>具体案例：</strong>例一：有人在旁各自工作时，比独自开始容易很多，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q37",
+          "title": "37.我会花很多精力建立整理系统，但维持、更新或重新使用这些系统仍然困难。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察组织工具本身是否也产生维护负荷。判断重点是从知道该做什么到实际完成之间需要多少外部支架，而不是把困难简单归结为懒惰或缺乏责任心。</p><p><strong>具体案例：</strong>例一：认真设计了清单和文件夹，几天后却忘了查看或无法持续分类，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q38",
+          "title": "38.洗衣、做饭、回消息、缴费等重复日常事项会持续占用我大量管理精力。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察低新奇度生活维护任务的执行成本。判断重点是从知道该做什么到实际完成之间需要多少外部支架，而不是把困难简单归结为懒惰或缺乏责任心。</p><p><strong>具体案例：</strong>例一：每项任务看起来都不难，但组合起来经常超出可用精力，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q39",
+          "title": "39.任务包含前后依赖关系时，我很难同时记住顺序、条件和下一步。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察多步骤任务中的排序与依赖管理负荷。判断重点是从知道该做什么到实际完成之间需要多少外部支架，而不是把困难简单归结为懒惰或缺乏责任心。</p><p><strong>具体案例：</strong>例一：准备出门时要先充电、再下载资料、最后带上设备，其中一步很容易被遗漏，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q40",
+          "title": "40.同时有几件重要事情时，我会花很多时间判断优先级，却仍然无法开始。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察优先级比较和决策启动之间的阻塞。判断重点是从知道该做什么到实际完成之间需要多少外部支架，而不是把困难简单归结为懒惰或缺乏责任心。</p><p><strong>具体案例：</strong>例一：三项工作都临近截止，我不断重排清单，结果一项也没有真正推进，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q41",
+          "title": "41.完成主要任务后，收尾、归档、清理或提交这些最后步骤对我尤其困难。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察任务结束阶段的持续执行与闭环能力。判断重点是从知道该做什么到实际完成之间需要多少外部支架，而不是把困难简单归结为懒惰或缺乏责任心。</p><p><strong>具体案例：</strong>例一：报告已经写完，却因为忘记命名、上传或发送而错过截止时间，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q42",
+          "title": "42.我常能制定一个合理计划，但实际执行时很难持续查看和调整它。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察计划生成与计划使用之间是否存在落差。判断重点是从知道该做什么到实际完成之间需要多少外部支架，而不是把困难简单归结为懒惰或缺乏责任心。</p><p><strong>具体案例：</strong>例一：周初排好了日程，之后却忘记打开，直到周末才再次看到，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q43",
+          "title": "43.准备一项活动时，我容易漏估需要的物品、时间、交通或缓冲步骤。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察前瞻规划是否能覆盖隐含条件和转换成本。判断重点是从知道该做什么到实际完成之间需要多少外部支架，而不是把困难简单归结为懒惰或缺乏责任心。</p><p><strong>具体案例：</strong>例一：只计算了会议时间，没有算上找地点、设备测试和会后恢复，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q44",
+          "title": "44.我会在应该做某件事的时刻完全想不起来，直到看到相关线索才恢复记忆。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察未来意图在正确时点被唤起的难度。判断重点是从知道该做什么到实际完成之间需要多少外部支架，而不是把困难简单归结为懒惰或缺乏责任心。</p><p><strong>具体案例：</strong>例一：经过快递柜时没有想起取件，回家看到取件码才突然记起，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q45",
+          "title": "45.连续作出许多小决定后，我处理下一件普通事情也会明显变慢或停住。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察决策累积对执行功能和可用精力的影响。判断重点是从知道该做什么到实际完成之间需要多少外部支架，而不是把困难简单归结为懒惰或缺乏责任心。</p><p><strong>具体案例：</strong>例一：比较完许多商品或填写多页表单后，连晚饭吃什么都难以决定，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "title": "第四部分：沟通与社会信息加工（46–60题）",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q46",
+          "title": "46.别人依靠暗示、反话、语气或“大家都懂”的规则表达时，我常不确定真实意思。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察对隐含社会信息的处理负荷。判断重点是即时理解、组织和表达所需的额外步骤，而不是用社交技巧多少评价关系能力或关心他人的程度。</p><p><strong>具体案例：</strong>例一：直到事后才意识到一句话其实是在委婉拒绝，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q47",
+          "title": "47.我倾向于按字面或精确定义理解语言，模糊表达容易让我困惑。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察语言精确度需求。判断重点是即时理解、组织和表达所需的额外步骤，而不是用社交技巧多少评价关系能力或关心他人的程度。</p><p><strong>具体案例：</strong>例一：“等会儿”“差不多”会让我不知道该如何安排，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q48",
+          "title": "48.多人交谈时，我不容易判断什么时候接话、如何加入，或何时该结束表达。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察快速互动中的时机判断。判断重点是即时理解、组织和表达所需的额外步骤，而不是用社交技巧多少评价关系能力或关心他人的程度。</p><p><strong>具体案例：</strong>例一：想发言时话题已经改变，或担心插话而一直沉默，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q49",
+          "title": "49.在打电话、见陌生人或重要谈话前，我会预演句子、准备脚本或反复推演可能回应。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察为社会互动所做的预先补偿。判断重点是即时理解、组织和表达所需的额外步骤，而不是用社交技巧多少评价关系能力或关心他人的程度。</p><p><strong>具体案例：</strong>例一：先写好开场、问题和结束语，才能拨出电话，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q50",
+          "title": "50.比起即时口头回答，我通常更容易通过文字、明确选项或稍后回复表达清楚。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察不同沟通媒介对表达质量的影响。判断重点是即时理解、组织和表达所需的额外步骤，而不是用社交技巧多少评价关系能力或关心他人的程度。</p><p><strong>具体案例：</strong>例一：会议中答不完整，但会后文字能准确说明，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q51",
+          "title": "51.即使我没有恶意，我的语气、表情、措辞或沉默也容易被别人误解。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察表达方式与他人解读之间的落差。判断重点是即时理解、组织和表达所需的额外步骤，而不是用社交技巧多少评价关系能力或关心他人的程度。</p><p><strong>具体案例：</strong>例一：只是专注或疲惫，却被理解为冷漠、生气或不尊重，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q52",
+          "title": "52.面对突然的问题或情绪复杂的交流时，我往往需要更多时间才能知道自己想说什么。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察即时处理与延迟表达之间的差异。判断重点是即时理解、组织和表达所需的额外步骤，而不是用社交技巧多少评价关系能力或关心他人的程度。</p><p><strong>具体案例：</strong>例一：当场只能说“没事”，过一段时间才整理出真正的感受和需求，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q53",
+          "title": "53.当一个人的语气、表情和字面内容不一致时，我很难判断应该相信哪一种信息。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察多种社会线索冲突时的整合负荷。判断重点是即时理解、组织和表达所需的额外步骤，而不是用社交技巧多少评价关系能力或关心他人的程度。</p><p><strong>具体案例：</strong>例一：对方嘴上说“没关系”却表情紧绷，我会长时间猜测真实含义，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q54",
+          "title": "54.谈到熟悉或感兴趣的主题时，我不容易判断对方希望听多少细节。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察分享信息时对他人兴趣和信息量的即时校准。判断重点是即时理解、组织和表达所需的额外步骤，而不是用社交技巧多少评价关系能力或关心他人的程度。</p><p><strong>具体案例：</strong>例一：解释一个主题很久之后，才发现对方原本只想知道一句结论，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q55",
+          "title": "55.寒暄、客套或缺少明确目的的闲聊会耗费我大量注意力，也常需要提前准备。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察非任务型交流中的规则推断与回应成本。判断重点是即时理解、组织和表达所需的额外步骤，而不是用社交技巧多少评价关系能力或关心他人的程度。</p><p><strong>具体案例：</strong>例一：见面时知道应该聊几句，却一直在想该问什么、何时结束，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q56",
+          "title": "56.多人快速交谈时，我可能听得见每个人的话，却很难同时跟上话题并分辨各自的立场。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察在群体交流中实时整合多方信息的难度。判断重点是即时理解、组织和表达所需的额外步骤，而不是用社交技巧多少评价关系能力或关心他人的程度。</p><p><strong>具体案例：</strong>例一：讨论转了几个来回后，我不确定当前是谁在回应谁，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q57",
+          "title": "57.如果别人只说“您应该知道”而不明确指出问题，我通常很难据此调整。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察社会反馈是否需要具体、可操作的说明。判断重点是即时理解、组织和表达所需的额外步骤，而不是用社交技巧多少评价关系能力或关心他人的程度。</p><p><strong>具体案例：</strong>例一：被告知“表现自然一点”时，我不知道究竟要改变音量、眼神还是措辞，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q58",
+          "title": "58.我常在交流结束后才意识到自己误解了重点，或想到更准确的回应。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察社会信息加工和表达是否存在明显延迟。判断重点是即时理解、组织和表达所需的额外步骤，而不是用社交技巧多少评价关系能力或关心他人的程度。</p><p><strong>具体案例：</strong>例一：会议当下表示理解，回家重新回想才发现对方其实在提出不同要求，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q59",
+          "title": "59.需要一边观察表情、维持对话，一边组织内容时，我说话会变得断续或遗漏重点。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察多重社会任务同时发生时对语言组织的影响。判断重点是即时理解、组织和表达所需的额外步骤，而不是用社交技巧多少评价关系能力或关心他人的程度。</p><p><strong>具体案例：</strong>例一：面对面能想到的内容很少，改用文字后却可以完整说明，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q60",
+          "title": "60.别人临时改变说话方式、话题或互动规则时，我需要额外时间重新判断该如何回应。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察沟通规则变化带来的重新定位成本。判断重点是即时理解、组织和表达所需的额外步骤，而不是用社交技巧多少评价关系能力或关心他人的程度。</p><p><strong>具体案例：</strong>例一：原本正式讨论突然变成玩笑，我一时不知道应继续认真回答还是跟着开玩笑，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "title": "第五部分：规律、转换与可预测性（61–75题）",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q61",
+          "title": "61.已经形成的计划突然改变时，即使新安排并不坏，我也需要较长时间适应。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察意外变化造成的认知与情绪切换成本。判断重点是变化、切换和不确定性在准备、重新进入与恢复上带来的消耗，而不是是否愿意尝试新事物。</p><p><strong>具体案例：</strong>例一：会议临时改期后，之后很久仍难回到原任务，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q62",
+          "title": "62.从一项活动切换到另一项活动会消耗很多精力，尤其是被突然打断时。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察任务转换负荷。判断重点是变化、切换和不确定性在准备、重新进入与恢复上带来的消耗，而不是是否愿意尝试新事物。</p><p><strong>具体案例：</strong>例一：正专注时被叫停，身体已经离开但思路仍停在原处，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q63",
+          "title": "63.可预期的流程、固定位置或重复习惯会显著降低我的日常负担。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察规律是否承担稳定和节能功能。判断重点是变化、切换和不确定性在准备、重新进入与恢复上带来的消耗，而不是是否愿意尝试新事物。</p><p><strong>具体案例：</strong>例一：固定的早晨顺序能减少忘事和决策压力，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q64",
+          "title": "64.面对陌生地点、流程或人员时，我通常需要提前了解细节才比较安心。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察不确定性与准备需求。判断重点是变化、切换和不确定性在准备、重新进入与恢复上带来的消耗，而不是是否愿意尝试新事物。</p><p><strong>具体案例：</strong>例一：出发前查看入口照片、座位安排或完整步骤，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q65",
+          "title": "65.选择太多或规则频繁变化时，我容易疲惫、拖延或无法决定。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察决策负荷与可预测性需求。判断重点是变化、切换和不确定性在准备、重新进入与恢复上带来的消耗，而不是是否愿意尝试新事物。</p><p><strong>具体案例：</strong>例一：菜单选项过多，最后反而无法点餐，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q66",
+          "title": "66.一项任务被中断后，我很难迅速找回原来的思路和行动状态。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察中断后的重新进入成本。判断重点是变化、切换和不确定性在准备、重新进入与恢复上带来的消耗，而不是是否愿意尝试新事物。</p><p><strong>具体案例：</strong>例一：只处理一条消息，回来却要重新梳理全部上下文，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q67",
+          "title": "67.如果知道之后有一项重要安排，我很难在等待期间安心投入其他事情。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察未来安排是否会占据当前注意和行动空间。判断重点是变化、切换和不确定性在准备、重新进入与恢复上带来的消耗，而不是是否愿意尝试新事物。</p><p><strong>具体案例：</strong>例一：下午有预约，上午便一直处于等待状态，难以开始完整任务，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q68",
+          "title": "68.期待已久的安排被取消或替换后，即使理解原因，我的情绪和行动仍会停留在原计划上。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察计划变化后的心理脱离与重新组织成本。判断重点是变化、切换和不确定性在准备、重新进入与恢复上带来的消耗，而不是是否愿意尝试新事物。</p><p><strong>具体案例：</strong>例一：聚会临时取消后，我整晚都难以开始其他活动，也说不清自己为什么失落，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q69",
+          "title": "69.一件事情没有达到明确的结束点时，我很难安心转去处理下一件事。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察完成感和任务边界对切换的影响。判断重点是变化、切换和不确定性在准备、重新进入与恢复上带来的消耗，而不是是否愿意尝试新事物。</p><p><strong>具体案例：</strong>例一：文件还差一点没有整理完，即使下一项更紧急，我也不断想着先把它结束，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q70",
+          "title": "70.常走的路线、常用的软件界面或熟悉流程发生变化时，我会明显卡顿。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察熟悉结构改变后重新建立行动路径的负荷。判断重点是变化、切换和不确定性在准备、重新进入与恢复上带来的消耗，而不是是否愿意尝试新事物。</p><p><strong>具体案例：</strong>例一：应用更新后按钮换了位置，一个简单操作也需要重新摸索很久，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q71",
+          "title": "71.别人临时进入我的空间或改变我原本的活动顺序，会让我难以维持状态。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察外部介入对既有节奏和调节方式的扰动。判断重点是变化、切换和不确定性在准备、重新进入与恢复上带来的消耗，而不是是否愿意尝试新事物。</p><p><strong>具体案例：</strong>例一：正按固定顺序做家务时有人要求先做另一件事，之后整个流程都容易乱掉，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q72",
+          "title": "72.面对熟悉且可靠的选择时，我常愿意重复选择，而不是每次尝试不同方案。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察减少不确定性和决策负荷的偏好。判断重点是变化、切换和不确定性在准备、重新进入与恢复上带来的消耗，而不是是否愿意尝试新事物。</p><p><strong>具体案例：</strong>例一：在同一家店长期点同一道菜，因为这样不必重新比较口味和风险，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q73",
+          "title": "73.即使是我喜欢的活动，从准备出门到真正开始也可能需要很长的过渡时间。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察愉快活动是否同样存在状态切换和启动成本。判断重点是变化、切换和不确定性在准备、重新进入与恢复上带来的消耗，而不是是否愿意尝试新事物。</p><p><strong>具体案例：</strong>例一：很期待见朋友，却在换衣、收拾和离开家之间迟迟无法动身，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q74",
+          "title": "74.重要安排开始前，我会在脑中反复预演路线、步骤、可能问题和结束方式。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察通过预演降低不确定性的需要和耗能。判断重点是变化、切换和不确定性在准备、重新进入与恢复上带来的消耗，而不是是否愿意尝试新事物。</p><p><strong>具体案例：</strong>例一：第一次就诊前，会提前查看入口、挂号流程、可能被问的问题和如何离开，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q75",
+          "title": "75.物品位置、房间布局或常用规则被改变时，我可能需要很久才重新建立熟悉感。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察空间与规则稳定性对行动自动化的作用。判断重点是变化、切换和不确定性在准备、重新进入与恢复上带来的消耗，而不是是否愿意尝试新事物。</p><p><strong>具体案例：</strong>例一：别人帮忙整理桌面后，物品都还在，我却一段时间内不知道该如何开始工作，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-6",
+      "title": "第六部分：活动、冲动与节奏调节（76–90题）",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q76",
+          "title": "76.需要长时间坐着、安静等待或保持同一姿势时，我会明显不适或难以集中。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察身体活动需求与注意状态的关系。判断重点是活动水平、等待和回应抑制能否按情境调节，以及安全的运动、提示或暂停支持是否有效。</p><p><strong>具体案例：</strong>例一：会议后半段需要不断换姿势或离席，才能继续听进去，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q77",
+          "title": "77.我会在还没完全想好或没等对方说完时，就先说出答案、补充或反应。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察回应抑制和交流节奏。判断重点是活动水平、等待和回应抑制能否按情境调节，以及安全的运动、提示或暂停支持是否有效。</p><p><strong>具体案例：</strong>例一：因为担心忘记想法而抢先接话，事后才发现打断了别人，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q78",
+          "title": "78.排队、等待回复或等待较晚才会得到的结果，会让我很难把注意放在别处。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察延迟满足和等待状态带来的负荷。判断重点是活动水平、等待和回应抑制能否按情境调节，以及安全的运动、提示或暂停支持是否有效。</p><p><strong>具体案例：</strong>例一：等待一封重要邮件时反复刷新，其他任务几乎无法推进，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q79",
+          "title": "79.在兴奋、焦虑或赶时间时，我可能很快作出决定，之后才想到风险或细节。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察高唤醒状态下的行动速度与复核能力。判断重点是活动水平、等待和回应抑制能否按情境调节，以及安全的运动、提示或暂停支持是否有效。</p><p><strong>具体案例：</strong>例一：立即答应安排、发送消息或购买物品，稍后才发现条件不合适，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q80",
+          "title": "80.我的活动节奏容易在“停不下来”和“很难启动”之间明显变化。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察行动水平是否呈现较大波动。判断重点是活动水平、等待和回应抑制能否按情境调节，以及安全的运动、提示或暂停支持是否有效。</p><p><strong>具体案例：</strong>例一：一段时间同时推进很多事情，随后又很难开始最基本的任务，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q81",
+          "title": "81.为了保持平静或专注，我常需要走动、晃动、触摸物品、涂画或重复某个动作。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察运动和重复动作的自我调节作用。判断重点是活动水平、等待和回应抑制能否按情境调节，以及安全的运动、提示或暂停支持是否有效。</p><p><strong>具体案例：</strong>例一：边走边听内容比端坐时更容易理解和记住，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q82",
+          "title": "82.我知道某个反应可能带来后果，但在当下仍很难停一下再选择。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察从意识到后果到抑制行动之间的距离。判断重点是活动水平、等待和回应抑制能否按情境调节，以及安全的运动、提示或暂停支持是否有效。</p><p><strong>具体案例：</strong>例一：知道一句话可能过于直接，却在情绪上升时立即说了出来，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q83",
+          "title": "83.兴奋或想到很多内容时，我会越说越快、越说越多，很难主动放慢。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察唤醒水平升高时语言和行动节奏的变化。判断重点是活动水平、等待和回应抑制能否按情境调节，以及安全的运动、提示或暂停支持是否有效。</p><p><strong>具体案例：</strong>例一：分享感兴趣的事情时连续说很久，直到别人提醒才发现没有留出回应时间，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q84",
+          "title": "84.新的想法出现时，我容易立刻开始，导致同时展开许多尚未收尾的事情。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察新奇刺激对行动启动和任务数量的影响。判断重点是活动水平、等待和回应抑制能否按情境调节，以及安全的运动、提示或暂停支持是否有效。</p><p><strong>具体案例：</strong>例一：整理房间时想到要修东西、查资料和重新布置，最后多个区域都停在一半，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q85",
+          "title": "85.看到通知、想到问题或产生一个冲动后，我很难先记下再继续当前活动。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察即时冲动对正在进行任务的打断程度。判断重点是活动水平、等待和回应抑制能否按情境调节，以及安全的运动、提示或暂停支持是否有效。</p><p><strong>具体案例：</strong>例一：写作时想到要查一个词，随后打开多个页面，原来的段落便被搁置，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q86",
+          "title": "86.别人说话、操作或排队进展很慢时，我会明显焦躁，想替对方完成或跳过步骤。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察等待低节奏过程时的耐受和自我控制。判断重点是活动水平、等待和回应抑制能否按情境调节，以及安全的运动、提示或暂停支持是否有效。</p><p><strong>具体案例：</strong>例一：对方还在解释背景，我已经急着给出结论或催促进入下一步，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q87",
+          "title": "87.发送消息、购物或答应安排后，我有时才发现自己没有充分检查条件。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察即时回应与后续复核之间的时间差。判断重点是活动水平、等待和回应抑制能否按情境调节，以及安全的运动、提示或暂停支持是否有效。</p><p><strong>具体案例：</strong>例一：看到活动便立刻报名，之后才发现时间冲突、费用超出预算或需要很长时间恢复，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q88",
+          "title": "88.节奏很快、任务有即时反馈时，我可能比在缓慢流程中更容易保持投入。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察速度和反馈频率对活动水平与专注的调节。判断重点是活动水平、等待和回应抑制能否按情境调节，以及安全的运动、提示或暂停支持是否有效。</p><p><strong>具体案例：</strong>例一：现场处理连续小任务很有精神，面对需要等待数周的项目却很难持续跟进，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q89",
+          "title": "89.即使已经很累，我也可能继续活动、说话或寻找刺激，难以主动进入休息。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察从高唤醒状态降速和停止的难度。判断重点是活动水平、等待和回应抑制能否按情境调节，以及安全的运动、提示或暂停支持是否有效。</p><p><strong>具体案例：</strong>例一：忙完一天后明知需要睡觉，仍不停整理、刷内容或在房间里走动，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q90",
+          "title": "90.外表看起来安静时，我的身体内部也可能有很强的坐立不安或行动冲动。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察不一定表现为明显走动的内部活动需求。判断重点是活动水平、等待和回应抑制能否按情境调节，以及安全的运动、提示或暂停支持是否有效。</p><p><strong>具体案例：</strong>例一：会议中一直坐着，但需要绷紧肌肉、反复动脚或用很大力气压住离席冲动，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-7",
+      "title": "第七部分：情绪、过载与恢复（91–105题）",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q91",
+          "title": "91.我的情绪反应有时来得很快、很强，需要较久才能回到平稳状态。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察情绪启动强度与恢复速度。判断重点是负荷如何累积、能力在高压下如何暂时变化，以及恢复需要多少时间和哪些具体条件。</p><p><strong>具体案例：</strong>例一：一件小意外在累积压力下引发远超预期的反应，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q92",
+          "title": "92.我常要到身体已经紧绷、哭泣、发怒或完全疲惫时，才意识到自己正在难受。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察识别情绪和身体信号是否延迟。判断重点是负荷如何累积、能力在高压下如何暂时变化，以及恢复需要多少时间和哪些具体条件。</p><p><strong>具体案例：</strong>例一：当下只觉得“没事”，回家后才发现已经耗尽，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q93",
+          "title": "93.声音、社交、决策和任务累积到一定程度后，我会突然无法继续承受。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察多种负荷累积形成的过载。判断重点是负荷如何累积、能力在高压下如何暂时变化，以及恢复需要多少时间和哪些具体条件。</p><p><strong>具体案例：</strong>例一：白天每件事都能应付，最后一个小要求却让我崩溃，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q94",
+          "title": "94.过载时，我的说话、思考、回应或行动能力会明显下降。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察高负荷状态下功能的暂时变化。判断重点是负荷如何累积、能力在高压下如何暂时变化，以及恢复需要多少时间和哪些具体条件。</p><p><strong>具体案例：</strong>例一：知道别人正在提问，却组织不出语言或只能离开现场，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q95",
+          "title": "95.高要求的社交、工作或感官环境结束后，我需要比别人预期更长的独处和恢复。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察活动后的延迟成本。判断重点是负荷如何累积、能力在高压下如何暂时变化，以及恢复需要多少时间和哪些具体条件。</p><p><strong>具体案例：</strong>例一：一次聚会后第二天仍难以处理日常任务，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q96",
+          "title": "96.睡眠不足、压力、生病或连续安排会明显放大我的感官、注意和情绪困难。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察状态因素对多维体验的影响。判断重点是负荷如何累积、能力在高压下如何暂时变化，以及恢复需要多少时间和哪些具体条件。</p><p><strong>具体案例：</strong>例一：平时可以忍受的声音，在疲惫时变得无法承受，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q97",
+          "title": "97.在达到极限之前，我很难及时说明自己需要暂停、减少要求或离开。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察表达支持需求是否晚于负荷累积。判断重点是负荷如何累积、能力在高压下如何暂时变化，以及恢复需要多少时间和哪些具体条件。</p><p><strong>具体案例：</strong>例一：已经无法处理更多信息时，仍继续答应别人“可以”，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q98",
+          "title": "98.能在高要求场合维持表现，却会在安全环境中出现延迟的疲惫或情绪反应。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察负荷是否在结束后才显现。判断重点是负荷如何累积、能力在高压下如何暂时变化，以及恢复需要多少时间和哪些具体条件。</p><p><strong>具体案例：</strong>例一：工作或聚会中一直正常，回家后才突然无法做事或需要长时间安静，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q99",
+          "title": "99.压力升高时，我理解语言、组织句子或作出简单选择的速度会明显下降。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察高负荷状态对语言加工和决策能力的暂时影响。判断重点是负荷如何累积、能力在高压下如何暂时变化，以及恢复需要多少时间和哪些具体条件。</p><p><strong>具体案例：</strong>例一：平时能轻松回答的问题，在过载时需要别人重复多次或改成书面选项，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q100",
+          "title": "100.负荷超过限度后，我可能只想停止交流、减少光线声音或把自己隔离起来。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察过载后想撤离、静止或降低输入的需求。判断重点是负荷如何累积、能力在高压下如何暂时变化，以及恢复需要多少时间和哪些具体条件。</p><p><strong>具体案例：</strong>例一：活动中突然无法继续回应，只能去安静黑暗的地方坐很久，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q101",
+          "title": "101.忙碌一天后，一个平时很小的请求也可能成为让我无法继续的最后压力。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察累积负荷如何改变对新增要求的承受范围。判断重点是负荷如何累积、能力在高压下如何暂时变化，以及恢复需要多少时间和哪些具体条件。</p><p><strong>具体案例：</strong>例一：白天处理了许多声音和任务，回家听到“顺便做件小事”便突然崩溃，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q102",
+          "title": "102.我常在已经超过承受范围之后，才回头看见之前其实出现过许多预警信号。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察过载早期信号的识别是否滞后。判断重点是负荷如何累积、能力在高压下如何暂时变化，以及恢复需要多少时间和哪些具体条件。</p><p><strong>具体案例：</strong>例一：事后才发现自己早已开始头痛、说话变少、反复出错或对声音格外敏感，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q103",
+          "title": "103.感官不适、社交判断和任务压力同时存在时，它们会相互放大，而不是各自独立。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察不同负荷来源叠加后的交互效应。判断重点是负荷如何累积、能力在高压下如何暂时变化，以及恢复需要多少时间和哪些具体条件。</p><p><strong>具体案例：</strong>例一：在嘈杂地点处理冲突时，比单独面对噪音或谈话更快失去表达能力，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q104",
+          "title": "104.过载时出现的急躁、哭泣、沉默或离开，常与我平静时真正想表达的态度不同。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察高负荷反应与稳定意图之间的差异。判断重点是负荷如何累积、能力在高压下如何暂时变化，以及恢复需要多少时间和哪些具体条件。</p><p><strong>具体案例：</strong>例一：当场突然说不想继续合作，恢复后才意识到自己真正需要的是暂停和减少信息，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q105",
+          "title": "105.恢复过程如果被新的声音、消息或要求打断，我往往需要重新开始计算恢复时间。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察恢复是否需要连续、不被打断的低要求空间。判断重点是负荷如何累积、能力在高压下如何暂时变化，以及恢复需要多少时间和哪些具体条件。</p><p><strong>具体案例：</strong>例一：刚独处半小时稍微平静，又被要求解释情况后，身体再次变得高度紧张，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-8",
+      "title": "第八部分：掩饰、自我调节与恢复成本（106–120题）",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q106",
+          "title": "106.在社交场合，我会有意识地观察并模仿别人的表情、语气、姿势或互动方式。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察用模仿来应对社会规则的程度。判断重点是调整行为是否出于自愿、是否长期占用注意与能量，以及外在表现与内部成本是否存在落差。</p><p><strong>具体案例：</strong>例一：先看别人何时笑、如何寒暄，再照着做，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q107",
+          "title": "107.我会强迫自己维持眼神、表情或身体姿势，即使这样让我不舒服或分心。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察为了符合期待而压制自然反应。判断重点是调整行为是否出于自愿、是否长期占用注意与能量，以及外在表现与内部成本是否存在落差。</p><p><strong>具体案例：</strong>例一：把大量注意用于“看起来在听”，反而听不进内容，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q108",
+          "title": "108.我会隐藏重复动作、感官不适、困惑或休息需求，以免显得与众不同。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察需求和自我调节行为被压抑的频率。判断重点是调整行为是否出于自愿、是否长期占用注意与能量，以及外在表现与内部成本是否存在落差。</p><p><strong>具体案例：</strong>例一：忍住走动或不敢戴耳机，直到回家后耗尽，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q109",
+          "title": "109.别人可能觉得我应对得很好，但维持这种表现会让我在之后非常疲惫。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察外在表现与内部成本之间的差异。判断重点是调整行为是否出于自愿、是否长期占用注意与能量，以及外在表现与内部成本是否存在落差。</p><p><strong>具体案例：</strong>例一：工作时平静高效，回家后却长时间无法说话或做事，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q110",
+          "title": "110.我在安全、独处或熟悉的人面前，与在公共环境中的表现差异很大。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察环境安全感对表达方式的影响。判断重点是调整行为是否出于自愿、是否长期占用注意与能量，以及外在表现与内部成本是否存在落差。</p><p><strong>具体案例：</strong>例一：在外安静克制，在家才允许自己活动、重复或直接表达，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q111",
+          "title": "111.长期适应他人期待后，我有时不确定哪些反应是自己的，哪些是为了融入而练习的。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察长期掩饰对自我辨识的影响。判断重点是调整行为是否出于自愿、是否长期占用注意与能量，以及外在表现与内部成本是否存在落差。</p><p><strong>具体案例：</strong>例一：知道怎样表现得“合适”，却不确定自己真正想怎样回应，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q112",
+          "title": "112.社交时，我会持续监控自己是否表现得自然、礼貌、专注或符合场合期待。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察自我监控占用了多少注意和能量。判断重点是调整行为是否出于自愿、是否长期占用注意与能量，以及外在表现与内部成本是否存在落差。</p><p><strong>具体案例：</strong>例一：一边谈话一边检查眼神、表情、音量和手部动作，很难真正放松，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q113",
+          "title": "113.进入常见社交场景前，我会准备可以直接使用的开场、回应和结束句。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察通过脚本降低即时社交判断负荷的程度。判断重点是调整行为是否出于自愿、是否长期占用注意与能量，以及外在表现与内部成本是否存在落差。</p><p><strong>具体案例：</strong>例一：打电话前把问候、问题和结束语全部写下，偏离脚本时便明显紧张，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q114",
+          "title": "114.我会留意并采用周围人的用词、兴趣或表达方式，让自己看起来更容易融入。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察通过模仿群体风格获得社会安全感的策略。判断重点是调整行为是否出于自愿、是否长期占用注意与能量，以及外在表现与内部成本是否存在落差。</p><p><strong>具体案例：</strong>例一：进入新团队后逐渐复制大家的语气和话题，即使那些内容本来并不吸引自己，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q115",
+          "title": "115.我会把摇晃、摆弄物品、重复声音或其他调节动作压到别人看不见的程度。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察为了避免负面评价而隐藏自我调节行为的频率。判断重点是调整行为是否出于自愿、是否长期占用注意与能量，以及外在表现与内部成本是否存在落差。</p><p><strong>具体案例：</strong>例一：会议中用力保持不动，结束后才在独处空间反复走动或甩手，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q116",
+          "title": "116.在需要表现友好或专注的场合，我会有意识地安排自己的笑容、点头和眼神。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察非自动化的表情与非语言行为管理。判断重点是调整行为是否出于自愿、是否长期占用注意与能量，以及外在表现与内部成本是否存在落差。</p><p><strong>具体案例：</strong>例一：谈话时持续计算什么时候看对方、什么时候点头，导致很难同时理解内容，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q117",
+          "title": "117.没有理解笑话、暗示或指令时，我有时会先跟着回应，之后再独自补查。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察通过假装理解避免暴露困惑的补偿方式。判断重点是调整行为是否出于自愿、是否长期占用注意与能量，以及外在表现与内部成本是否存在落差。</p><p><strong>具体案例：</strong>例一：别人都笑时先一起笑，回家后才搜索那句话究竟是什么意思，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q118",
+          "title": "118.为了不显得麻烦，我可能同意自己其实难以承受的声音、安排或社交要求。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察隐藏支持需要与维持配合形象之间的关系。判断重点是调整行为是否出于自愿、是否长期占用注意与能量，以及外在表现与内部成本是否存在落差。</p><p><strong>具体案例：</strong>例一：明明已经接近过载，仍回答“都可以”，直到离开后才完全耗尽，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q119",
+          "title": "119.长期观察自己是否“表现正确”，会让我很难自然地参与当下互动。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察持续自我监控是否挤占真实交流和体验空间。判断重点是调整行为是否出于自愿、是否长期占用注意与能量，以及外在表现与内部成本是否存在落差。</p><p><strong>具体案例：</strong>例一：聚会后能详细记得自己哪里可能做错，却很少记得当时是否真正开心，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        },
+        {
+          "id": "q120",
+          "title": "120.在不需要维持社会表现的环境里，我可能出现明显的反弹式安静、活动或情绪释放。",
+          "explanationHtml": "<p><strong>本题用意：</strong>观察掩饰结束后的延迟反应与恢复需求。判断重点是调整行为是否出于自愿、是否长期占用注意与能量，以及外在表现与内部成本是否存在落差。</p><p><strong>具体案例：</strong>例一：回家后完全不想说话、需要重复动作或突然哭泣，几个小时后才逐渐恢复，可选 4–5 分；例二：这种体验只在少数环境或疲惫、压力较高时出现，可选 2–3 分；例三：在相似情境中通常没有这种困难或额外调节需求，可选 0–1 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "0",
+              "label": "0 - 完全不符合"
+            },
+            {
+              "value": "1",
+              "label": "1 - 经常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 基本不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 有时符合"
+            },
+            {
+              "value": "4",
+              "label": "4 - 经常符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 完全符合"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

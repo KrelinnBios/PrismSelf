@@ -1,0 +1,3494 @@
+{
+  "slug": "Big-Five-Personality-Scale",
+  "title": "大五人格倾向自评量表",
+  "formId": "bigFiveQuiz",
+  "resultId": "result",
+  "storageKey": "bigFivePersonalityAnswersV3",
+  "totalQuestions": 120,
+  "introHtml": "<h2>关键概念与使用指南</h2>\n    <p>大五人格模型并非由单一研究者提出，而是在词汇研究传统中逐步形成；相关经典研究包括 Tupes 与 Christal (1992) 的 <a href=\"https://doi.org/10.1111/j.1467-6494.1992.tb00973.x\" target=\"_blank\" rel=\"noopener noreferrer\"><em>Recurrent Personality Factors Based on Trait Ratings</em></a>，以及 Norman (1963) 的 <a href=\"https://doi.org/10.1037/h0040291\" target=\"_blank\" rel=\"noopener noreferrer\"><em>Toward an Adequate Taxonomy of Personality Attributes: Replicated Factor Structure in Peer Nomination Personality Ratings</em></a>。Lewis Goldberg 后来进一步发展相关词汇研究，并主持建立了 <a href=\"https://ipip.ori.org/\" target=\"_blank\" rel=\"noopener noreferrer\">International Personality Item Pool (IPIP)</a>。本量表参考 Johnson (2014) 的 <a href=\"https://doi.org/10.1016/j.jrp.2014.05.003\" target=\"_blank\" rel=\"noopener noreferrer\"><em>Measuring Thirty Facets of the Five Factor Model with a 120-Item Public Domain Inventory: Development of the IPIP-NEO-120</em></a> 所采用的五个维度与三十个分面框架。</p>\n    <p>\n      <strong>大五人格并非把人划分成五种类型</strong>，而是把人格差异理解为五个彼此相对独立、连续变化的维度。每个人都会同时具有神经质、外向性、开放性、宜人性和尽责性，只是各维度表现程度与组合方式不同；分数高低描述的是常见反应和行为偏好，不代表人格成熟度、能力或价值高低。本量表用于帮助你从<strong>情绪反应、社交活力、经验探索、人际合作与目标执行</strong>等方面，观察自己在当前生活阶段较稳定的倾向，以及它们可能怎样随关系、压力和角色要求而变化。\n    </p>\n    <p><strong>为便于理解，下面简要介绍量表涉及的五个核心人格倾向：</strong></p>\n    <details class=\"scale-concept-details\">\n      <summary>点击展开（附解释说明）</summary>\n      <div class=\"scale-concept-content\">\n        <ul>\n          <li><strong>神经质（Neuroticism）</strong>：观察焦虑预期、愤怒反应、低落感、自我意识、冲动调节与压力脆弱性。</li>\n          <li><strong>外向性（Extraversion）</strong>：观察友好热情、群居偏好、主导表达、活动水平、刺激寻求与积极情绪。</li>\n          <li><strong>开放性（Openness to Experience）</strong>：观察想象力、审美兴趣、情感体验、行动尝新、思辨兴趣与价值开放。</li>\n          <li><strong>宜人性（Agreeableness）</strong>：观察人际信任、坦诚守信、助人倾向、合作退让、谦逊表达与同情关怀。</li>\n          <li><strong>尽责性（Conscientiousness）</strong>：观察效能信心、秩序条理、责任守约、成就追求、持续自律与审慎决策。</li>\n        </ul>\n      </div>\n    </details>\n    <p>\n      <strong>重要提示：</strong>“神经质”是人格心理学中的维度名称，描述一个人对压力、不确定性与负面情绪的敏感和反应倾向，<strong>不等于“神经症”、精神疾病或临床诊断</strong>。分数较高通常表示更容易担忧、紧张或受情绪影响；分数较低通常表示情绪较平稳，但不代表更健康、成熟或坚强。较高的情绪敏感性有时有助于更早察觉风险，较低的反应性有时有助于在压力下保持镇定。短期压力、睡眠和生活事件也会影响作答，因此更适合把结果看作当前阶段的倾向线索，而不是固定标签。请结合具体情境理解结果。\n    </p>\n    <p><strong>计分与解释边界：</strong>本页借鉴大五及分面框架，但题目为本站自编；IPIP-NEO-120 的研究结果不能直接用于证明本页的信度或效度。当前未提供本站题目的验证研究与常模。“突出／收敛”等分档是本站阅读提示；维度均值不能解释为人群百分位，不同维度的分差也不能证明心理特征存在显著差异。并列时的显示顺序不代表实际强弱。</p>\n    <p><strong>概念来源与用途：</strong><a href=\"https://www.ipip.ori.org/ReliabilityValidity.htm\" target=\"_blank\" rel=\"noopener noreferrer\">IPIP 信度与效度说明</a>说明相关证据针对具体量表及研究样本。上文文献支持模型与原量表背景，不为本站原创题目或组合解读背书。</p>\n    <p><strong>使用指南：</strong>本量表共包含 120 道题目，分为十二个部分，覆盖五个维度与三十个分面，每个分面 4 题。全部中文情境题均独立编写，并非 IPIP-NEO-120 的官方中文版，也未经相关机构或作者认证。请根据过去一年中较稳定、较自然的真实表现选择 1–5 分（1 分＝非常不符合，5 分＝非常符合）。点击题目可展开详细解释，按“本题用意”和“具体案例”两部分呈现。完成所有题目后，点击“计算结果”即可查看整体倾向、分维度分析、分面参考和个性化建议。本工具用于学习和自我探索，不是标准化心理测验，也不用于诊断、招聘或评价人格高低。</p>\n    <p><strong>温馨提示：</strong>作答进度仅暂存在当前标签页，刷新后可继续；返回主页、离开或关闭页面后清除。隐私模式或浏览器存储受限时，进度可能丢失。建议使用电脑浏览器，手机也可作答。</p>",
+  "customCss": "* {\n      box-sizing: border-box;\n    }\n\n    body {\n      line-height: 1.7;\n      max-width: 1100px;\n      margin: 0 auto;\n      padding: 20px;\n    }\n\n    h3 {\n      border-bottom: 2px solid #2f6f73;\n      padding-bottom: 6px;\n      margin-top: 35px;\n      margin-bottom: 15px;\n      font-size: 1.25em;\n    }\n\n    .section {\n      transition: box-shadow 0.2s;\n    }\n\n    .section:hover {\n      box-shadow: 0 8px 20px rgba(0, 0, 0, .08);\n    }\n\n    .question {\n      margin-bottom: 30px;\n    }\n\n    .question-title {\n      display: block;\n      font-weight: 600;\n      margin-bottom: 8px;\n      font-size: 1.1em;\n      cursor: pointer;\n      user-select: none;\n      padding: 10px 14px;\n      transition: all .2s ease;\n    }\n\n    .q-number {\n      font-weight: bold;\n      margin-right: 8px;\n    }\n\n    .question select {\n      width: 220px;\n      padding: 10px;\n      font-size: .95em;\n      cursor: pointer;\n    }\n\n    .intro,\n    .explanation {\n      padding: 24px 28px;\n      margin-bottom: 25px;\n      font-size: .98em;\n    }\n\n    .explanation {\n      display: none;\n      margin-top: 12px;\n      font-size: .95em;\n    }\n\n    .explanation.show {\n      display: block;\n    }\n\n    .result {\n      display: none;\n      padding: 40px;\n      margin-top: 40px;\n    }\n\n    .result-top-grid {\n      display: grid;\n      grid-template-columns: 3fr 2fr;\n      align-items: stretch;\n      margin-bottom: 30px;\n    }\n\n    .radar-container {\n      padding: 20px;\n      border: 1px solid #fecdd3;\n      display: flex;\n      justify-content: center;\n      align-items: center;\n    }\n\n    .radar-wrapper {\n      width: 100%;\n      max-width: 320px;\n      aspect-ratio: 1 / 1;\n    }\n\n    .result table {\n      width: 100%;\n      border-collapse: collapse;\n      margin-top: 25px;\n      border-radius: 12px;\n      overflow: hidden;\n      box-shadow: 0 2px 8px rgba(0, 0, 0, .04);\n    }\n\n    .result th {\n      padding: 14px 16px;\n      font-weight: 600;\n      text-align: left;\n    }\n\n    .result td {\n      padding: 14px 16px;\n      border-bottom: 1px solid #dbe5ea;\n      font-size: .95em;\n    }\n\n    .result tr:last-child td {\n      border-bottom: none;\n    }\n\n    button {\n      padding: 12px 28px;\n      cursor: pointer;\n      margin-right: 15px;\n      margin-bottom: 10px;\n      font-size: .98em;\n      font-weight: 600;\n      transition: all .2s ease;\n    }\n\n    button:hover {\n      transform: translateY(-1px);\n    }\n\n    .global-progress {\n      position: sticky;\n      top: 0;\n      z-index: 10;\n    }\n\n    .progress-bar {\n      width: 100%;\n    }\n\n    .insight-card {\n      padding: 24px 28px;\n      margin: 25px 0;\n      border: 1px solid #d7f9fc;\n    }\n\n    .insight-card h3 {\n      margin-top: 0;\n      margin-bottom: 16px;\n      border-bottom: none;\n    }\n\n    .theory-tag {\n      display: inline-flex;\n      align-items: center;\n      padding: 6px 14px;\n      font-size: .88rem;\n      margin-right: 8px;\n      margin-bottom: 8px;\n      font-weight: 600;\n    }\n\n    .action-box {\n      padding: 28px;\n      margin-top: 15px;\n    }\n\n    .result .insight-card p,\n    .result .action-box p,\n    .result .insight-card li {\n      letter-spacing: .045em !important;\n      word-spacing: .08em;\n      line-height: 1.85 !important;\n      text-rendering: optimizeLegibility;\n      -webkit-font-smoothing: antialiased;\n      font-family: var(--font-ui) !important;\n    }\n\n    .result .insight-card strong,\n    .result .action-box strong {\n      letter-spacing: .02em !important;\n    }\n\n    .question-title:focus-visible {\n      outline: 2px solid var(--scale-accent);\n      outline-offset: 2px;\n    }\n\n    .bf-combination-card {\n      margin-top: 0 !important;\n    }\n\n    .bf-dimension-detail>h4 {\n      margin: 26px 0 14px;\n      font-size: 1.08em;\n    }\n\n    .bf-facet-detail-grid {\n      display: grid;\n      grid-template-columns: repeat(3, minmax(0, 1fr));\n      gap: 14px;\n    }\n\n    .bf-facet-detail {\n      min-width: 0;\n      padding: 18px;\n      border: 1px solid var(--scale-line);\n      border-radius: 12px;\n      background: var(--scale-tint-2);\n    }\n\n    .bf-facet-detail-head {\n      display: flex;\n      align-items: baseline;\n      justify-content: space-between;\n      gap: 12px;\n      padding-bottom: 10px;\n      border-bottom: 1px solid var(--scale-line);\n    }\n\n    .bf-facet-detail-head strong {\n      font-size: 1.02em;\n    }\n\n    .bf-facet-detail-head span {\n      flex: 0 0 auto;\n      color: var(--scale-accent-dark);\n      font-size: .82em;\n      font-weight: 700;\n      white-space: nowrap;\n    }\n\n    .bf-facet-detail p {\n      margin: 12px 0 0;\n      font-size: .92em;\n      line-height: 1.72 !important;\n    }\n\n    .bf-facet-calibration {\n      color: var(--scale-muted);\n    }\n\n    .bf-dimension-reflection {\n      margin-top: 20px !important;\n      padding-top: 16px;\n      border-top: 1px solid var(--scale-line);\n    }\n\n    .bf-context-grid {\n      display: grid;\n      grid-template-columns: repeat(2, minmax(0, 1fr));\n      gap: 14px;\n      margin-top: 18px;\n    }\n\n    .bf-context-card {\n      padding: 20px 22px;\n      border: 1px solid var(--scale-line);\n      border-radius: 14px;\n      background: var(--scale-surface);\n    }\n\n    .bf-context-card h4 {\n      margin: 0 0 10px;\n    }\n\n    .bf-context-card p {\n      margin: 8px 0 0;\n      line-height: 1.75;\n    }\n\n    @media(max-width:850px) {\n      .result-top-grid {\n        grid-template-columns: 1fr;\n      }\n\n      .radar-wrapper {\n        max-width: 400px;\n      }\n\n      .bf-facet-detail-grid,\n      .bf-context-grid {\n        grid-template-columns: 1fr;\n      }\n    }\n\n    @media(max-width:650px) {\n      button {\n        margin-bottom: 12px;\n      }\n\n      .question select {\n        width: 100%;\n      }\n    }",
+  "actions": {
+    "submitLabel": "计算结果",
+    "resetLabel": "重置问卷",
+    "exportLabel": "保存结果"
+  },
+  "resultTitle": "大五人格倾向自评结果",
+  "resultEyebrow": "本次人格倾向画像",
+  "resultSlots": [
+    {
+      "id": "scoreSummary",
+      "heading": ""
+    },
+    {
+      "id": "typeJudgment",
+      "heading": ""
+    },
+    {
+      "id": "currentProfileAnalysis",
+      "heading": ""
+    },
+    {
+      "id": "mainInterpretation",
+      "heading": ""
+    },
+    {
+      "id": "deepPersonalAnalysis",
+      "heading": ""
+    },
+    {
+      "id": "sectionScores",
+      "heading": ""
+    },
+    {
+      "id": "personalizedSuggestions",
+      "heading": ""
+    }
+  ],
+  "resultDisclaimerHtml": "",
+  "sections": [
+    {
+      "id": "sec-1",
+      "title": "第一部分：情绪预期、联结与自我组织（1-10 题）",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q1",
+          "title": "1. 事情还没确定时，我会反复设想可能出错的地方。",
+          "explanationHtml": "<p><strong>本题用意：</strong>焦虑预期主要观察对不确定性与潜在风险的预期反应。较符合时更接近“会提前扫描风险并准备应对”，较不符合时更接近“较少预先担忧，能等信息出现再处理”。</p>\n              <p><strong>具体案例：</strong>例一：等待重要回复时，我会预演多种不利结果，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "title": "2. 遇到新认识的人时，我通常会主动传递友好。",
+          "explanationHtml": "<p><strong>本题用意：</strong>友好热情主要观察主动表达亲近和欢迎的倾向。较符合时更接近“较自然地传递温暖与接纳”，较不符合时更接近“表达亲近更克制或慢热”。</p>\n              <p><strong>具体案例：</strong>例一：新同事到来时，我会先打招呼并介绍环境，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "title": "3. 我很容易在脑中发展出并不存在的场景或故事。",
+          "explanationHtml": "<p><strong>本题用意：</strong>想象力主要观察进入假设、故事与内在图景的倾向。较符合时更接近“较容易沉浸在想象和可能世界中”，较不符合时更接近“更专注眼前事实与实际用途”。</p>\n              <p><strong>具体案例：</strong>例一：通勤时，一个细节就会让我构想完整情节，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q4",
+          "title": "4. 没有明显警讯时，我通常先相信对方是善意的。",
+          "explanationHtml": "<p><strong>本题用意：</strong>人际信任主要观察对他人善意与可靠性的基本预期。较符合时更接近“较容易先给予善意解释”，较不符合时更接近“更常先核实动机与风险”。</p>\n              <p><strong>具体案例：</strong>例一：新伙伴迟到时，我会先想到可能遇到困难，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q5",
+          "title": "5. 面对复杂任务时，我通常相信自己能逐步找到办法。",
+          "explanationHtml": "<p><strong>本题用意：</strong>效能信心主要观察相信自己能组织资源完成任务的程度。较符合时更接近“较相信能找到路径并处理难题”，较不符合时更接近“面对复杂任务时更容易怀疑能否胜任”。</p>\n              <p><strong>具体案例：</strong>例一：第一次负责大型项目时，我会先拆解资源与步骤，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q6",
+          "title": "6. 当别人无视我的边界时，我会很快感到恼火。",
+          "explanationHtml": "<p><strong>本题用意：</strong>愤怒反应主要观察遇到阻碍、不公或冒犯时的恼怒强度。较符合时更接近“较快觉察被侵犯并产生愤怒”，较不符合时更接近“较少被冒犯感推动，通常能维持平稳”。</p>\n              <p><strong>具体案例：</strong>例一：对方未经同意改动我的安排时，我会立即生气，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q7",
+          "title": "7. 长时间独处后，我会明显想去有人群的地方。",
+          "explanationHtml": "<p><strong>本题用意：</strong>群居偏好主要观察对多人陪伴和群体活动的需求。较符合时更接近“较享受人多热闹的环境”，较不符合时更接近“更偏好独处或小范围交往”。</p>\n              <p><strong>具体案例：</strong>例一：一个人待了一天后，我会想约几个人见面，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q8",
+          "title": "8. 作品的色彩、声音或构图会明显影响我的感受。",
+          "explanationHtml": "<p><strong>本题用意：</strong>审美兴趣主要观察对艺术、形式与感官美感的敏锐度。较符合时更接近“较容易被作品和环境之美触动”，较不符合时更接近“较少主动关注审美体验”。</p>\n              <p><strong>具体案例：</strong>例一：看展或听音乐时，形式细节会让我停留很久，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q9",
+          "title": "9. 即使隐瞒更有利，我也不愿让别人基于错误信息决定。",
+          "explanationHtml": "<p><strong>本题用意：</strong>坦诚守信主要观察避免操纵、欺骗与隐瞒关键信息的倾向。较符合时更接近“较重视诚实和一致的交易方式”，较不符合时更接近“在竞争或自保时更接受策略性表达”。</p>\n              <p><strong>具体案例：</strong>例一：交易中发现关键缺陷时，我会主动说明，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q10",
+          "title": "10. 我会主动让物品和信息保持清楚的归位规则。",
+          "explanationHtml": "<p><strong>本题用意：</strong>秩序条理主要观察保持物品、信息和计划有序的倾向。较符合时更接近“较依赖清晰分类与整洁结构”，较不符合时更接近“更能容忍凌乱和临时调整”。</p>\n              <p><strong>具体案例：</strong>例一：文件会按项目命名并放进固定目录，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-2",
+      "title": "第二部分：自我评价、表达与目标投入（11-20 题）",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q11",
+          "title": "11. 一次明显失败容易让我怀疑自己整体的价值。",
+          "explanationHtml": "<p><strong>本题用意：</strong>低落感主要观察失落、自责和希望感下降的倾向。较符合时更接近“挫折后较容易陷入低落或自我否定”，较不符合时更接近“较少长时间停留在低落体验中”。</p>\n              <p><strong>具体案例：</strong>例一：项目失利后，我会把它理解成自己不够好，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q12",
+          "title": "12. 群体没有方向时，我会主动提出下一步。",
+          "explanationHtml": "<p><strong>本题用意：</strong>主导表达主要观察在群体中提出意见和带头行动的倾向。较符合时更接近“较愿意公开主张并推动方向”，较不符合时更接近“更常观察、配合或让别人先说”。</p>\n              <p><strong>具体案例：</strong>例一：会议陷入停顿时，我会给出方案和分工，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q13",
+          "title": "13. 我愿意花时间辨认一段体验中复杂的情绪层次。",
+          "explanationHtml": "<p><strong>本题用意：</strong>情感体验主要观察辨认、容纳与重视细腻情感的倾向。较符合时更接近“较愿意进入复杂情绪并赋予意义”，较不符合时更接近“更偏好直接处理事实和任务”。</p>\n              <p><strong>具体案例：</strong>例一：争执后，我会分辨委屈、害怕和愤怒，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q14",
+          "title": "14. 看到有人明显需要帮助时，我常愿意主动做点什么。",
+          "explanationHtml": "<p><strong>本题用意：</strong>助人倾向主要观察愿意为他人福祉投入时间与资源的程度。较符合时更接近“较愿意主动帮助有需要的人”，较不符合时更接近“更谨慎分配助人精力与资源”。</p>\n              <p><strong>具体案例：</strong>例一：陌生人搬重物困难时，我会询问是否需要帮忙，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q15",
+          "title": "15. 一旦作出承诺，我会认真安排时间去兑现。",
+          "explanationHtml": "<p><strong>本题用意：</strong>责任守约主要观察履行承诺、规则与角色责任的倾向。较符合时更接近“较重视说到做到和完成义务”，较不符合时更接近“更常根据当下情境重新协商承诺”。</p>\n              <p><strong>具体案例：</strong>例一：答应交付后，我会提前处理可能的阻碍，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q16",
+          "title": "16. 在人们注视我时，我会格外在意自己的每个动作。",
+          "explanationHtml": "<p><strong>本题用意：</strong>自我意识主要观察在被注视或评价时的紧张与羞窘。较符合时更接近“较敏锐地感到别人如何看待自己”，较不符合时更接近“在公开或陌生场合较少拘谨”。</p>\n              <p><strong>具体案例：</strong>例一：当众发言时，我会担心站姿、语气和表情，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q17",
+          "title": "17. 我喜欢让一天保持较紧凑的行动节奏。",
+          "explanationHtml": "<p><strong>本题用意：</strong>活动水平主要观察日常节奏、忙碌度和行动速度。较符合时更接近“偏好较快节奏和多项活动”，较不符合时更接近“偏好从容、低密度的安排”。</p>\n              <p><strong>具体案例：</strong>例一：有空档时，我会顺手安排另一件事情，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q18",
+          "title": "18. 有机会尝试陌生做法时，我通常愿意先体验再评价。",
+          "explanationHtml": "<p><strong>本题用意：</strong>行动尝新主要观察尝试陌生地点、方式与经历的意愿。较符合时更接近“较愿意打破惯例体验新事物”，较不符合时更接近“更偏好熟悉路线与可靠做法”。</p>\n              <p><strong>具体案例：</strong>例一：团队提出新工具时，我会主动试用，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q19",
+          "title": "19. 冲突中，我会主动寻找双方都能接受的调整。",
+          "explanationHtml": "<p><strong>本题用意：</strong>合作退让主要观察冲突中寻找共同点与避免对抗的倾向。较符合时更接近“较愿意协商、让步和修复关系”，较不符合时更接近“更愿意正面坚持立场与利益”。</p>\n              <p><strong>具体案例：</strong>例一：排期有矛盾时，我会提出交换和补偿方案，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q20",
+          "title": "20. 我会为重要目标设定比最低要求更高的标准。",
+          "explanationHtml": "<p><strong>本题用意：</strong>成就追求主要观察设定挑战目标并追求高标准的倾向。较符合时更接近“较愿意为进步和成果持续投入”，较不符合时更接近“更看重够用、平衡与过程舒适”。</p>\n              <p><strong>具体案例：</strong>例一：课程只要求及格时，我仍会争取真正掌握，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "title": "第三部分：冲动、压力与价值判断（21-30 题）",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q21",
+          "title": "21. 强烈想要某样东西时，我很难等待更合适的时机。",
+          "explanationHtml": "<p><strong>本题用意：</strong>冲动调节主要观察强烈欲望出现时延迟满足的难易。较符合时更接近“更容易被即时欲望带着走”，较不符合时更接近“较能容纳冲动而不立即行动”。</p>\n              <p><strong>具体案例：</strong>例一：看到心动商品时，我容易立即下单，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q22",
+          "title": "22. 具有速度、强度或不确定性的体验会吸引我。",
+          "explanationHtml": "<p><strong>本题用意：</strong>刺激寻求主要观察对高强度、新鲜和冒险体验的兴趣。较符合时更接近“较喜欢强烈刺激与变化”，较不符合时更接近“更偏好可预测、温和的体验”。</p>\n              <p><strong>具体案例：</strong>例一：我会对高空、竞速或即兴挑战感兴趣，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q23",
+          "title": "23. 复杂概念会激起我继续拆解和追问的兴趣。",
+          "explanationHtml": "<p><strong>本题用意：</strong>思辨兴趣主要观察探索复杂概念、论证和智力问题的兴趣。较符合时更接近“较享受抽象分析与观念讨论”，较不符合时更接近“更偏好具体直接、可操作的问题”。</p>\n              <p><strong>具体案例：</strong>例一：看到陌生理论时，我会寻找原始论证，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q24",
+          "title": "24. 取得成绩时，我不太愿意把自己描述得高人一等。",
+          "explanationHtml": "<p><strong>本题用意：</strong>谦逊表达主要观察淡化自我优越感与功劳的倾向。较符合时更接近“较少强调自己胜过别人”，较不符合时更接近“更愿意公开肯定自己的优势与成绩”。</p>\n              <p><strong>具体案例：</strong>例一：获奖后，我会感谢协作而不贬低同行，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q25",
+          "title": "25. 即使没有兴致，我也通常能开始必须完成的任务。",
+          "explanationHtml": "<p><strong>本题用意：</strong>持续自律主要观察在动力不足时仍启动并完成任务的能力倾向。较符合时更接近“较能跨过拖延持续推进”，较不符合时更接近“更依赖兴趣、期限或外部结构启动”。</p>\n              <p><strong>具体案例：</strong>例一：不想写报告时，我会先做十分钟启动，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q26",
+          "title": "26. 多件紧急事情同时发生时，我容易感到无从下手。",
+          "explanationHtml": "<p><strong>本题用意：</strong>压力脆弱性主要观察高压或多任务下的失控和无助感。较符合时更接近“压力叠加时较快感到难以应付”，较不符合时更接近“在紧急情境中较能保持功能”。</p>\n              <p><strong>具体案例：</strong>例一：工作、家庭和健康问题叠加时，我会明显慌乱，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q27",
+          "title": "27. 遇到开心的事时，我会很自然地表现出兴奋。",
+          "explanationHtml": "<p><strong>本题用意：</strong>积极情绪主要观察体验和表达喜悦、兴奋与乐观的频率。较符合时更接近“较常感到并表达积极情绪”，较不符合时更接近“积极情绪表达较克制或频率较低”。</p>\n              <p><strong>具体案例：</strong>例一：收到好消息时，我会马上和身边人分享，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q28",
+          "title": "28. 即使某种规范很普遍，我也愿意追问它是否合理。",
+          "explanationHtml": "<p><strong>本题用意：</strong>价值开放主要观察重新审视规范、权威和既有价值的意愿。较符合时更接近“较愿意质疑惯例并理解非主流立场”，较不符合时更接近“更重视稳定传统与既有共识”。</p>\n              <p><strong>具体案例：</strong>例一：面对传统分工时，我会检查谁获益、谁受限，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q29",
+          "title": "29. 得知别人正在受苦时，我会产生明显的关切。",
+          "explanationHtml": "<p><strong>本题用意：</strong>同情关怀主要观察对他人痛苦产生怜惜与照顾冲动的程度。较符合时更接近“较容易被他人的处境触动”，较不符合时更接近“更倾向保持情感距离并解决问题”。</p>\n              <p><strong>具体案例：</strong>例一：听到朋友被排斥时，我会心疼并询问需要，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q30",
+          "title": "30. 作出难以撤回的决定前，我会比较后果和替代方案。",
+          "explanationHtml": "<p><strong>本题用意：</strong>审慎决策主要观察行动前权衡后果与备选方案的倾向。较符合时更接近“较常先思考再决定”，较不符合时更接近“较常边做边调整或凭直觉行动”。</p>\n              <p><strong>具体案例：</strong>例一：签长期合约前，我会逐项检查退出成本，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "title": "第四部分：安全感、关系参与与日常结构（31-40 题）",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q31",
+          "title": "31. 面对信息不完整的安排，我很难真正放松下来。",
+          "explanationHtml": "<p><strong>本题用意：</strong>焦虑预期主要观察对不确定性与潜在风险的预期反应。较符合时更接近“会提前扫描风险并准备应对”，较不符合时更接近“较少预先担忧，能等信息出现再处理”。</p>\n              <p><strong>具体案例：</strong>例一：行程细节没落实时，我会持续惦记，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q32",
+          "title": "32. 我会自然地让在场的人感到被欢迎。",
+          "explanationHtml": "<p><strong>本题用意：</strong>友好热情主要观察主动表达亲近和欢迎的倾向。较符合时更接近“较自然地传递温暖与接纳”，较不符合时更接近“表达亲近更克制或慢热”。</p>\n              <p><strong>具体案例：</strong>例一：聚会有人落单时，我会邀请对方加入话题，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q33",
+          "title": "33. 思考问题时，我常先用想象探索不同可能。",
+          "explanationHtml": "<p><strong>本题用意：</strong>想象力主要观察进入假设、故事与内在图景的倾向。较符合时更接近“较容易沉浸在想象和可能世界中”，较不符合时更接近“更专注眼前事实与实际用途”。</p>\n              <p><strong>具体案例：</strong>例一：规划未来时，我会在脑中试走几条人生路线，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q34",
+          "title": "34. 我愿意给刚认识的人一定的基本信任。",
+          "explanationHtml": "<p><strong>本题用意：</strong>人际信任主要观察对他人善意与可靠性的基本预期。较符合时更接近“较容易先给予善意解释”，较不符合时更接近“更常先核实动机与风险”。</p>\n              <p><strong>具体案例：</strong>例一：首次合作时，我会分享完成任务所需的信息，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q35",
+          "title": "35. 出现意外问题时，我有把握组织已有条件继续推进。",
+          "explanationHtml": "<p><strong>本题用意：</strong>效能信心主要观察相信自己能组织资源完成任务的程度。较符合时更接近“较相信能找到路径并处理难题”，较不符合时更接近“面对复杂任务时更容易怀疑能否胜任”。</p>\n              <p><strong>具体案例：</strong>例一：设备故障时，我会寻找替代方案和可求助的人，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q36",
+          "title": "36. 遇到不公平待遇后，我的愤怒会持续一段时间。",
+          "explanationHtml": "<p><strong>本题用意：</strong>愤怒反应主要观察遇到阻碍、不公或冒犯时的恼怒强度。较符合时更接近“较快觉察被侵犯并产生愤怒”，较不符合时更接近“较少被冒犯感推动，通常能维持平稳”。</p>\n              <p><strong>具体案例：</strong>例一：被区别对待后，即使事情结束，我仍会气愤，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q37",
+          "title": "37. 多人一起活动通常比独自行动更让我有兴致。",
+          "explanationHtml": "<p><strong>本题用意：</strong>群居偏好主要观察对多人陪伴和群体活动的需求。较符合时更接近“较享受人多热闹的环境”，较不符合时更接近“更偏好独处或小范围交往”。</p>\n              <p><strong>具体案例：</strong>例一：周末出游时，我更喜欢一群人同行，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q38",
+          "title": "38. 我会主动为生活环境寻找美感和风格。",
+          "explanationHtml": "<p><strong>本题用意：</strong>审美兴趣主要观察对艺术、形式与感官美感的敏锐度。较符合时更接近“较容易被作品和环境之美触动”，较不符合时更接近“较少主动关注审美体验”。</p>\n              <p><strong>具体案例：</strong>例一：布置房间时，我会认真考虑光线与配色，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q39",
+          "title": "39. 我希望自己的公开说法与真实意图基本一致。",
+          "explanationHtml": "<p><strong>本题用意：</strong>坦诚守信主要观察避免操纵、欺骗与隐瞒关键信息的倾向。较符合时更接近“较重视诚实和一致的交易方式”，较不符合时更接近“在竞争或自保时更接受策略性表达”。</p>\n              <p><strong>具体案例：</strong>例一：拒绝邀请时，我不会虚构夸张理由，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q40",
+          "title": "40. 开始任务前，我喜欢先建立可查看的步骤和结构。",
+          "explanationHtml": "<p><strong>本题用意：</strong>秩序条理主要观察保持物品、信息和计划有序的倾向。较符合时更接近“较依赖清晰分类与整洁结构”，较不符合时更接近“更能容忍凌乱和临时调整”。</p>\n              <p><strong>具体案例：</strong>例一：写长文前，我会先整理提纲与资料，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "title": "第五部分：情感恢复、行动节奏与责任（41-50 题）",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q41",
+          "title": "41. 失望之后，我常需要较长时间才能重新看到希望。",
+          "explanationHtml": "<p><strong>本题用意：</strong>低落感主要观察失落、自责和希望感下降的倾向。较符合时更接近“挫折后较容易陷入低落或自我否定”，较不符合时更接近“较少长时间停留在低落体验中”。</p>\n              <p><strong>具体案例：</strong>例一：期待落空后，几天内我都很难提起精神，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q42",
+          "title": "42. 即使意见可能不受欢迎，我也愿意公开表达。",
+          "explanationHtml": "<p><strong>本题用意：</strong>主导表达主要观察在群体中提出意见和带头行动的倾向。较符合时更接近“较愿意公开主张并推动方向”，较不符合时更接近“更常观察、配合或让别人先说”。</p>\n              <p><strong>具体案例：</strong>例一：大家都赞同时，我仍会指出被忽略的风险，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q43",
+          "title": "43. 情感体验本身常给我重要的信息和意义。",
+          "explanationHtml": "<p><strong>本题用意：</strong>情感体验主要观察辨认、容纳与重视细腻情感的倾向。较符合时更接近“较愿意进入复杂情绪并赋予意义”，较不符合时更接近“更偏好直接处理事实和任务”。</p>\n              <p><strong>具体案例：</strong>例一：做重大决定时，我会认真听取内在感受，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q44",
+          "title": "44. 只要能力允许，我愿意为他人的处境投入时间。",
+          "explanationHtml": "<p><strong>本题用意：</strong>助人倾向主要观察愿意为他人福祉投入时间与资源的程度。较符合时更接近“较愿意主动帮助有需要的人”，较不符合时更接近“更谨慎分配助人精力与资源”。</p>\n              <p><strong>具体案例：</strong>例一：朋友遭遇变故时，我会腾出时间陪同处理，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q45",
+          "title": "45. 没有人监督时，我仍会遵守对他人重要的约定。",
+          "explanationHtml": "<p><strong>本题用意：</strong>责任守约主要观察履行承诺、规则与角色责任的倾向。较符合时更接近“较重视说到做到和完成义务”，较不符合时更接近“更常根据当下情境重新协商承诺”。</p>\n              <p><strong>具体案例：</strong>例一：独自值班时，我也会完整执行安全流程，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q46",
+          "title": "46. 进入陌生群体时，我容易担心自己显得不得体。",
+          "explanationHtml": "<p><strong>本题用意：</strong>自我意识主要观察在被注视或评价时的紧张与羞窘。较符合时更接近“较敏锐地感到别人如何看待自己”，较不符合时更接近“在公开或陌生场合较少拘谨”。</p>\n              <p><strong>具体案例：</strong>例一：第一次参加聚会时，我会反复检查言行，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q47",
+          "title": "47. 同时推进几件事通常让我觉得有活力。",
+          "explanationHtml": "<p><strong>本题用意：</strong>活动水平主要观察日常节奏、忙碌度和行动速度。较符合时更接近“偏好较快节奏和多项活动”，较不符合时更接近“偏好从容、低密度的安排”。</p>\n              <p><strong>具体案例：</strong>例一：项目并行时，我反而更容易进入状态，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q48",
+          "title": "48. 去没有去过的地方会让我感到期待。",
+          "explanationHtml": "<p><strong>本题用意：</strong>行动尝新主要观察尝试陌生地点、方式与经历的意愿。较符合时更接近“较愿意打破惯例体验新事物”，较不符合时更接近“更偏好熟悉路线与可靠做法”。</p>\n              <p><strong>具体案例：</strong>例一：旅行时，我愿意留一天探索非热门区域，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q49",
+          "title": "49. 即使我占理，也愿意为关系修复留出余地。",
+          "explanationHtml": "<p><strong>本题用意：</strong>合作退让主要观察冲突中寻找共同点与避免对抗的倾向。较符合时更接近“较愿意协商、让步和修复关系”，较不符合时更接近“更愿意正面坚持立场与利益”。</p>\n              <p><strong>具体案例：</strong>例一：争执后，我会邀请对方重新说明需求，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q50",
+          "title": "50. 看到自己持续进步会推动我投入更多努力。",
+          "explanationHtml": "<p><strong>本题用意：</strong>成就追求主要观察设定挑战目标并追求高标准的倾向。较符合时更接近“较愿意为进步和成果持续投入”，较不符合时更接近“更看重够用、平衡与过程舒适”。</p>\n              <p><strong>具体案例：</strong>例一：训练记录提升时，我会继续挑战下一阶段，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-6",
+      "title": "第六部分：欲望调节、刺激偏好与慎思（51-60 题）",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q51",
+          "title": "51. 即使知道之后会后悔，我有时仍会跟着冲动行动。",
+          "explanationHtml": "<p><strong>本题用意：</strong>冲动调节主要观察强烈欲望出现时延迟满足的难易。较符合时更接近“更容易被即时欲望带着走”，较不符合时更接近“较能容纳冲动而不立即行动”。</p>\n              <p><strong>具体案例：</strong>例一：很累时，我仍会继续刷内容到深夜，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q52",
+          "title": "52. 生活过于重复时，我会主动寻找更强的新鲜感。",
+          "explanationHtml": "<p><strong>本题用意：</strong>刺激寻求主要观察对高强度、新鲜和冒险体验的兴趣。较符合时更接近“较喜欢强烈刺激与变化”，较不符合时更接近“更偏好可预测、温和的体验”。</p>\n              <p><strong>具体案例：</strong>例一：连续几周相似后，我会尝试完全不同的活动，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q53",
+          "title": "53. 我享受比较不同解释之间的逻辑与证据。",
+          "explanationHtml": "<p><strong>本题用意：</strong>思辨兴趣主要观察探索复杂概念、论证和智力问题的兴趣。较符合时更接近“较享受抽象分析与观念讨论”，较不符合时更接近“更偏好具体直接、可操作的问题”。</p>\n              <p><strong>具体案例：</strong>例一：讨论社会问题时，我会区分假设、事实和价值，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q54",
+          "title": "54. 即使擅长某件事，我也不会因此认为自己更值得被尊重。",
+          "explanationHtml": "<p><strong>本题用意：</strong>谦逊表达主要观察淡化自我优越感与功劳的倾向。较符合时更接近“较少强调自己胜过别人”，较不符合时更接近“更愿意公开肯定自己的优势与成绩”。</p>\n              <p><strong>具体案例：</strong>例一：专业能力较强时，我仍平等对待新手，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q55",
+          "title": "55. 工作进入枯燥阶段后，我仍能维持基本推进。",
+          "explanationHtml": "<p><strong>本题用意：</strong>持续自律主要观察在动力不足时仍启动并完成任务的能力倾向。较符合时更接近“较能跨过拖延持续推进”，较不符合时更接近“更依赖兴趣、期限或外部结构启动”。</p>\n              <p><strong>具体案例：</strong>例一：重复校对时，我会按批次完成，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q56",
+          "title": "56. 高压之下，我常需要别人帮我重新理清步骤。",
+          "explanationHtml": "<p><strong>本题用意：</strong>压力脆弱性主要观察高压或多任务下的失控和无助感。较符合时更接近“压力叠加时较快感到难以应付”，较不符合时更接近“在紧急情境中较能保持功能”。</p>\n              <p><strong>具体案例：</strong>例一：突发故障时，我会先找人一起判断优先级，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q57",
+          "title": "57. 日常小事也常能让我感到轻快和愉快。",
+          "explanationHtml": "<p><strong>本题用意：</strong>积极情绪主要观察体验和表达喜悦、兴奋与乐观的频率。较符合时更接近“较常感到并表达积极情绪”，较不符合时更接近“积极情绪表达较克制或频率较低”。</p>\n              <p><strong>具体案例：</strong>例一：天气舒服或饭菜合口时，我会明显开心，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q58",
+          "title": "58. 听到与自身价值冲突的立场时，我仍愿意理解其依据。",
+          "explanationHtml": "<p><strong>本题用意：</strong>价值开放主要观察重新审视规范、权威和既有价值的意愿。较符合时更接近“较愿意质疑惯例并理解非主流立场”，较不符合时更接近“更重视稳定传统与既有共识”。</p>\n              <p><strong>具体案例：</strong>例一：争议讨论中，我会先复述对方论点再回应，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q59",
+          "title": "59. 即使无法解决问题，我也愿意陪伴对方的难受。",
+          "explanationHtml": "<p><strong>本题用意：</strong>同情关怀主要观察对他人痛苦产生怜惜与照顾冲动的程度。较符合时更接近“较容易被他人的处境触动”，较不符合时更接近“更倾向保持情感距离并解决问题”。</p>\n              <p><strong>具体案例：</strong>例一：亲人失落时，我能先听而不是马上给建议，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q60",
+          "title": "60. 情绪强烈时，我会尽量延后重大回应。",
+          "explanationHtml": "<p><strong>本题用意：</strong>审慎决策主要观察行动前权衡后果与备选方案的倾向。较符合时更接近“较常先思考再决定”，较不符合时更接近“较常边做边调整或凭直觉行动”。</p>\n              <p><strong>具体案例：</strong>例一：争执中想辞职时，我会先睡一晚再决定，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-7",
+      "title": "第七部分：平稳、社交距离与现实取向（61-70 题）",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q61",
+          "title": "61. 即使结果未知，我通常也能先把担心放在一边。",
+          "explanationHtml": "<p><strong>本题用意：</strong>焦虑预期主要观察对不确定性与潜在风险的预期反应。较符合时更接近“较少预先担忧，能等信息出现再处理”，较不符合时更接近“会提前扫描风险并准备应对”。</p>\n              <p><strong>具体案例：</strong>例一：提交申请后，我能照常生活，不频繁检查，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q62",
+          "title": "62. 即使对别人有好感，我也很少表现得热情。",
+          "explanationHtml": "<p><strong>本题用意：</strong>友好热情主要观察主动表达亲近和欢迎的倾向。较符合时更接近“表达亲近更克制或慢热”，较不符合时更接近“较自然地传递温暖与接纳”。</p>\n              <p><strong>具体案例：</strong>例一：见到熟人时，我多半只简短点头，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q63",
+          "title": "63. 没有实际用途的想象很少能长时间吸引我。",
+          "explanationHtml": "<p><strong>本题用意：</strong>想象力主要观察进入假设、故事与内在图景的倾向。较符合时更接近“更专注眼前事实与实际用途”，较不符合时更接近“较容易沉浸在想象和可能世界中”。</p>\n              <p><strong>具体案例：</strong>例一：别人讨论虚构设定时，我会想回到现实问题，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q64",
+          "title": "64. 即使别人表现友好，我也常先怀疑其隐藏目的。",
+          "explanationHtml": "<p><strong>本题用意：</strong>人际信任主要观察对他人善意与可靠性的基本预期。较符合时更接近“更常先核实动机与风险”，较不符合时更接近“较容易先给予善意解释”。</p>\n              <p><strong>具体案例：</strong>例一：陌生人提供帮助时，我会首先猜测回报要求，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q65",
+          "title": "65. 任务稍微复杂一些，我就容易觉得自己胜任不了。",
+          "explanationHtml": "<p><strong>本题用意：</strong>效能信心主要观察相信自己能组织资源完成任务的程度。较符合时更接近“面对复杂任务时更容易怀疑能否胜任”，较不符合时更接近“较相信能找到路径并处理难题”。</p>\n              <p><strong>具体案例：</strong>例一：收到模糊需求时，我会先怀疑能力不足，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q66",
+          "title": "66. 计划被别人打乱时，我通常不会明显动怒。",
+          "explanationHtml": "<p><strong>本题用意：</strong>愤怒反应主要观察遇到阻碍、不公或冒犯时的恼怒强度。较符合时更接近“较少被冒犯感推动，通常能维持平稳”，较不符合时更接近“较快觉察被侵犯并产生愤怒”。</p>\n              <p><strong>具体案例：</strong>例一：临时被放鸽子后，我多半先处理后续，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q67",
+          "title": "67. 连续参加群体活动会让我很想恢复独处。",
+          "explanationHtml": "<p><strong>本题用意：</strong>群居偏好主要观察对多人陪伴和群体活动的需求。较符合时更接近“更偏好独处或小范围交往”，较不符合时更接近“较享受人多热闹的环境”。</p>\n              <p><strong>具体案例：</strong>例一：聚会结束后，我需要安静一天才舒服，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q68",
+          "title": "68. 艺术作品很少让我产生持续的兴趣。",
+          "explanationHtml": "<p><strong>本题用意：</strong>审美兴趣主要观察对艺术、形式与感官美感的敏锐度。较符合时更接近“较少主动关注审美体验”，较不符合时更接近“较容易被作品和环境之美触动”。</p>\n              <p><strong>具体案例：</strong>例一：参观展览时，我通常很快看完，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q69",
+          "title": "69. 只要能达成目标，策略性误导有时对我来说可以接受。",
+          "explanationHtml": "<p><strong>本题用意：</strong>坦诚守信主要观察避免操纵、欺骗与隐瞒关键信息的倾向。较符合时更接近“在竞争或自保时更接受策略性表达”，较不符合时更接近“较重视诚实和一致的交易方式”。</p>\n              <p><strong>具体案例：</strong>例一：竞争中，我可能故意让对手判断失误，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q70",
+          "title": "70. 只要还能找到东西，环境凌乱通常不会困扰我。",
+          "explanationHtml": "<p><strong>本题用意：</strong>秩序条理主要观察保持物品、信息和计划有序的倾向。较符合时更接近“更能容忍凌乱和临时调整”，较不符合时更接近“较依赖清晰分类与整洁结构”。</p>\n              <p><strong>具体案例：</strong>例一：桌面堆着不同项目材料时，我仍照常工作，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-8",
+      "title": "第八部分：情绪恢复、低刺激与自主边界（71-80 题）",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q71",
+          "title": "71. 即使经历挫折，我通常仍相信情况能够改善。",
+          "explanationHtml": "<p><strong>本题用意：</strong>低落感主要观察失落、自责和希望感下降的倾向。较符合时更接近“较少长时间停留在低落体验中”，较不符合时更接近“挫折后较容易陷入低落或自我否定”。</p>\n              <p><strong>具体案例：</strong>例一：考试不理想时，我能较快转向下一步，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q72",
+          "title": "72. 在多人讨论中，我更常等别人先决定方向。",
+          "explanationHtml": "<p><strong>本题用意：</strong>主导表达主要观察在群体中提出意见和带头行动的倾向。较符合时更接近“更常观察、配合或让别人先说”，较不符合时更接近“较愿意公开主张并推动方向”。</p>\n              <p><strong>具体案例：</strong>例一：需要推选负责人时，我通常不主动，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q73",
+          "title": "73. 我更愿意尽快处理事实，不想深入停留在感受里。",
+          "explanationHtml": "<p><strong>本题用意：</strong>情感体验主要观察辨认、容纳与重视细腻情感的倾向。较符合时更接近“更偏好直接处理事实和任务”，较不符合时更接近“较愿意进入复杂情绪并赋予意义”。</p>\n              <p><strong>具体案例：</strong>例一：发生冲突后，我会直接讨论解决方案，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q74",
+          "title": "74. 别人的困难通常不会让我改变自己的安排。",
+          "explanationHtml": "<p><strong>本题用意：</strong>助人倾向主要观察愿意为他人福祉投入时间与资源的程度。较符合时更接近“更谨慎分配助人精力与资源”，较不符合时更接近“较愿意主动帮助有需要的人”。</p>\n              <p><strong>具体案例：</strong>例一：同事临时求助时，我多半让对方自己解决，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q75",
+          "title": "75. 如果当下有更想做的事，我可能把承诺先放到一边。",
+          "explanationHtml": "<p><strong>本题用意：</strong>责任守约主要观察履行承诺、规则与角色责任的倾向。较符合时更接近“更常根据当下情境重新协商承诺”，较不符合时更接近“较重视说到做到和完成义务”。</p>\n              <p><strong>具体案例：</strong>例一：答应帮忙后，我会因临时娱乐而推迟，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q76",
+          "title": "76. 在公开场合成为注意中心时，我通常很自在。",
+          "explanationHtml": "<p><strong>本题用意：</strong>自我意识主要观察在被注视或评价时的紧张与羞窘。较符合时更接近“在公开或陌生场合较少拘谨”，较不符合时更接近“较敏锐地感到别人如何看待自己”。</p>\n              <p><strong>具体案例：</strong>例一：被临时请上台时，我能自然地开始表达，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q77",
+          "title": "77. 我更喜欢留出宽松空白，而不是把日程排满。",
+          "explanationHtml": "<p><strong>本题用意：</strong>活动水平主要观察日常节奏、忙碌度和行动速度。较符合时更接近“偏好从容、低密度的安排”，较不符合时更接近“偏好较快节奏和多项活动”。</p>\n              <p><strong>具体案例：</strong>例一：完成一件事后，我会保留一段无安排时间，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q78",
+          "title": "78. 即使新选择可能更好，我也常坚持已经熟悉的方式。",
+          "explanationHtml": "<p><strong>本题用意：</strong>行动尝新主要观察尝试陌生地点、方式与经历的意愿。较符合时更接近“更偏好熟悉路线与可靠做法”，较不符合时更接近“较愿意打破惯例体验新事物”。</p>\n              <p><strong>具体案例：</strong>例一：旧流程还能用时，我不想换新方法，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q79",
+          "title": "79. 意见冲突时，我宁愿坚持到底也不轻易让步。",
+          "explanationHtml": "<p><strong>本题用意：</strong>合作退让主要观察冲突中寻找共同点与避免对抗的倾向。较符合时更接近“更愿意正面坚持立场与利益”，较不符合时更接近“较愿意协商、让步和修复关系”。</p>\n              <p><strong>具体案例：</strong>例一：讨论方案时，我会持续推动自己的版本，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q80",
+          "title": "80. 只要达到基本要求，我通常不想再多投入。",
+          "explanationHtml": "<p><strong>本题用意：</strong>成就追求主要观察设定挑战目标并追求高标准的倾向。较符合时更接近“更看重够用、平衡与过程舒适”，较不符合时更接近“较愿意为进步和成果持续投入”。</p>\n              <p><strong>具体案例：</strong>例一：项目能通过验收后，我不会继续优化，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-9",
+      "title": "第九部分：克制、压力应对与惯例偏好（81-90 题）",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q81",
+          "title": "81. 欲望很强时，我通常也能停下来考虑后果。",
+          "explanationHtml": "<p><strong>本题用意：</strong>冲动调节主要观察强烈欲望出现时延迟满足的难易。较符合时更接近“较能容纳冲动而不立即行动”，较不符合时更接近“更容易被即时欲望带着走”。</p>\n              <p><strong>具体案例：</strong>例一：想立刻回复争执消息时，我会先离开屏幕，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q82",
+          "title": "82. 我通常避开让人心跳加快的娱乐或冒险。",
+          "explanationHtml": "<p><strong>本题用意：</strong>刺激寻求主要观察对高强度、新鲜和冒险体验的兴趣。较符合时更接近“更偏好可预测、温和的体验”，较不符合时更接近“较喜欢强烈刺激与变化”。</p>\n              <p><strong>具体案例：</strong>例一：大家邀请参加高刺激项目时，我更愿意旁观，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q83",
+          "title": "83. 抽象理论一旦离开实际应用，我就很难保持兴趣。",
+          "explanationHtml": "<p><strong>本题用意：</strong>思辨兴趣主要观察探索复杂概念、论证和智力问题的兴趣。较符合时更接近“更偏好具体直接、可操作的问题”，较不符合时更接近“较享受抽象分析与观念讨论”。</p>\n              <p><strong>具体案例：</strong>例一：课程只有概念推演时，我会觉得乏味，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q84",
+          "title": "84. 我喜欢让别人清楚知道自己比多数人优秀。",
+          "explanationHtml": "<p><strong>本题用意：</strong>谦逊表达主要观察淡化自我优越感与功劳的倾向。较符合时更接近“更愿意公开肯定自己的优势与成绩”，较不符合时更接近“较少强调自己胜过别人”。</p>\n              <p><strong>具体案例：</strong>例一：谈到成绩时，我会强调排名和领先幅度，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q85",
+          "title": "85. 只要缺少即时动力，我就很容易把任务一再往后推。",
+          "explanationHtml": "<p><strong>本题用意：</strong>持续自律主要观察在动力不足时仍启动并完成任务的能力倾向。较符合时更接近“更依赖兴趣、期限或外部结构启动”，较不符合时更接近“较能跨过拖延持续推进”。</p>\n              <p><strong>具体案例：</strong>例一：没有硬期限时，我会长期不开工，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q86",
+          "title": "86. 即使局面混乱，我通常也能抓住最先要处理的事。",
+          "explanationHtml": "<p><strong>本题用意：</strong>压力脆弱性主要观察高压或多任务下的失控和无助感。较符合时更接近“在紧急情境中较能保持功能”，较不符合时更接近“压力叠加时较快感到难以应付”。</p>\n              <p><strong>具体案例：</strong>例一：临时危机出现时，我能先稳定现场再分工，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q87",
+          "title": "87. 即使事情顺利，我也很少出现明显的愉悦感。",
+          "explanationHtml": "<p><strong>本题用意：</strong>积极情绪主要观察体验和表达喜悦、兴奋与乐观的频率。较符合时更接近“积极情绪表达较克制或频率较低”，较不符合时更接近“较常感到并表达积极情绪”。</p>\n              <p><strong>具体案例：</strong>例一：完成重要任务后，我通常只是平静地继续，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q88",
+          "title": "88. 长期存在的做法通常不需要被反复重新审视。",
+          "explanationHtml": "<p><strong>本题用意：</strong>价值开放主要观察重新审视规范、权威和既有价值的意愿。较符合时更接近“更重视稳定传统与既有共识”，较不符合时更接近“较愿意质疑惯例并理解非主流立场”。</p>\n              <p><strong>具体案例：</strong>例一：组织沿用旧规则时，我倾向认为它自有道理，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q89",
+          "title": "89. 别人的痛苦通常很难在情绪上触动我。",
+          "explanationHtml": "<p><strong>本题用意：</strong>同情关怀主要观察对他人痛苦产生怜惜与照顾冲动的程度。较符合时更接近“更倾向保持情感距离并解决问题”，较不符合时更接近“较容易被他人的处境触动”。</p>\n              <p><strong>具体案例：</strong>例一：同事讲述困境时，我主要关注任务影响，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q90",
+          "title": "90. 我常在还没想清楚时就先采取行动。",
+          "explanationHtml": "<p><strong>本题用意：</strong>审慎决策主要观察行动前权衡后果与备选方案的倾向。较符合时更接近“较常边做边调整或凭直觉行动”，较不符合时更接近“较常先思考再决定”。</p>\n              <p><strong>具体案例：</strong>例一：看到机会时，我会立刻答应再处理细节，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-10",
+      "title": "第十部分：低警觉、慢热与非结构化偏好（91-100 题）",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q91",
+          "title": "91. 潜在风险很少提前占据我的注意力。",
+          "explanationHtml": "<p><strong>本题用意：</strong>焦虑预期主要观察对不确定性与潜在风险的预期反应。较符合时更接近“较少预先担忧，能等信息出现再处理”，较不符合时更接近“会提前扫描风险并准备应对”。</p>\n              <p><strong>具体案例：</strong>例一：听到模糊的坏消息时，我会先等可靠信息，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q92",
+          "title": "92. 刚开始接触时，我通常显得疏离而克制。",
+          "explanationHtml": "<p><strong>本题用意：</strong>友好热情主要观察主动表达亲近和欢迎的倾向。较符合时更接近“表达亲近更克制或慢热”，较不符合时更接近“较自然地传递温暖与接纳”。</p>\n              <p><strong>具体案例：</strong>例一：第一次合作时，我会把交流严格限定在任务上，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q93",
+          "title": "93. 我的注意力通常停留在眼前事实，而不是可能世界。",
+          "explanationHtml": "<p><strong>本题用意：</strong>想象力主要观察进入假设、故事与内在图景的倾向。较符合时更接近“更专注眼前事实与实际用途”，较不符合时更接近“较容易沉浸在想象和可能世界中”。</p>\n              <p><strong>具体案例：</strong>例一：做决定时，我更依赖现有数据和经验，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q94",
+          "title": "94. 在对方反复证明可靠之前，我很少放下戒心。",
+          "explanationHtml": "<p><strong>本题用意：</strong>人际信任主要观察对他人善意与可靠性的基本预期。较符合时更接近“更常先核实动机与风险”，较不符合时更接近“较容易先给予善意解释”。</p>\n              <p><strong>具体案例：</strong>例一：新关系中，我会长时间避免任何依赖，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q95",
+          "title": "95. 即使做过类似事情，我仍常担心自己无法完成。",
+          "explanationHtml": "<p><strong>本题用意：</strong>效能信心主要观察相信自己能组织资源完成任务的程度。较符合时更接近“面对复杂任务时更容易怀疑能否胜任”，较不符合时更接近“较相信能找到路径并处理难题”。</p>\n              <p><strong>具体案例：</strong>例一：再次承担熟悉任务时，我也会反复需要保证，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q96",
+          "title": "96. 即使受到冒犯，我的情绪也很少迅速升高。",
+          "explanationHtml": "<p><strong>本题用意：</strong>愤怒反应主要观察遇到阻碍、不公或冒犯时的恼怒强度。较符合时更接近“较少被冒犯感推动，通常能维持平稳”，较不符合时更接近“较快觉察被侵犯并产生愤怒”。</p>\n              <p><strong>具体案例：</strong>例一：听到尖锐评价时，我仍能较平静地回应，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q97",
+          "title": "97. 比起热闹场合，我更偏好一个人或少数熟人。",
+          "explanationHtml": "<p><strong>本题用意：</strong>群居偏好主要观察对多人陪伴和群体活动的需求。较符合时更接近“更偏好独处或小范围交往”，较不符合时更接近“较享受人多热闹的环境”。</p>\n              <p><strong>具体案例：</strong>例一：庆祝活动中，我会选择安静的小聚，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q98",
+          "title": "98. 只要实用，环境是否美观对我影响不大。",
+          "explanationHtml": "<p><strong>本题用意：</strong>审美兴趣主要观察对艺术、形式与感官美感的敏锐度。较符合时更接近“较少主动关注审美体验”，较不符合时更接近“较容易被作品和环境之美触动”。</p>\n              <p><strong>具体案例：</strong>例一：选择用品时，我几乎只比较功能和价格，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q99",
+          "title": "99. 如果不会被发现，夸大事实并不总让我介意。",
+          "explanationHtml": "<p><strong>本题用意：</strong>坦诚守信主要观察避免操纵、欺骗与隐瞒关键信息的倾向。较符合时更接近“在竞争或自保时更接受策略性表达”，较不符合时更接近“较重视诚实和一致的交易方式”。</p>\n              <p><strong>具体案例：</strong>例一：争取资源时，我可能放大自己的贡献，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q100",
+          "title": "100. 分类和整理常让我觉得不如直接开始重要。",
+          "explanationHtml": "<p><strong>本题用意：</strong>秩序条理主要观察保持物品、信息和计划有序的倾向。较符合时更接近“更能容忍凌乱和临时调整”，较不符合时更接近“较依赖清晰分类与整洁结构”。</p>\n              <p><strong>具体案例：</strong>例一：收到资料时，我会先用，之后再说归档，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-11",
+      "title": "第十一部分：低落恢复、观察角色与弹性投入（101-110 题）",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q101",
+          "title": "101. 低落情绪很少让我否定自己的全部。",
+          "explanationHtml": "<p><strong>本题用意：</strong>低落感主要观察失落、自责和希望感下降的倾向。较符合时更接近“较少长时间停留在低落体验中”，较不符合时更接近“挫折后较容易陷入低落或自我否定”。</p>\n              <p><strong>具体案例：</strong>例一：被拒绝后，我能区分这件事和自我价值，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q102",
+          "title": "102. 为了避免成为焦点，我有时会保留本来想说的观点。",
+          "explanationHtml": "<p><strong>本题用意：</strong>主导表达主要观察在群体中提出意见和带头行动的倾向。较符合时更接近“更常观察、配合或让别人先说”，较不符合时更接近“较愿意公开主张并推动方向”。</p>\n              <p><strong>具体案例：</strong>例一：公开讨论中，我可能把异议留到私下，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q103",
+          "title": "103. 分析细微情绪对我来说通常没有太大吸引力。",
+          "explanationHtml": "<p><strong>本题用意：</strong>情感体验主要观察辨认、容纳与重视细腻情感的倾向。较符合时更接近“更偏好直接处理事实和任务”，较不符合时更接近“较愿意进入复杂情绪并赋予意义”。</p>\n              <p><strong>具体案例：</strong>例一：别人追问我的感受时，我更愿意说发生了什么，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q104",
+          "title": "104. 如果没有直接回报，我很少主动提供帮助。",
+          "explanationHtml": "<p><strong>本题用意：</strong>助人倾向主要观察愿意为他人福祉投入时间与资源的程度。较符合时更接近“更谨慎分配助人精力与资源”，较不符合时更接近“较愿意主动帮助有需要的人”。</p>\n              <p><strong>具体案例：</strong>例一：社区需要志愿支持时，我通常不会参加，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q105",
+          "title": "105. 规则不会带来明显后果时，我不太在意是否遵守。",
+          "explanationHtml": "<p><strong>本题用意：</strong>责任守约主要观察履行承诺、规则与角色责任的倾向。较符合时更接近“更常根据当下情境重新协商承诺”，较不符合时更接近“较重视说到做到和完成义务”。</p>\n              <p><strong>具体案例：</strong>例一：无人检查的流程，我可能直接跳过，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q106",
+          "title": "106. 我很少因为可能显得笨拙而回避行动。",
+          "explanationHtml": "<p><strong>本题用意：</strong>自我意识主要观察在被注视或评价时的紧张与羞窘。较符合时更接近“在公开或陌生场合较少拘谨”，较不符合时更接近“较敏锐地感到别人如何看待自己”。</p>\n              <p><strong>具体案例：</strong>例一：即使不熟练，我也愿意在别人面前尝试，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q107",
+          "title": "107. 节奏太快时，我宁愿减少事项也不勉强跟上。",
+          "explanationHtml": "<p><strong>本题用意：</strong>活动水平主要观察日常节奏、忙碌度和行动速度。较符合时更接近“偏好从容、低密度的安排”，较不符合时更接近“偏好较快节奏和多项活动”。</p>\n              <p><strong>具体案例：</strong>例一：连续活动很多时，我会主动取消一些安排，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q108",
+          "title": "108. 面对完全陌生的体验，我通常先想到回避。",
+          "explanationHtml": "<p><strong>本题用意：</strong>行动尝新主要观察尝试陌生地点、方式与经历的意愿。较符合时更接近“更偏好熟悉路线与可靠做法”，较不符合时更接近“较愿意打破惯例体验新事物”。</p>\n              <p><strong>具体案例：</strong>例一：临时出现没尝试过的活动时，我会拒绝，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q109",
+          "title": "109. 被反对时，我容易把互动变成输赢较量。",
+          "explanationHtml": "<p><strong>本题用意：</strong>合作退让主要观察冲突中寻找共同点与避免对抗的倾向。较符合时更接近“更愿意正面坚持立场与利益”，较不符合时更接近“较愿意协商、让步和修复关系”。</p>\n              <p><strong>具体案例：</strong>例一：对方质疑我时，我会更强硬地证明自己，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q110",
+          "title": "110. 长期挑战性的目标很少能持续吸引我。",
+          "explanationHtml": "<p><strong>本题用意：</strong>成就追求主要观察设定挑战目标并追求高标准的倾向。较符合时更接近“更看重够用、平衡与过程舒适”，较不符合时更接近“较愿意为进步和成果持续投入”。</p>\n              <p><strong>具体案例：</strong>例一：需要数月练习的技能，我常很快放下，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-12",
+      "title": "第十二部分：即时行动、低刺激与直接判断（111-120 题）",
+      "subtitleHtml": "",
+      "questions": [
+        {
+          "id": "q111",
+          "title": "111. 我能够把即时满足推迟到条件更合适的时候。",
+          "explanationHtml": "<p><strong>本题用意：</strong>冲动调节主要观察强烈欲望出现时延迟满足的难易。较符合时更接近“较能容纳冲动而不立即行动”，较不符合时更接近“更容易被即时欲望带着走”。</p>\n              <p><strong>具体案例：</strong>例一：预算紧张时，我会把想买的东西放进愿望清单，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q112",
+          "title": "112. 温和可预测的体验比强烈刺激更适合我。",
+          "explanationHtml": "<p><strong>本题用意：</strong>刺激寻求主要观察对高强度、新鲜和冒险体验的兴趣。较符合时更接近“更偏好可预测、温和的体验”，较不符合时更接近“较喜欢强烈刺激与变化”。</p>\n              <p><strong>具体案例：</strong>例一：旅行时，我偏好熟悉路线和充足预案，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q113",
+          "title": "113. 比起分析复杂观点，我更喜欢直接明确的答案。",
+          "explanationHtml": "<p><strong>本题用意：</strong>思辨兴趣主要观察探索复杂概念、论证和智力问题的兴趣。较符合时更接近“更偏好具体直接、可操作的问题”，较不符合时更接近“较享受抽象分析与观念讨论”。</p>\n              <p><strong>具体案例：</strong>例一：面对争议议题时，我希望尽快得到结论，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q114",
+          "title": "114. 我有时觉得自己的能力理应换来特殊对待。",
+          "explanationHtml": "<p><strong>本题用意：</strong>谦逊表达主要观察淡化自我优越感与功劳的倾向。较符合时更接近“更愿意公开肯定自己的优势与成绩”，较不符合时更接近“较少强调自己胜过别人”。</p>\n              <p><strong>具体案例：</strong>例一：排队或分工时，我会认为自己应该被优先对待，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q115",
+          "title": "115. 我常开始了许多事情，却难以把它们收尾。",
+          "explanationHtml": "<p><strong>本题用意：</strong>持续自律主要观察在动力不足时仍启动并完成任务的能力倾向。较符合时更接近“更依赖兴趣、期限或外部结构启动”，较不符合时更接近“较能跨过拖延持续推进”。</p>\n              <p><strong>具体案例：</strong>例一：兴趣消退后，半成品会一直留着，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q116",
+          "title": "116. 压力骤增时，我很少觉得自己完全应付不了。",
+          "explanationHtml": "<p><strong>本题用意：</strong>压力脆弱性主要观察高压或多任务下的失控和无助感。较符合时更接近“在紧急情境中较能保持功能”，较不符合时更接近“压力叠加时较快感到难以应付”。</p>\n              <p><strong>具体案例：</strong>例一：连续出现变动时，我仍能逐项处理，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q117",
+          "title": "117. 别人常不容易从我的表情看出我是否高兴。",
+          "explanationHtml": "<p><strong>本题用意：</strong>积极情绪主要观察体验和表达喜悦、兴奋与乐观的频率。较符合时更接近“积极情绪表达较克制或频率较低”，较不符合时更接近“较常感到并表达积极情绪”。</p>\n              <p><strong>具体案例：</strong>例一：参加庆祝时，我的情绪表达仍较克制，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q118",
+          "title": "118. 非主流价值观往往让我很难保持开放态度。",
+          "explanationHtml": "<p><strong>本题用意：</strong>价值开放主要观察重新审视规范、权威和既有价值的意愿。较符合时更接近“更重视稳定传统与既有共识”，较不符合时更接近“较愿意质疑惯例并理解非主流立场”。</p>\n              <p><strong>具体案例：</strong>例一：有人挑战熟悉规范时，我会先感到排斥，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q119",
+          "title": "119. 面对脆弱表达时，我更容易不耐烦而不是怜惜。",
+          "explanationHtml": "<p><strong>本题用意：</strong>同情关怀主要观察对他人痛苦产生怜惜与照顾冲动的程度。较符合时更接近“更倾向保持情感距离并解决问题”，较不符合时更接近“较容易被他人的处境触动”。</p>\n              <p><strong>具体案例：</strong>例一：有人反复难过时，我会希望对方赶快振作，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        },
+        {
+          "id": "q120",
+          "title": "120. 决定之后再修正，对我来说通常比事先权衡自然。",
+          "explanationHtml": "<p><strong>本题用意：</strong>审慎决策主要观察行动前权衡后果与备选方案的倾向。较符合时更接近“较常边做边调整或凭直觉行动”，较不符合时更接近“较常先思考再决定”。</p>\n              <p><strong>具体案例：</strong>例一：选方案时，我更习惯边做边改，可选 4–5 分；例二：只在部分场合会这样做，换到其他任务或关系中表现会不同，可选 3 分；例三：在同类情境中通常会采取与例一不同的做法，可选 1–2 分。</p>",
+          "placeholderLabel": "请选择……",
+          "options": [
+            {
+              "value": "1",
+              "label": "1 - 非常不符合"
+            },
+            {
+              "value": "2",
+              "label": "2 - 比较不符合"
+            },
+            {
+              "value": "3",
+              "label": "3 - 一般／视情况而定"
+            },
+            {
+              "value": "4",
+              "label": "4 - 比较符合"
+            },
+            {
+              "value": "5",
+              "label": "5 - 非常符合"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

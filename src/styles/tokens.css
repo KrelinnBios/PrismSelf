@@ -1,0 +1,27 @@
+:root {
+  --font-ui: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-body: var(--font-ui);
+  --font-heading: var(--font-ui);
+  --font-reading: "Noto Serif SC", "Source Han Serif SC", "Songti SC", SimSun, serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
+
+  --prism-form-control-radius: 9px;
+  --prism-radius-action: 12px;
+  --prism-radius-disclosure: 12px;
+  --prism-radius-card: 16px;
+  --prism-radius-pill: 999px;
+
+  --prism-corner-inset: 18px;
+  --prism-corner-control-size: 44px;
+}
+
+html:lang(zh-Hant) {
+  --font-ui: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --font-reading: "Noto Serif TC", "Source Han Serif TC", "Songti TC", PMingLiU, serif;
+}
+
+@media (max-width: 620px) {
+  :root {
+    --prism-corner-inset: 12px;
+  }
+}

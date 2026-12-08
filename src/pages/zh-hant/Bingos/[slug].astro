@@ -1,0 +1,14 @@
+---
+import BingoPage from '@/components/interactive/BingoPage.astro';
+import { BINGO_REGISTRY } from '@/features/bingos/registry';
+
+export function getStaticPaths() {
+  return BINGO_REGISTRY.map((item) => ({
+    params: { slug: item.slug },
+  }));
+}
+
+const { slug } = Astro.params;
+---
+
+<BingoPage slug={slug} locale="zh-Hant" />

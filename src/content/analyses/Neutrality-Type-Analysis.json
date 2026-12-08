@@ -1,0 +1,761 @@
+{
+  "slug": "Neutrality-Type-Analysis",
+  "title": "中立类型全面分析表",
+  "description": "从 16 个观察角度辨析“不表态、延迟判断或强调中立”可能承担的功能与风险，区分证据审慎、情境约束与遮蔽风险，并给出识别与应对思路。",
+  "cardTag": "权力解构",
+  "cardType": "类型分析",
+  "cardColor": "slate",
+  "keywords": [],
+  "publishedAt": "2026-11-26",
+  "updatedAt": "2026-11-26",
+  "originalPath": "/Analyses/Neutrality-Type-Analysis",
+  "themeColor": "#2f6f73",
+  "related": [],
+  "category": "analysis",
+  "headerHtml": "<div class=\"header-tag\">政治哲学 · 社会心理学 · 批判理论</div>\n      <h1>中立类型全面分析表</h1>\n      <p class=\"subtitle\">用 16 个观察角度拆解“不表态、延迟判断或强调中立”可能承担的不同功能，并提醒读者结合证据、风险与权力情境作出判断</p>\n      <div class=\"meta-row\">\n        <div class=\"meta-item\">📚 研究与理论参照 <span>因果推断 · 组织沉默 · 权力分析 · 算法治理</span></div>\n        <div class=\"meta-item\">📌 阅读角度 <span>16 种</span></div>\n        <div class=\"meta-item\">⚖️ 观察角度归类 <span>（非测评）</span></div>\n      </div>",
+  "controls": [
+    {
+      "id": "all",
+      "label": "全览（16）"
+    },
+    {
+      "id": "genuine",
+      "label": "证据与安全（3）"
+    },
+    {
+      "id": "ambiguous",
+      "label": "情境与策略（7）"
+    },
+    {
+      "id": "distorting",
+      "label": "遮蔽风险（6）"
+    }
+  ],
+  "tableId": "neutralTable",
+  "tableHeaders": [
+    "类型",
+    "操作性定义",
+    "可能涉及的理由",
+    "典型话术 / 表现",
+    "心理与社会机制",
+    "社会功能与风险",
+    "识别与应对策略",
+    "观察角度归类"
+  ],
+  "rows": [
+    {
+      "id": "analytic",
+      "category": "genuine",
+      "rowClass": "row-group-evidence",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-key=\"analytic\" data-label=\"类型\" data-detail-key=\"analytic\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">分析型中立</span><span class=\"concept-en\">Analytical\n                  Neutrality</span></div><button class=\"detail-btn\" data-key=\"analytic\" data-detail-key=\"analytic\">解析 →</button>\n            </td>",
+        "<td data-label=\"操作性定义\">一种编辑部归纳的观察角度：把已知事实、未知信息、因果解释与责任判断分开核查，并允许结论因证据强弱而不对称。它不是心理学已验证的“中立人格”，采用它也不等于已经客观。</td>",
+        "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">证据整理</span><span class=\"tag\">延迟承诺</span><span class=\"tag\">可修正判断</span></div>\n            </td>",
+        "<td data-label=\"典型话术 / 表现\">说明证据来源、缺口与替代解释；在证据不对称时不机械追求“五五开”。<div class=\"example-text\">例：分析劳资纠纷时分别记录合同、排班、申诉过程和实际影响，再讨论个人行为与组织规则的责任。</div>\n            </td>",
+        "<td data-label=\"心理与社会机制\">开放性思维、概率与因果推理、校准意识，以及对资料来源和权力位置的反思；这些是分析能力或程序要求，不是对个人的诊断。</td>",
+        "<td data-label=\"社会功能与风险\">可提高判断的可追溯性；但资料选择、概念框架和观察者位置仍可能造成盲点，分析步骤多也不自动保证公正。</td>",
+        "<td data-label=\"识别与应对策略\">列出支持与反驳证据、信息缺口、替代解释和更新条件；同时记录利益冲突、权限差异与谁承担实际后果。<a href=\"#ref-1\" aria-label=\"参考文献 1\">[1]</a><a href=\"#ref-2\" aria-label=\"参考文献 2\">[2]</a></td>",
+        "<td data-label=\"观察角度归类\"><span class=\"badge group-evidence\"><span class=\"badge-dot\"></span>证据审慎</span></td>"
+      ]
+    },
+    {
+      "id": "info",
+      "category": "genuine",
+      "rowClass": "row-group-evidence",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-key=\"info\" data-label=\"类型\" data-detail-key=\"info\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">信息不足型中立</span><span class=\"concept-en\">Epistemic\n                  Suspension</span></div><button class=\"detail-btn\" data-key=\"info\" data-detail-key=\"info\">解析 →</button>\n            </td>",
+        "<td data-label=\"操作性定义\">明确说明当前证据不足以支持可靠结论，暂缓评价，同时说明需要哪些信息、何时复核，以及在不确定期间采取什么安全措施。</td>",
+        "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">认识论谨慎</span><span class=\"tag\">不确定性校准</span><span class=\"tag\">避免过早结论</span></div>\n            </td>",
+        "<td data-label=\"典型话术 / 表现\">“目前的信息还不足以得出结论”“我需要核对来源和时间线”。<div class=\"example-text\">例：突发事件尚在核实期，不转发未经证实的指控，同时说明会关注哪些官方记录或独立证据。</div>\n            </td>",
+        "<td data-label=\"心理与社会机制\">认识论谦逊、证据更新和不确定性沟通可能发挥作用；不能仅凭一句“需要证据”判断对方是否真的会更新。</td>",
+        "<td data-label=\"社会功能与风险\">可以减少谣言和过早定性；若无限期延后，或把“事实仍不完整”当成不采取最低限度保护措施的理由，也会造成风险。</td>",
+        "<td data-label=\"识别与应对策略\">追问“缺少什么信息”“什么结果会改变判断”“什么时候复核”，并把事实不确定与对安全、尊严的最低保护分开。<a href=\"#ref-3\" aria-label=\"参考文献 3\">[3]</a></td>",
+        "<td data-label=\"观察角度归类\"><span class=\"badge group-evidence\"><span class=\"badge-dot\"></span>证据审慎</span></td>"
+      ]
+    },
+    {
+      "id": "selfprotect",
+      "category": "genuine",
+      "rowClass": "row-group-context",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-key=\"selfprotect\" data-label=\"类型\" data-detail-key=\"selfprotect\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">自我保护型中立</span><span class=\"concept-en\">Protective\n                  Silence</span></div><button class=\"detail-btn\" data-key=\"selfprotect\" data-detail-key=\"selfprotect\">解析 →</button>\n            </td>",
+        "<td data-label=\"操作性定义\">行动者因可预见的报复、隐私暴露、职业或关系成本而限制公开表达。沉默可以是风险管理，不足以证明认同、反对或缺乏判断。</td>",
+        "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">安全风险</span><span class=\"tag\">报复预期</span><span class=\"tag\">权力不对称</span></div>\n            </td>",
+        "<td data-label=\"典型话术 / 表现\">公开沉默、缩小受众或说“我不方便说”。<div class=\"example-text\">例：员工担心影响排班或续约，只通过保密渠道反映问题，不能据此判断其是否支持现状。</div>\n            </td>",
+        "<td data-label=\"心理与社会机制\">威胁评估、印象管理、组织沉默和寒蝉效应都可能相关；外部观察者不能单凭沉默还原其真实信念。<a href=\"#ref-4\" aria-label=\"参考文献 4\">[4]</a></td>",
+        "<td data-label=\"社会功能与风险\">短期可以保护个人；长期可能让管理者低估异议、让不平等更难被看见。不能把表达义务转嫁给承担更高风险的人。</td>",
+        "<td data-label=\"识别与应对策略\">先检查表达是否安全，提供保密或匿名渠道、反报复措施和退出选项；若当事人没有安全条件，不要求其公开站队。</td>",
+        "<td data-label=\"观察角度归类\"><span class=\"badge group-context\"><span class=\"badge-dot\"></span>情境约束</span></td>"
+      ]
+    },
+    {
+      "id": "procedural",
+      "category": "ambiguous",
+      "rowClass": "row-group-context",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-key=\"procedural\" data-label=\"类型\" data-detail-key=\"procedural\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">程序型中立</span><span class=\"concept-en\">Procedural\n                  Neutrality</span></div><button class=\"detail-btn\" data-key=\"procedural\" data-detail-key=\"procedural\">解析 →</button>\n            </td>",
+        "<td data-label=\"操作性定义\">把公开、可预测、一致、可申诉的程序作为公平的重要条件，但不把程序合规自动等同于结果公正。</td>",
+        "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">可预测性</span><span class=\"tag\">一致适用</span><span class=\"tag\">申诉救济</span></div>\n            </td>",
+        "<td data-label=\"典型话术 / 表现\">“按同一程序处理”“如果有异议可以申诉”。<div class=\"example-text\">例：平台按统一规则处理投诉，但需要继续检查谁能取得证据、谁能有效申诉，以及规则是否造成系统性障碍。</div>\n            </td>",
+        "<td data-label=\"心理与社会机制\">程序正义、合法性判断、规则一致性与组织问责可能共同作用；程序偏好不等于法律结论，也不自动代表官僚主义。组织公正元分析发现，程序、分配、人际与信息公正彼此相关，却各自对公平感有独立贡献。<a href=\"#ref-12\" aria-label=\"参考文献 12\">[12]</a></td>",
+        "<td data-label=\"社会功能与风险\">能减少任意决定并提高可复核性；如果参与条件、信息、时间或救济资源不平等，形式一致可能掩盖实质障碍。</td>",
+        "<td data-label=\"识别与应对策略\">分别检查规则来源、参与条件、证据获取、例外标准、申诉渠道和实际结果；说明何时需要合理便利或结果复核。</td>",
+        "<td data-label=\"观察角度归类\"><span class=\"badge group-context\"><span class=\"badge-dot\"></span>情境约束</span></td>"
+      ]
+    },
+    {
+      "id": "avoidance",
+      "category": "ambiguous",
+      "rowClass": "row-group-contingent",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-key=\"avoidance\" data-label=\"类型\" data-detail-key=\"avoidance\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">回避型中立</span><span class=\"concept-en\">Conflict\n                  Avoidance</span></div><button class=\"detail-btn\" data-key=\"avoidance\" data-detail-key=\"avoidance\">解析 →</button>\n            </td>",
+        "<td data-label=\"操作性定义\">通过暂不回应、退出、延后或转移议题来减少冲突卷入。它描述的是应对行为，不是“回避型人格”，其效果取决于风险、时限和后续是否返回处理。<a href=\"#ref-11\" aria-label=\"参考文献 11\">[11]</a></td>",
+        "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">短期降压</span><span class=\"tag\">风险评估</span><span class=\"tag\">资源有限</span></div>\n            </td>",
+        "<td data-label=\"典型话术 / 表现\">“我们改天再谈”“我现在不参与这场争论”。<div class=\"example-text\">例：争执升高时先暂停，并约定在安全且可执行的时间恢复讨论，而不是以暂停永久搁置问题。</div>\n            </td>",
+        "<td data-label=\"心理与社会机制\">冲突应对、威胁评估、情绪调节和有限注意资源可能参与；不能从回避行为直接推断焦虑、创伤或道德立场。</td>",
+        "<td data-label=\"社会功能与风险\">短期可能降低升级和过载；若没有返回时间、责任交接或替代渠道，问题可能积累，弱势方也可能失去回应机会。</td>",
+        "<td data-label=\"识别与应对策略\">确认暂停是否安全、是否有恢复时间和替代渠道；涉及明确职责时记录交接，不把“暂不参与”自动当作同意或拒绝。</td>",
+        "<td data-label=\"观察角度归类\"><span class=\"badge group-contingent\"><span class=\"badge-dot\"></span>效果依情境</span></td>"
+      ]
+    },
+    {
+      "id": "civility",
+      "category": "ambiguous",
+      "rowClass": "row-group-contingent",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-key=\"civility\" data-label=\"类型\" data-detail-key=\"civility\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">礼仪型中立</span><span class=\"concept-en\">Civility\n                  Neutrality</span></div><button class=\"detail-btn\" data-key=\"civility\" data-detail-key=\"civility\">解析 →</button>\n            </td>",
+        "<td data-label=\"操作性定义\">在争议中强调礼貌、轮次、非威胁表达或场合规范。若这些规范替代了对事实的回应，或只约束权力较弱的一方，才构成需要警惕的语气规训。</td>",
+        "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">交流安全</span><span class=\"tag\">规范协调</span><span class=\"tag\">地位信号</span></div>\n            </td>",
+        "<td data-label=\"典型话术 / 表现\">“请不要威胁或人身攻击”“能否回到具体问题”。<div class=\"example-text\">例：主持人同时要求所有参与者不打断，并继续记录弱势方提出的事实与伤害证据，而不是只要求其语气平静。</div>\n            </td>",
+        "<td data-label=\"心理与社会机制\">礼貌规范、情绪表达规则、地位线索和群体边界可能影响谁被视为可信；这些理论不能代替对具体规则和内容的检查。</td>",
+        "<td data-label=\"社会功能与风险\">清晰且一致的沟通边界可以保护参与者；不对称的语气要求可能压低重要信息、把表达风格误当成证据质量。</td>",
+        "<td data-label=\"识别与应对策略\">把安全底线、交流形式和事实内容分开记录；检查规则是否对称、是否允许异议，以及是否回应了提出的实质问题。</td>",
+        "<td data-label=\"观察角度归类\"><span class=\"badge group-contingent\"><span class=\"badge-dot\"></span>效果依情境</span></td>"
+      ]
+    },
+    {
+      "id": "interest",
+      "category": "ambiguous",
+      "rowClass": "row-group-contingent",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-key=\"interest\" data-label=\"类型\" data-detail-key=\"interest\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">利益型中立</span><span class=\"concept-en\">Strategic\n                  Neutrality</span></div><button class=\"detail-btn\" data-key=\"interest\" data-detail-key=\"interest\">解析 →</button>\n            </td>",
+        "<td data-label=\"操作性定义\">一种立场管理方式：把公开表态或不表态与安全、关系、资源、商业或组织目标相联系。战略性只能描述可能的约束，不能凭结果反推动机。</td>",
+        "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">利益披露</span><span class=\"tag\">关系维护</span><span class=\"tag\">风险管理</span></div>\n            </td>",
+        "<td data-label=\"典型话术 / 表现\">“需要综合各方风险”“作为机构我们暂不表态”。<div class=\"example-text\">例：机构面对合作方争议暂缓公开判断，同时披露资助、合同和权限关系，并说明会依据什么标准复核。</div>\n            </td>",
+        "<td data-label=\"心理与社会机制\">利益冲突、印象管理、信号传递和组织角色约束可能共同影响公开立场；不能把策略选择等同于欺骗或机会主义。</td>",
+        "<td data-label=\"社会功能与风险\">在高风险角色中可以保留谈判和保护空间；若隐瞒受益关系、对相似事件使用双重标准，可能削弱信任和问责。</td>",
+        "<td data-label=\"识别与应对策略\">披露相关利益和权限，比较相似事件的标准与实际行动，并说明暂缓判断的期限、责任和复核机制。</td>",
+        "<td data-label=\"观察角度归类\"><span class=\"badge group-contingent\"><span class=\"badge-dot\"></span>效果依情境</span></td>"
+      ]
+    },
+    {
+      "id": "order",
+      "category": "ambiguous",
+      "rowClass": "row-group-structural-risk",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-key=\"order\" data-label=\"类型\" data-detail-key=\"order\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">维护秩序型中立</span><span class=\"concept-en\">Order-Preserving Neutrality</span></div><button class=\"detail-btn\" data-key=\"order\" data-detail-key=\"order\">解析 →</button>\n            </td>",
+        "<td data-label=\"操作性定义\">把连续运行、可控性或即时降级作为优先目标，倾向先压低公开冲突，再决定是否处理造成冲突的分配或权利问题。稳定优先本身不等于必然不公。</td>",
+        "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">连续性责任</span><span class=\"tag\">不确定性规避</span><span class=\"tag\">降级冲突</span></div>\n            </td>",
+        "<td data-label=\"典型话术 / 表现\">“先恢复秩序”“不要影响大局”。<div class=\"example-text\">例：学校先分开冲突双方以确保安全，同时保留调查、申诉和保护受影响者的程序，而不是以“平息”为结案。</div>\n            </td>",
+        "<td data-label=\"心理与社会机制\">对不确定性和失序的威胁反应、角色责任、权威服从和系统正当化都可能相关；不能据此诊断“权威人格”。</td>",
+        "<td data-label=\"社会功能与风险\">先降级可以减少即时伤害；若只处理可见的抗议而不处理原因，可能把稳定成本转嫁给受影响者，并维持现有分配。</td>",
+        "<td data-label=\"识别与应对策略\">区分紧急安全措施与最终裁决，检查谁承担稳定成本、谁获得秩序收益，并设置调查、救济和复盘期限。<a href=\"#ref-5\" aria-label=\"参考文献 5\">[5]</a></td>",
+        "<td data-label=\"观察角度归类\"><span class=\"badge group-structural-risk\"><span class=\"badge-dot\"></span>结构偏向风险</span></td>"
+      ]
+    },
+    {
+      "id": "deflect",
+      "category": "ambiguous",
+      "rowClass": "row-group-structural-risk",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-key=\"deflect\" data-label=\"类型\" data-detail-key=\"deflect\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">责任转移型中立</span><span class=\"concept-en\">Structural\n                  Deflection</span></div><button class=\"detail-btn\" data-key=\"deflect\" data-detail-key=\"deflect\">解析 →</button>\n            </td>",
+        "<td data-label=\"操作性定义\">用结构、制度或命令链解释行为时，跳过对具体行动者、组织和决策程序的责任核查。结构解释与责任判断可以同时成立。</td>",
+        "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">结构归因</span><span class=\"tag\">责任分散</span><span class=\"tag\">问责回避</span></div>\n            </td>",
+        "<td data-label=\"典型话术 / 表现\">“这不是个人能决定的”“大家都只是执行制度”。<div class=\"example-text\">例：指出组织指标造成压力，同时继续核查谁有权限、谁知道风险、谁批准了具体行动，以及谁能补救。</div>\n            </td>",
+        "<td data-label=\"心理与社会机制\">责任扩散、道德推脱、组织角色和制度激励可能共同作用；不能仅凭一句结构性解释判定有人在推卸责任。</td>",
+        "<td data-label=\"社会功能与风险\">多层责任分析能避免把问题只归咎个人；把结构当作全面免责理由，则会稀释伤害、补救和改革三方面的责任。</td>",
+        "<td data-label=\"识别与应对策略\">分别列出制度约束、权限、知识、可行替代、实际贡献和补救能力，再在个人、组织与制度层面分配责任。<a href=\"#ref-6\" aria-label=\"参考文献 6\">[6]</a></td>",
+        "<td data-label=\"观察角度归类\"><span class=\"badge group-structural-risk\"><span class=\"badge-dot\"></span>结构偏向风险</span></td>"
+      ]
+    },
+    {
+      "id": "spectator",
+      "category": "ambiguous",
+      "rowClass": "row-group-structural-risk",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-key=\"spectator\" data-label=\"类型\" data-detail-key=\"spectator\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">娱乐化旁观型中立</span><span class=\"concept-en\">Spectator\n                  Neutrality</span></div><button class=\"detail-btn\" data-key=\"spectator\" data-detail-key=\"spectator\">解析 →</button>\n            </td>",
+        "<td data-label=\"操作性定义\">以围观、评论或传播冲突获得信息、情绪或社交收益，同时把自己的注意力、转发和放大效果描述成“没有参与”。观察、取证、求助和娱乐化扩散不是同一种行为。</td>",
+        "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">注意力收益</span><span class=\"tag\">传播放大</span><span class=\"tag\">责任稀释</span></div>\n            </td>",
+        "<td data-label=\"典型话术 / 表现\">“我只是围观”“转发不代表立场”。<div class=\"example-text\">例：对网络暴力持续转发未核实的个人信息，虽然不表态支持哪一方，却增加了曝光和骚扰风险。</div>\n            </td>",
+        "<td data-label=\"心理与社会机制\">注意力和平台激励、社会规范、道德脱钩与责任扩散可能共同影响传播；不能把所有旁观、新闻阅读或证据保存都归为娱乐化。旁观者效应元分析发现，在场者越多，个人出手的平均可能性越低，但在明显危险的情境中这一效应会减弱。<a href=\"#ref-13\" aria-label=\"参考文献 13\">[13]</a></td>",
+        "<td data-label=\"社会功能与风险\">有时能帮助发现风险、保存证据或连接支持；无必要的曝光、骚扰、错误信息和收益化传播可能加剧伤害。</td>",
+        "<td data-label=\"识别与应对策略\">转发前核对来源、必要性、隐私和可预见后果；优先使用保密举报、证据保存或支持渠道，不把受害者的信息当作公共素材。</td>",
+        "<td data-label=\"观察角度归类\"><span class=\"badge group-structural-risk\"><span class=\"badge-dot\"></span>结构偏向风险</span></td>"
+      ]
+    },
+    {
+      "id": "absolute",
+      "category": "distorting",
+      "rowClass": "row-group-epistemic-risk",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-key=\"absolute\" data-label=\"类型\" data-detail-key=\"absolute\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">形式对称型中立</span><span class=\"concept-en\">False\n                  Balance</span></div><button class=\"detail-btn\" data-key=\"absolute\" data-detail-key=\"absolute\">解析 →</button>\n            </td>",
+        "<td data-label=\"操作性定义\">在证据、责任、资源或伤害并不对称时，仍给双方相同的可信度、篇幅或道德权重。形式对称不等于公平，也不等于双方的叙述都不应被听取。</td>",
+        "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">表面平衡</span><span class=\"tag\">证据权重失配</span><span class=\"tag\">责任差异抹平</span></div>\n            </td>",
+        "<td data-label=\"典型话术 / 表现\">“双方都有问题”“两边各打五十大板”。<div class=\"example-text\">例：把长期霸凌、受害者的自卫反应和旁观者的责任放在同一层级评价，而不比较先后、权限、伤害与替代选项。</div>\n            </td>",
+        "<td data-label=\"心理与社会机制\">“双方都要听取”与“双方证据等重”是不同命题；声誉风险、冲突回避和简单对称规则都可能导致权重失配。</td>",
+        "<td data-label=\"社会功能与风险\">听取不同意见有助于减少信息遗漏，但机械给予双方相同权重可能掩盖证据与责任差异，误导公众判断，并可能让拥有更多资源的一方获益。</td>",
+        "<td data-label=\"识别与应对策略\">分别比较主张、证据质量、时间线、权限、因果贡献、伤害和补救能力；给各方回应机会，但不预设相同权重。<a href=\"#ref-7\" aria-label=\"参考文献 7\">[7]</a></td>",
+        "<td data-label=\"观察角度归类\"><span class=\"badge group-epistemic-risk\"><span class=\"badge-dot\"></span>认识偏差风险</span></td>"
+      ]
+    },
+    {
+      "id": "cynical",
+      "category": "distorting",
+      "rowClass": "row-group-epistemic-risk",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-key=\"cynical\" data-label=\"类型\" data-detail-key=\"cynical\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">犬儒型中立</span><span class=\"concept-en\">Cynical\n                  Neutrality</span></div><button class=\"detail-btn\" data-key=\"cynical\" data-detail-key=\"cynical\">解析 →</button>\n            </td>",
+        "<td data-label=\"操作性定义\">以“所有人都一样”或“谁都不可信”作为概括性结论，减少对主体、政策、证据和后果的比较。强烈不信任也可能有现实依据，不能一概视为认知缺陷。</td>",
+        "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">普遍化不信任</span><span class=\"tag\">判断耗竭</span><span class=\"tag\">保护性疏离</span></div>\n            </td>",
+        "<td data-label=\"典型话术 / 表现\">“天下乌鸦一般黑”“认真你就输了”。<div class=\"example-text\">例：不信任所有候选人，但仍可比较具体政策、可问责性和实际影响，而不是因此放弃所有区分。</div>\n            </td>",
+        "<td data-label=\"心理与社会机制\">反复失望、判断耗竭、负面信息暴露和对机构的不信任可能促成全局化判断；不能据此诊断犬儒人格或习得性无助。</td>",
+        "<td data-label=\"社会功能与风险\">可以暂时保护人们免于再次失望；若拒绝一切比较，就会遮蔽责任差异、降低参与和改变的可能。</td>",
+        "<td data-label=\"识别与应对策略\">追问“都一样”具体指什么、证据是什么、有哪些例外；允许保留总体不信任，同时比较可观察的政策、行为与后果。</td>",
+        "<td data-label=\"观察角度归类\"><span class=\"badge group-epistemic-risk\"><span class=\"badge-dot\"></span>认识偏差风险</span></td>"
+      ]
+    },
+    {
+      "id": "technocrat",
+      "category": "distorting",
+      "rowClass": "row-group-epistemic-risk",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-key=\"technocrat\" data-label=\"类型\" data-detail-key=\"technocrat\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">技术官僚型中立</span><span class=\"concept-en\">Technocratic\n                  Neutrality</span></div><button class=\"detail-btn\" data-key=\"technocrat\" data-detail-key=\"technocrat\">解析 →</button>\n            </td>",
+        "<td data-label=\"操作性定义\">把目标、指标、数据、模型或自动化输出呈现为不含价值选择的“纯技术结论”，从而减少对设计、部署和问责的讨论。使用技术本身不等于技术官僚型中立。</td>",
+        "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">指标选择</span><span class=\"tag\">自动化权威</span><span class=\"tag\">责任外包</span></div>\n            </td>",
+        "<td data-label=\"典型话术 / 表现\">“算法是客观的”“系统自动判断”。<div class=\"example-text\">例：平台用推荐系统排序内容，却不说明目标、训练数据、误差、人工干预和申诉路径，随后把结果完全归因于算法。</div>\n            </td>",
+        "<td data-label=\"心理与社会机制\">技术决策中的指标选择、自动化偏差、测量误差和组织责任都可能相关；“算法有偏差”也需要针对具体系统和群体结果检验。</td>",
+        "<td data-label=\"社会功能与风险\">标准化工具可能提高一致性或发现部分人工偏差；把输出当作不可质疑的事实，会掩盖价值取舍、群体误差和救济缺口。</td>",
+        "<td data-label=\"识别与应对策略\">记录目标、数据来源、适用范围、群体误差、人工复核、影响评估和申诉渠道；按风险而非“是否用了算法”决定审查强度。<a href=\"#ref-8\" aria-label=\"参考文献 8\">[8]</a><a href=\"#ref-9\" aria-label=\"参考文献 9\">[9]</a></td>",
+        "<td data-label=\"观察角度归类\"><span class=\"badge group-epistemic-risk\"><span class=\"badge-dot\"></span>认识偏差风险</span></td>"
+      ]
+    },
+    {
+      "id": "pseudo",
+      "category": "distorting",
+      "rowClass": "row-group-power-obscuring-risk",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-key=\"pseudo\" data-label=\"类型\" data-detail-key=\"pseudo\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">抽象超越型中立</span><span class=\"concept-en\">Pseudo-Transcendence</span></div><button class=\"detail-btn\" data-key=\"pseudo\" data-detail-key=\"pseudo\">解析\n                →</button>\n            </td>",
+        "<td data-label=\"操作性定义\">以“超越二元对立”或“站在更高维度”为表达，但不说明被超越的具体区分、替代框架和可检验后果。指出二分不足本身可能有价值，问题在于抽象姿态取代论证。</td>",
+        "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">框架转换</span><span class=\"tag\">抽象化</span><span class=\"tag\">责任悬置</span></div>\n            </td>",
+        "<td data-label=\"典型话术 / 表现\">“真正高级的人不站队”“这个问题不能用二元框架看”。<div class=\"example-text\">例：指出分类有遗漏，同时说明新框架如何判断事实、责任、救济和证据，而不是停留在“高维视角”。</div>\n            </td>",
+        "<td data-label=\"心理与社会机制\">抽象化、框架切换和身份信号可能影响表达；不能仅凭复杂术语或自信语气判断说话者具有优越感。</td>",
+        "<td data-label=\"社会功能与风险\">更好的框架可能揭示被忽略的变量；没有替代标准时，抽象化会延迟对事实、责任和补救的判断。</td>",
+        "<td data-label=\"识别与应对策略\">追问“原框架遗漏了什么”“新框架会改变哪项具体判断”“什么证据会使其修正”，并检查其实际后果。</td>",
+        "<td data-label=\"观察角度归类\"><span class=\"badge group-power-obscuring-risk\"><span class=\"badge-dot\"></span>权力遮蔽风险</span></td>"
+      ]
+    },
+    {
+      "id": "nihil",
+      "category": "distorting",
+      "rowClass": "row-group-power-obscuring-risk",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-key=\"nihil\" data-label=\"类型\" data-detail-key=\"nihil\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">无意义感型中立</span><span class=\"concept-en\">Nihilistic\n                  Neutrality</span></div><button class=\"detail-btn\" data-key=\"nihil\" data-detail-key=\"nihil\">解析 →</button>\n            </td>",
+        "<td data-label=\"操作性定义\">用“没有意义”“改变不了”或“不值得参与”等表述说明暂时或持续退出某项讨论或行动。这里描述的是表达与参与方式，而不是哲学虚无主义的必然后果；实际原因可能包括现实风险、耗竭或对渠道失望。</td>",
+        "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">低效能感</span><span class=\"tag\">资源耗竭</span><span class=\"tag\">渠道失望</span></div>\n            </td>",
+        "<td data-label=\"典型话术 / 表现\">“随便吧”“有什么意义呢”“改变不了”。<div class=\"example-text\">例：长期投诉无回应后停止公开参与，但仍可能愿意讨论一个安全、具体且有反馈的行动。</div>\n            </td>",
+        "<td data-label=\"心理与社会机制\">主观效能感、资源可得性、反复失败和社会信任都可能影响行动意愿；哲学上的虚无主义与公共参与并没有简单的一一对应关系。</td>",
+        "<td data-label=\"社会功能与风险\">暂时退出可能保护精力；持续的无力感可能减少求助、参与和问题反馈。道德化责备通常不能证明或恢复能动性。</td>",
+        "<td data-label=\"识别与应对策略\">先了解具体障碍，提供安全、可控、有反馈的选择；若无力感广泛持续并影响功能，建议联系可信的专业或社会支持。<a href=\"#ref-10\" aria-label=\"参考文献 10\">[10]</a></td>",
+        "<td data-label=\"观察角度归类\"><span class=\"badge group-power-obscuring-risk\"><span class=\"badge-dot\"></span>权力遮蔽风险</span></td>"
+      ]
+    },
+    {
+      "id": "conformity",
+      "category": "distorting",
+      "rowClass": "row-group-power-obscuring-risk",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-key=\"conformity\" data-label=\"类型\" data-detail-key=\"conformity\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">默认现状型中立</span><span class=\"concept-en\">Default\n                  Conformity</span></div><button class=\"detail-btn\" data-key=\"conformity\" data-detail-key=\"conformity\">解析 →</button>\n            </td>",
+        "<td data-label=\"操作性定义\">把既有规则、分配或组织惯例当作默认起点，未主动检查其来源、替代方案和分配后果。默认行为不等于主动认同，还需结合权限、风险和角色责任作出判断。</td>",
+        "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">习惯与协调</span><span class=\"tag\">权威线索</span><span class=\"tag\">现状偏好</span></div>\n            </td>",
+        "<td data-label=\"典型话术 / 表现\">“一直都是这样”“按惯例就好”。<div class=\"example-text\">例：团队沿用看似中性的排班规则，却不检查它是否持续排除某些人，也不说明谁有权限修改。</div>\n            </td>",
+        "<td data-label=\"心理与社会机制\">习惯、协调成本、权威线索、系统正当化和有限注意都可能使现状成为默认起点；这些机制不能直接测量个人信念。</td>",
+        "<td data-label=\"社会功能与风险\">默认规则有时提高协调效率；若规则造成不平等且无人复核，沉默和惯性可能在效果上延续现状，但不应把每个未发言者都等同于主动支持者。</td>",
+        "<td data-label=\"识别与应对策略\">区分遵守规则、相信规则和无力改变规则；追问规则由谁制定、谁受益、谁承担成本、谁能提出修订，并提供低风险反馈渠道。<a href=\"#ref-5\" aria-label=\"参考文献 5\">[5]</a></td>",
+        "<td data-label=\"观察角度归类\"><span class=\"badge group-power-obscuring-risk\"><span class=\"badge-dot\"></span>权力遮蔽风险</span></td>"
+      ]
+    }
+  ],
+  "details": {
+    "analytic": {
+      "title": "分析型中立",
+      "en": "Analytical Neutrality",
+      "lv": "group-evidence",
+      "badge": "证据审慎",
+      "sections": [
+        {
+          "h": "它是编辑部归纳的观察角度，不是已验证的人格类型",
+          "p": "“分析型中立”用于描述一种工作方式：先区分事实、解释、价值判断和责任问题，再根据证据形成可修正的结论。现有研究可以支持其中的推理与判断原则，但不能据此把人归入一种稳定的“中立类型”。"
+        },
+        {
+          "h": "不机械追求双方各半",
+          "p": "证据强弱、责任与实际影响可能不对称。程序上的公平要求同样核查各方，而不是预先给出相同权重；结构分析也不能替代对具体行动、反例和资料质量的检查。<a href=\"#ref-1\">[1]</a>"
+        },
+        {
+          "h": "把观察位置和利益冲突写出来",
+          "p": "资料来源、取样方式、概念选择、权限和利益关系都会影响判断。承认这些限制不会自动使结论正确，但能让别人更容易复核与提出异议。"
+        },
+        {
+          "h": "把更新条件具体化",
+          "p": "较可靠的分析应说明哪些信息支持结论、哪些证据会使结论改变，以及哪些内容仍然未知。分析步骤更多、语气更冷静或使用“客观”一词，都不能单独证明偏差已经消失。<a href=\"#ref-2\">[2]</a>"
+        }
+      ]
+    },
+    "info": {
+      "title": "信息不足型中立",
+      "en": "Epistemic Suspension",
+      "lv": "group-evidence",
+      "badge": "证据审慎",
+      "sections": [
+        {
+          "h": "暂缓结论需要说明条件",
+          "p": "核心不是“永远不判断”，而是说明当前缺少哪些证据、哪些信息会改变判断，以及何时复核。对事实不确定，不等于对安全和基本尊严也可以无限期不作为。"
+        },
+        {
+          "h": "认识论谨慎不等于更客观",
+          "p": "承认不知道可以减少过早定性，但“需要更多证据”本身也可能被策略性使用。判断质量要看是否具体、是否持续更新，以及是否把不同证据标准一致地用于各方。"
+        },
+        {
+          "h": "区分事实悬置与规范决定",
+          "p": "在事实尚未完全清楚时，仍可能采取可逆、低风险的保护措施。不能因为尚未决定责任，就停止保存证据、保护隐私或提供必要支持。"
+        },
+        {
+          "h": "一个可操作的追问",
+          "p": "可以问：缺少什么信息？信息来源可靠吗？什么结果会改变判断？什么时候复核？这些问题比猜测对方是在谨慎还是逃避更可核查。<a href=\"#ref-3\">[3]</a>"
+        }
+      ]
+    },
+    "selfprotect": {
+      "title": "自我保护型中立",
+      "en": "Protective Silence",
+      "lv": "group-context",
+      "badge": "情境约束",
+      "sections": [
+        {
+          "h": "沉默不能证明立场",
+          "p": "公开沉默可能是对报复、隐私暴露、职业成本或关系代价的风险评估，也可能有其他原因。外部观察者不能只凭不表态推断认同或反对。"
+        },
+        {
+          "h": "表达安全是一种条件",
+          "p": "是否能发言取决于受众、权限、替代渠道、保护措施和既往报复记录。表达机会分布不均时，要求所有人公开站队会把成本转嫁给风险更高的人。"
+        },
+        {
+          "h": "不要把保护性沉默浪漫化",
+          "p": "沉默可能合理，也可能让组织低估问题、让不平等更难被看见。分析时要同时记录当事人的安全需要和其角色是否负有明确报告、保护或决策责任。"
+        },
+        {
+          "h": "先改善选项，再要求表达",
+          "p": "可行措施包括保密或匿名渠道、反报复安排、独立支持和清楚的退出路径。支持应尊重边界，不以公开披露作为可信度测试。<a href=\"#ref-4\">[4]</a>"
+        }
+      ]
+    },
+    "procedural": {
+      "title": "程序型中立",
+      "en": "Procedural Neutrality",
+      "lv": "group-context",
+      "badge": "情境约束",
+      "sections": [
+        {
+          "h": "程序公平和结果公平不是同一件事",
+          "p": "公开、可预测、一致、可申诉的程序可以减少任意决定，但程序合规不能自动证明结果公正。这个条目是本页的描述性命名，不是对任何法律制度的统一评价。"
+        },
+        {
+          "h": "检查谁能参与和取得信息",
+          "p": "应追问规则如何形成、各方是否能理解和使用程序、证据获取是否平等、是否有合理便利，以及申诉是否真的能改变结果。"
+        },
+        {
+          "h": "一致适用也可能需要例外",
+          "p": "标准化可以提高可预测性，但背景差异、无障碍需要和紧急风险可能要求例外或复核。例外不能靠任意偏好决定，而应有公开理由、记录和监督。"
+        },
+        {
+          "h": "让程序可复核",
+          "p": "同时保留规则版本、决定理由、异议记录、纠错期限和救济结果；不要用“按规定”替代对具体伤害和权利影响的说明。"
+        }
+      ]
+    },
+    "avoidance": {
+      "title": "回避型中立",
+      "en": "Conflict Avoidance",
+      "lv": "group-contingent",
+      "badge": "效果依情境",
+      "sections": [
+        {
+          "h": "回避是一种应对方式",
+          "p": "退出、不表态、延后或转移议题可能减少短期升级，也可能错过处理问题的机会。Thomas-Kilmann 讨论的是冲突应对方式，不是“回避人格”。"
+        },
+        {
+          "h": "不要隔空归因",
+          "p": "焦虑、过去经验、安全风险、职责边界、精力不足和策略计算都可能导致回避。外部表现相同，原因和后果可能完全不同。"
+        },
+        {
+          "h": "暂停需要可执行的后续安排",
+          "p": "在安全且各方同意时，可以约定恢复时间、议题范围、不追击规则和替代沟通渠道。没有返回安排的暂停，可能变成无限期搁置。"
+        },
+        {
+          "h": "考察可行动空间",
+          "p": "不要把沉默自动等同于默许，也不要要求处于危险中的人直接对质；应根据角色责任、替代选项和可预见后果决定是否需要升级处理。"
+        }
+      ]
+    },
+    "civility": {
+      "title": "礼仪型中立",
+      "en": "Civility Neutrality",
+      "lv": "group-contingent",
+      "badge": "效果依情境",
+      "sections": [
+        {
+          "h": "礼仪规则可能保护交流安全",
+          "p": "禁止威胁、骚扰、人身攻击和打断，可以让更多人参与。问题不在于是否要求基本边界，而在于规则是否清楚、一致，并允许表达实质异议。"
+        },
+        {
+          "h": "什么情况下接近语气规训",
+          "p": "如果只因表达者愤怒就拒绝回应内容，或礼仪规则只约束权力较弱的一方，语气要求可能成为转移议题的门槛。不能只凭一句“保持理性”认定发生了语气规训。"
+        },
+        {
+          "h": "形式和内容要分开评估",
+          "p": "表达方式可能需要调整，但表达不够体面不等于事实错误；反过来，语气优雅也不等于内容可靠。主持人应分别记录安全问题、表达形式和具体主张。"
+        },
+        {
+          "h": "检查规则是否对称",
+          "p": "追问同一规则是否适用于所有人、是否回应了实质问题、是否给不同沟通能力提供合理空间。以安全为名压制异议，与维护交流边界不是一回事。"
+        }
+      ]
+    },
+    "interest": {
+      "title": "利益型中立",
+      "en": "Strategic Neutrality",
+      "lv": "group-contingent",
+      "badge": "效果依情境",
+      "sections": [
+        {
+          "h": "战略性只能描述约束",
+          "p": "个人或机构可能为了安全、关系、商业、外交空间或组织角色保持模糊。策略考虑不自动暴露其真实信念，也不自动说明其做法不当。"
+        },
+        {
+          "h": "公开理由和实际行动要一起看",
+          "p": "可以比较相似事件采用的标准、公开表态、资源分配、实际受益者和可预见后果，但不能用单一结果反推完整动机。"
+        },
+        {
+          "h": "利益冲突需要披露",
+          "p": "如果判断者从某种结果中获益，或承担了代表、监管、资助和决策职责，应说明相关利益与权限。披露不会自动消除偏差，但能使复核成为可能。"
+        },
+        {
+          "h": "给策略保留合法空间，也保留问责",
+          "p": "高风险角色有时需要暂缓公开表态；这不应成为隐瞒标准、双重适用或逃避救济责任的通行证。"
+        }
+      ]
+    },
+    "order": {
+      "title": "维护秩序型中立",
+      "en": "Order-Preserving Neutrality",
+      "lv": "group-structural-risk",
+      "badge": "结构偏向风险",
+      "sections": [
+        {
+          "h": "先降级不等于已经裁决",
+          "p": "学校、医疗、组织或公共机构可能需要先恢复安全和连续运行。问题在于，临时降级措施是否被误当作最终判断，或是否只压低可见的抗议而不处理原因。"
+        },
+        {
+          "h": "稳定成本由谁承担",
+          "p": "应检查谁被要求“冷静”、谁需要改变行为、谁承担等待和失去机会的代价，以及谁从现有秩序中获得便利。不能仅凭情绪强度判断谁更有责任。"
+        },
+        {
+          "h": "系统正当化是理论视角，不是读心工具",
+          "p": "人们有时会把现有安排理解为合理或不可改变，但这种研究视角不能证明某个具体人正在维护不公，也不能替代对规则、资源和后果的调查。"
+        },
+        {
+          "h": "把临时措施连接到救济程序",
+          "p": "明确调查、申诉、保护、复盘和期限。若“维持秩序”没有这些后续机制，短期降级就可能变成永久搁置。<a href=\"#ref-5\">[5]</a>"
+        }
+      ]
+    },
+    "deflect": {
+      "title": "责任转移型中立",
+      "en": "Structural Deflection",
+      "lv": "group-structural-risk",
+      "badge": "结构偏向风险",
+      "sections": [
+        {
+          "h": "结构解释和责任判断可以并存",
+          "p": "制度、命令链和激励可以解释行为为何发生，但不能从“受制度影响”直接推出“个人完全无责”。同样，也不能把所有结构问题压缩成某个人的道德缺陷。"
+        },
+        {
+          "h": "使用多层责任地图",
+          "p": "分别记录行动者的权限、知识、可行替代、实际贡献、受益关系和补救能力，再分析组织决策、制度设计与监管责任。"
+        },
+        {
+          "h": "谨慎使用道德推脱概念",
+          "p": "责任扩散、合理化和道德推脱可以帮助提出假设，但不能只凭“都是制度要求”一句话给人贴心理标签。需要看实际说法、行动、收益和是否拒绝纠正。"
+        },
+        {
+          "h": "让结构分析导向补救",
+          "p": "好的结构分析不仅说明个人为何受限，还应指出谁能改变规则、如何减少伤害、怎样补救已经发生的后果。"
+        }
+      ]
+    },
+    "spectator": {
+      "title": "娱乐化旁观型中立",
+      "en": "Spectator Neutrality",
+      "lv": "group-structural-risk",
+      "badge": "结构偏向风险",
+      "sections": [
+        {
+          "h": "旁观不是单一行为",
+          "p": "阅读新闻、保存证据、寻求帮助、善意提醒和煽动转发的作用不同。只有当冲突主要被当作注意力或娱乐素材，并忽视隐私、准确性与后果时，才接近本页的描述。"
+        },
+        {
+          "h": "传播会产生不同程度的参与",
+          "p": "浏览、评论、转发和平台推荐可能增加曝光；是否造成伤害要结合内容真实性、可识别性、受众规模、持续时间和实际后果判断。"
+        },
+        {
+          "h": "不要把“没有站队”当作免责",
+          "p": "不表达支持哪一方，不等于传播行为没有效果。相反，也不能把每次了解事件都说成消费他人痛苦。"
+        },
+        {
+          "h": "按必要性和后果决定是否分享",
+          "p": "转发前核对来源、隐去不必要的个人信息，问自己是否有更安全的支持渠道。涉及求助、举报或证据时，应优先保护当事人和证据完整性。"
+        }
+      ]
+    },
+    "absolute": {
+      "title": "形式对称型中立",
+      "en": "False Balance",
+      "lv": "group-epistemic-risk",
+      "badge": "认识偏差风险",
+      "sections": [
+        {
+          "h": "听取双方不等于给双方相同权重",
+          "p": "公平可以要求各方有回应机会，但不要求证据强弱、责任比例和影响后果被机械地平均。False balance 首先描述呈现和推理方式，不是某种人格类型。"
+        },
+        {
+          "h": "把非对称因素写出来",
+          "p": "检查时间线、先后关系、权限、资源、行为意图、伤害和补救能力。霸凌、胁迫、自卫和普通分歧不能仅凭“双方都做了事”归为同一责任。"
+        },
+        {
+          "h": "区分事实、价值和程序",
+          "p": "事实证据可以有强弱，价值判断可以有冲突，程序也可以要求申诉。三者混在一起时，“两边都有道理”容易替代真正的比较。"
+        },
+        {
+          "h": "保留可复核的理由",
+          "p": "说明为什么给某项证据更高权重、哪些信息尚缺、什么新证据会改变结论。表面平衡不能代替证据透明。<a href=\"#ref-7\">[7]</a>"
+        }
+      ]
+    },
+    "cynical": {
+      "title": "犬儒型中立",
+      "en": "Cynical Neutrality",
+      "lv": "group-epistemic-risk",
+      "badge": "认识偏差风险",
+      "sections": [
+        {
+          "h": "“都一样”可能是真实失望，也可能抹平差异",
+          "p": "长期失信或反复受挫可以产生广泛不信任；但“所有人都一样”仍是一个需要说明范围和证据的经验判断，不能直接当作事实。"
+        },
+        {
+          "h": "比较仍然可能有意义",
+          "p": "即使不信任所有主体，也可以比较具体政策、可问责性、行动能力、伤害程度和救济渠道。总体悲观不应自动替代逐项判断。"
+        },
+        {
+          "h": "不要把犬儒表达诊断化",
+          "p": "判断疲劳、耗竭、保护性疏离、政治冷漠或明确的价值立场都可能产生相似话语。不能据此诊断习得性无助、抑郁或某种人格。"
+        },
+        {
+          "h": "从可验证的比较开始",
+          "p": "可以请对方说明“都一样”指的是哪一维度、依据哪些案例、是否存在例外，以及在什么条件下会改变判断。"
+        }
+      ]
+    },
+    "technocrat": {
+      "title": "技术官僚型中立",
+      "en": "Technocratic Neutrality",
+      "lv": "group-epistemic-risk",
+      "badge": "认识偏差风险",
+      "sections": [
+        {
+          "h": "技术工具不会消除价值选择",
+          "p": "选择目标、指标、数据、误差容忍度、阈值和部署场景，都涉及规范判断。技术可以提高一致性，却不会自动决定什么目标值得追求。"
+        },
+        {
+          "h": "风险必须针对具体系统核查",
+          "p": "自动化可能复制或放大既有差异，也可能减少某些人工偏差。要检查具体数据、群体误差、真实使用环境、人工复核和实际救济，不能笼统地说所有算法都不公。"
+        },
+        {
+          "h": "透明不是唯一要求",
+          "p": "设计文档、数据治理、影响评估、独立审查、利益相关者参与和申诉渠道各有作用。公开源代码或解释模型本身，不保证受影响者能够质疑和纠正结果。"
+        },
+        {
+          "h": "责任不能外包给系统",
+          "p": "机构仍需说明谁设定目标、批准部署、监测风险和处理错误。按风险管理框架建立记录、监督和复盘，比宣称“系统自动判断”更可问责。<a href=\"#ref-8\">[8]</a><a href=\"#ref-9\">[9]</a>"
+        }
+      ]
+    },
+    "pseudo": {
+      "title": "抽象超越型中立",
+      "en": "Pseudo-Transcendence",
+      "lv": "group-power-obscuring-risk",
+      "badge": "权力遮蔽风险",
+      "sections": [
+        {
+          "h": "超越二分需要给出替代内容",
+          "p": "指出“非黑即白”不足，可能帮助发现被忽略的变量。若没有提出更能解释事实的分类、证据或行动标准，“高维视角”就无法检验。"
+        },
+        {
+          "h": "不要从抽象表达猜测人格",
+          "p": "复杂表达可能源于理论兴趣、谨慎或回避，也可能只是沟通习惯。与其断言认知优越感，不如要求说明“高维视角”改变了哪项具体判断。"
+        },
+        {
+          "h": "抽象化的风险在于责任悬置",
+          "p": "当事实、权力和救济问题被提升到无法落地的层次，听起来超越立场的表达可能让受影响者得不到回应。"
+        },
+        {
+          "h": "用结果检验框架",
+          "p": "追问原有二分遗漏了什么、新框架如何处理责任与权利、谁因此受益或承担成本，以及什么证据会使框架修正。"
+        }
+      ]
+    },
+    "nihil": {
+      "title": "无意义感型中立",
+      "en": "Futility-Related Withdrawal",
+      "lv": "group-power-obscuring-risk",
+      "badge": "权力遮蔽风险",
+      "sections": [
+        {
+          "h": "哲学虚无主义不等于退出公共事务",
+          "p": "“没有意义”可能是哲学上的价值判断，也可能表达暂时耗竭、对行动效果失望或缺少安全渠道。一个人持虚无主义立场并不意味着必然冷漠或不参与公共事务；仅凭一句话也不能推断其哲学体系或心理状态。"
+        },
+        {
+          "h": "无力感有多种来源",
+          "p": "反复受挫、资源不足、健康状态、社会孤立和制度障碍都可能降低行动意愿。把撤出行动直接说成道德失败，会进一步忽略造成无力感的条件。"
+        },
+        {
+          "h": "退场不必被强迫纠正",
+          "p": "短暂休息或拒绝参与可能是合理的资源管理。支持应先询问当事人想解决什么、哪些行动安全可控，而不是要求其恢复某种“正确”的热情。"
+        },
+        {
+          "h": "需要时连接支持",
+          "p": "如果无力感持续扩展到日常功能、关系和自我照料，可以鼓励当事人联系可信的专业或社会支持；网页框架不能替代评估和治疗。<a href=\"#ref-10\">[10]</a>"
+        }
+      ]
+    },
+    "conformity": {
+      "title": "默认现状型中立",
+      "en": "Default Conformity",
+      "lv": "group-power-obscuring-risk",
+      "badge": "权力遮蔽风险",
+      "sections": [
+        {
+          "h": "默认不等于主动服从",
+          "p": "人们常以既有规则为起点，原因可能是认可、习惯、不了解、缺乏权限、协调成本或风险过高。沉默和遵守本身不能证明其价值认同。"
+        },
+        {
+          "h": "区分遵守、相信和能够改变",
+          "p": "同一个人可能在公开场合遵守规则、私下不认同，也可能相信规则但没有修订权限。分析时要分别记录行为、信念证据和可行动空间。"
+        },
+        {
+          "h": "权力会塑造议程和偏好",
+          "p": "路克斯的多维权力视角可以帮助分析哪些问题没有进入议程、哪些选项被视为自然；它是理论工具，不是对个体思想状态的直接测量。"
+        },
+        {
+          "h": "把现状重新变成可讨论对象",
+          "p": "追问规则由谁制定、谁受益、谁承担成本、谁能提出修订，以及是否有低风险反馈和救济渠道。不要仅凭未发言者的沉默给其分配道德责任。<a href=\"#ref-5\">[5]</a>"
+        }
+      ]
+    }
+  },
+  "panels": [
+    {
+      "icon": "⚖️",
+      "title": "权力维度",
+      "textHtml": "路克斯的权力分析可以帮助提出关于议程、资源与偏好的问题。“谁获益、谁承担后果”是核查线索，但不能单独证明某人的动机或某项安排的因果机制。"
+    },
+    {
+      "icon": "🧠",
+      "title": "认识论维度",
+      "textHtml": "“冷静”不自动保证准确，“对称”也不自动等于公平。判断质量取决于证据、推理、可修正性与对权力情境的说明，而非是否落入本页某个标签。"
+    },
+    {
+      "icon": "🌐",
+      "title": "结构维度",
+      "textHtml": "在结构性不对等情境中，维持现状可能产生不对称后果；同时，评价具体沉默或程序还应考虑权限、替代方案、风险和可预见影响。"
+    },
+    {
+      "icon": "🔬",
+      "title": "心理维度",
+      "textHtml": "不表态可能与焦虑、安全、耗竭、角色职责或信息不足有关。页面列出的心理机制只是待核查的解释，不应用作隔空诊断。"
+    }
+  ],
+  "extraSectionsHtml": [],
+  "disclaimersHtml": [],
+  "references": {
+    "title": "参考文献",
+    "leadHtml": "文献用于提出分析问题。本页的 16 个名称是编辑部归纳的观察角度，彼此可以重叠，尚未经统一验证，不是心理测量工具，不能据此判定动机、人格或道德等级。",
+    "summaryLabel": "查看文献（13 条）",
+    "itemsHtml": [
+      {
+        "id": "ref-1",
+        "html": "Hernán, M. A., &amp; Robins, J. M. (2020). <a href=\"https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/\" target=\"_blank\" rel=\"noopener noreferrer\">Causal Inference: What If.</a> <span class=\"reference-note\">方法著作；因果问题需要明确比较、假设与观察条件。</span>"
+      },
+      {
+        "id": "ref-2",
+        "html": "Lukes, S. (2005). Power: A Radical View (2nd ed.). Palgrave Macmillan. <span class=\"reference-note\">权力理论；资源、议程与偏好形成的视角不能单独证明个案动机。</span>"
+      },
+      {
+        "id": "ref-3",
+        "html": "National Academies of Sciences, Engineering, and Medicine. (2017). <a href=\"https://doi.org/10.17226/23674\" target=\"_blank\" rel=\"noopener noreferrer\">Communicating Science Effectively: A Research Agenda.</a> <span class=\"reference-note\">科学沟通报告；表达不确定性仍需说明具体证据缺口。</span>"
+      },
+      {
+        "id": "ref-4",
+        "html": "Morrison, E. W. (2014). <a href=\"https://doi.org/10.1146/annurev-orgpsych-031413-091328\" target=\"_blank\" rel=\"noopener noreferrer\">Employee Voice and Silence.</a> <em>Annual Review of Organizational Psychology and Organizational Behavior.</em> <span class=\"reference-note\">组织研究综述；沉默不能单独证明认同或动机。</span>"
+      },
+      {
+        "id": "ref-5",
+        "html": "Jost, J. T., et al. (2003). <a href=\"https://doi.org/10.1037/0033-2909.129.3.339\" target=\"_blank\" rel=\"noopener noreferrer\">Political conservatism as motivated social cognition.</a> <em>Psychological Bulletin.</em> <span class=\"reference-note\">社会认知研究；群体结果不能判定个人政治立场或动机。</span>"
+      },
+      {
+        "id": "ref-6",
+        "html": "Bandura, A. (1999). <a href=\"https://doi.org/10.1207/s15327957pspr0303_3\" target=\"_blank\" rel=\"noopener noreferrer\">Moral Disengagement in the Perpetration of Inhumanities.</a> <em>Personality and Social Psychology Review.</em> <span class=\"reference-note\">道德推脱理论；不能替代对权限、行为与责任链的事实核查。</span>"
+      },
+      {
+        "id": "ref-7",
+        "html": "Boykoff, M. T., &amp; Boykoff, J. M. (2004). <a href=\"https://doi.org/10.1016/j.gloenvcha.2003.10.001\" target=\"_blank\" rel=\"noopener noreferrer\">Balance as bias: Global warming and the US prestige press.</a> <em>Global Environmental Change.</em> <span class=\"reference-note\">媒体研究；机械平衡可能扭曲证据权重，案例不能推广到所有争议。</span>"
+      },
+      {
+        "id": "ref-8",
+        "html": "National Institute of Standards and Technology. (2023). <a href=\"https://www.nist.gov/itl/ai-risk-management-framework\" target=\"_blank\" rel=\"noopener noreferrer\">AI Risk Management Framework (AI RMF 1.0).</a> <span class=\"reference-note\">自愿性风险管理框架；不自动认证具体系统的公平性。</span>"
+      },
+      {
+        "id": "ref-9",
+        "html": "Selbst, A. D., et al. (2019). <a href=\"https://doi.org/10.1145/3287560.3287598\" target=\"_blank\" rel=\"noopener noreferrer\">Fairness and Abstraction in Sociotechnical Systems.</a> <em>Proceedings of the Conference on Fairness, Accountability, and Transparency.</em> <span class=\"reference-note\">会议论文；算法公平需结合社会系统、目标与使用情境。</span>"
+      },
+      {
+        "id": "ref-10",
+        "html": "World Health Organization. (2022). <a href=\"https://www.who.int/publications/i/item/9789240049338\" target=\"_blank\" rel=\"noopener noreferrer\">World Mental Health Report: Transforming Mental Health for All.</a> <span class=\"reference-note\">公共卫生报告；心理健康同时受个人、关系与结构条件影响。</span>"
+      },
+      {
+        "id": "ref-11",
+        "html": "Thomas, K. W., &amp; Kilmann, R. H. (1974). Thomas–Kilmann Conflict Mode Instrument. <span class=\"reference-note\">冲突应对工具；用于说明回避等应对方式，不是人格分类。</span>"
+      },
+      {
+        "id": "ref-12",
+        "html": "Colquitt, J. A., et al. (2001). <a href=\"https://doi.org/10.1037/0021-9010.86.3.425\" target=\"_blank\" rel=\"noopener noreferrer\">Justice at the Millennium: A Meta-Analytic Review of 25 Years of Organizational Justice Research.</a> <em>Journal of Applied Psychology.</em> <span class=\"reference-note\">组织研究元分析；程序公正的作用依结局指标而不同。</span>"
+      },
+      {
+        "id": "ref-13",
+        "html": "Fischer, P., et al. (2011). <a href=\"https://doi.org/10.1037/a0023304\" target=\"_blank\" rel=\"noopener noreferrer\">The Bystander-Effect: A Meta-Analytic Review on Bystander Intervention in Dangerous and Non-Dangerous Emergencies.</a> <em>Psychological Bulletin.</em> <span class=\"reference-note\">元分析；以线下紧急情境为主，网络传播情境需另行研究。</span>"
+      }
+    ]
+  },
+  "sectionOrder": [
+    "panels",
+    "references"
+  ],
+  "customCss": "/* 页面主题层：仅保留仍生效的旧样式；统一皮肤见 analysis-common.css（在其后加载并覆盖同名规则）。 */\n    * {\n      margin: 0;\n      padding: 0;\n      box-sizing: border-box;\n    }\n\n    .row-group-evidence {\n      background: linear-gradient(135deg, #f0fdf4, #eafaf1);\n      border-left: 3px solid #15803d;\n    }\n\n    .row-group-context {\n      background: linear-gradient(135deg, #eff6ff, #e8f0fe);\n      border-left: 3px solid #1d4ed8;\n    }\n\n    .row-group-contingent {\n      background: linear-gradient(135deg, #fff7ed, #fff3e6);\n      border-left: 3px solid #ea580c;\n    }\n\n    .row-group-structural-risk {\n      background: linear-gradient(135deg, #f5f3ff, #efe9fe);\n      border-left: 3px solid #7c3aed;\n    }\n\n    .row-group-epistemic-risk {\n      background: linear-gradient(135deg, #fef2f2, #fee8e8);\n      border-left: 3px solid #b91c1c;\n    }\n\n    .row-group-power-obscuring-risk {\n      background: linear-gradient(135deg, #fdf2f8, #fce7f3);\n      border-left: 3px solid #db2777;\n    }\n\n    .concept-cell:active {\n      background: rgba(0, 0, 0, 0.02);\n    }\n\n    .example-text {\n      margin-top: 8px;\n      font-size: 0.79rem;\n      padding: 6px 8px;\n      border-radius: 12px;\n      font-style: italic;\n    }\n\n    .group-evidence .badge-dot {\n      background: #15803d;\n    }\n\n    .group-context .badge-dot {\n      background: #1d4ed8;\n    }\n\n    .group-contingent .badge-dot {\n      background: #ea580c;\n    }\n\n    .group-structural-risk .badge-dot {\n      background: #7c3aed;\n    }\n\n    .group-epistemic-risk .badge-dot {\n      background: #b91c1c;\n    }\n\n    .group-power-obscuring-risk .badge-dot {\n      background: #db2777;\n    }\n\n    @media (max-width: 780px) {\n      body {\n        padding: 12px;\n      }\n\n      h1 {\n        font-size: 1.5rem;\n      }\n\n      tr {\n        margin-bottom: 24px;\n        border-radius: 24px;\n        background: white;\n        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);\n        padding: 16px 18px;\n        border-left: 5px solid;\n      }\n\n      .row-group-evidence {\n        background: #f0fdf4;\n        border-left-color: #15803d;\n      }\n\n      .row-group-context {\n        background: #eff6ff;\n        border-left-color: #1d4ed8;\n      }\n\n      .row-group-contingent {\n        background: #fff7ed;\n        border-left-color: #ea580c;\n      }\n\n      .row-group-structural-risk {\n        background: #f5f3ff;\n        border-left-color: #7c3aed;\n      }\n\n      .row-group-epistemic-risk {\n        background: #fef2f2;\n        border-left-color: #b91c1c;\n      }\n\n      .row-group-power-obscuring-risk {\n        background: #fdf2f8;\n        border-left-color: #db2777;\n      }\n\n      td {\n        flex-wrap: wrap;\n      }\n\n      td::before {\n        width: 90px;\n        flex-shrink: 0;\n      }\n\n      td:first-child {\n        padding-bottom: 12px;\n      }\n\n      .concept-cell {\n        width: 100%;\n        flex-direction: row !important;\n        align-items: center !important;\n        justify-content: space-between !important;\n        gap: 10px !important;\n      }\n\n      .concept-pill {\n        flex-direction: row !important;\n        align-items: center !important;\n        gap: 8px !important;\n        flex-wrap: wrap !important;\n      }\n\n      .concept-name {\n        font-size: 1.02rem !important;\n      }\n\n      .concept-en {\n        font-size: 0.76rem !important;\n        padding: 2px 8px !important;\n        margin-top: 0 !important;\n      }\n\n      .detail-btn {\n        margin-top: 0 !important;\n        margin-left: auto !important;\n        flex-shrink: 0 !important;\n        font-size: 0.78rem !important;\n        padding: 3px 9px !important;\n      }\n\n      .modal-box {\n        width: 95%;\n        padding: 24px 20px;\n      }\n\n      .modal-title {\n        font-size: 1.4rem;\n      }\n\n    }\n\n    @media (max-width: 480px) {\n      .concept-cell {\n        gap: 6px !important;\n      }\n\n      .concept-pill {\n        gap: 6px !important;\n      }\n\n      .concept-name {\n        font-size: 0.95rem !important;\n      }\n\n      .concept-en {\n        font-size: 0.75rem !important;\n        padding: 2px 6px !important;\n      }\n\n      .detail-btn {\n        font-size: 0.76rem !important;\n        padding: 2px 7px !important;\n      }\n    }\n\n    :root[data-theme=\"dark\"] .row-group-evidence {\n      background: linear-gradient(135deg, #0f2417, #0d2014);\n    }\n\n    :root[data-theme=\"dark\"] .row-group-context {\n      background: linear-gradient(135deg, #121d2e, #101826);\n    }\n\n    :root[data-theme=\"dark\"] .row-group-contingent {\n      background: linear-gradient(135deg, #2a1c12, #241910);\n    }\n\n    :root[data-theme=\"dark\"] .row-group-structural-risk {\n      background: linear-gradient(135deg, #1f1830, #1a1428);\n    }\n\n    :root[data-theme=\"dark\"] .row-group-epistemic-risk {\n      background: linear-gradient(135deg, #2a1414, #241010);\n    }\n\n    :root[data-theme=\"dark\"] .row-group-power-obscuring-risk {\n      background: linear-gradient(135deg, #2a1320, #24101a);\n    }\n\n    :root[data-theme=\"dark\"] .example-text {\n      background: #161d27;\n    }\n\n    :root[data-theme=\"dark\"] td::before {\n      color: #c4b5fd;\n    }"
+}

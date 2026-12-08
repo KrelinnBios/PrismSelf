@@ -1,0 +1,45 @@
+---
+import '@/styles/categories/home.css';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { getHomeCatalog } from '@/config/catalog';
+import { localizeText } from '@/i18n/opencc';
+import type { Locale } from '@/i18n/types';
+import { getUiCopy } from '@/i18n/ui';
+import HomeCatalogExplorer from './HomeCatalogExplorer';
+import HomeDialogs from './HomeDialogs.astro';
+import HomeFooter from './HomeFooter.astro';
+import HomeHeader from './HomeHeader.astro';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const ui = getUiCopy(locale);
+const { sections, updateRecords } = await getHomeCatalog(locale);
+
+const sidebarAria = localizeText('分类筛选', locale);
+const emptyMessage = localizeText('没有找到匹配的内容，换个关键词试试。', locale);
+---
+
+<BaseLayout
+  locale={locale}
+  path="/"
+  title={ui.homeTitle}
+  description={ui.homeDescription}
+  isHome={true}
+  structuredDataType="Home"
+  themeColor="#f7f9fb"
+  bodyClass="home-page"
+  includeSerifFont={true}
+>
+  <HomeHeader locale={locale} />
+  <HomeCatalogExplorer
+    client:load
+    sections={sections}
+    sidebarAria={sidebarAria}
+    emptyMessage={emptyMessage}
+  />
+  <HomeFooter locale={locale} updateRecords={updateRecords} />
+  <HomeDialogs locale={locale} />
+</BaseLayout>

@@ -1,0 +1,33 @@
+---
+import '@/styles/categories/bingos.css';
+import BingoBoard from '@/features/bingos/components/BingoBoard';
+import { getLocalizedBingo } from '@/features/bingos/definitions';
+import { getBingoMeta } from '@/features/bingos/registry';
+import InteractiveLayout from '@/layouts/InteractiveLayout.astro';
+import type { Locale } from '@/i18n/types';
+
+interface Props {
+  slug: string;
+  locale: Locale;
+}
+
+const { slug, locale } = Astro.props;
+const meta = getBingoMeta(slug);
+const localized = getLocalizedBingo(slug, locale);
+
+if (!meta || !localized) {
+  throw new Error(`Unknown bingo slug: ${slug}`);
+}
+---
+
+<InteractiveLayout
+  locale={locale}
+  path={meta.originalPath}
+  title={meta.title}
+  description={meta.description}
+  themeColor={meta.themeColor}
+  headline={meta.title}
+  pageCss={localized.definition.customCss}
+>
+  <BingoBoard client:load definition={localized.definition} copy={localized.copy} />
+</InteractiveLayout>

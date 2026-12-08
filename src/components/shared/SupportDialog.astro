@@ -1,0 +1,59 @@
+---
+import type { Locale } from '@/i18n/types';
+import { getUiCopy } from '@/i18n/ui';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const ui = getUiCopy(locale);
+---
+
+<dialog
+  id="prismSupportDialog"
+  class="prism-support-dialog"
+  aria-labelledby="prismSupportDialogTitle"
+>
+  <div class="prism-support-dialog-inner">
+    <div class="prism-support-dialog-header">
+      <div>
+        <h2 id="prismSupportDialogTitle">{ui.supportTitle}</h2>
+        <p>{ui.supportDialogDesc}</p>
+      </div>
+      <button
+        class="prism-support-close"
+        type="button"
+        data-prism-support-close
+        aria-label={ui.supportCloseAria}
+      >
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.2"
+          stroke-linecap="round"
+          aria-hidden="true"
+        >
+          <path d="M6 6l12 12M18 6L6 18"></path>
+        </svg>
+      </button>
+    </div>
+    <a
+      class="prism-support-code"
+      href="/assets/appreciation-code.webp"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={ui.supportQrAria}
+    >
+      <img
+        src="/assets/appreciation-code.webp"
+        alt={ui.supportQrAlt}
+        loading="lazy"
+        decoding="async"
+      />
+    </a>
+    <p class="prism-support-instruction">{ui.supportInstruction}</p>
+    <p class="prism-support-note">{ui.supportNote}</p>
+  </div>
+</dialog>

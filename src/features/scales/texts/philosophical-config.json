@@ -1,0 +1,995 @@
+{
+  "categoriesMap": {
+    "existentialism": {
+      "name": "存在主义",
+      "desc": "关注个体如何在没有现成答案的处境中作出选择、承担责任，并通过行动生成自我和意义。"
+    },
+    "stoicism": {
+      "name": "斯多葛主义",
+      "desc": "强调区分可控与不可控，重视德性、判断和内在秩序，使行动不被外部评价和偶然处境完全牵引。"
+    },
+    "empiricism": {
+      "name": "经验/实证主义",
+      "desc": "重视观察、证据、可检验性和可修正性，对超出经验检验范围的断言保持谨慎。"
+    },
+    "rationalism": {
+      "name": "理性主义",
+      "desc": "重视逻辑一致性、概念分析和先验条件，认为理性结构能够为经验材料提供深层解释。"
+    },
+    "pragmatism": {
+      "name": "实用主义",
+      "desc": "把观念理解为探究和行动中的工具，关注它是否帮助人们澄清问题、协调经验并改善实践后果。"
+    },
+    "kantianism": {
+      "name": "康德主义/义务论",
+      "desc": "强调普遍化原则、主体尊严和不可随意牺牲的道德边界，警惕为了好结果而把人仅仅当作手段。"
+    },
+    "utilitarianism": {
+      "name": "功利主义",
+      "desc": "从后果、福祉和伤害减少的角度评价行动，强调在资源有限时比较不同方案对所有相关者的影响。"
+    },
+    "postmodernism": {
+      "name": "后现代/解构主义",
+      "desc": "关注知识、身份和规范如何受到语言、制度和权力关系塑造，强调对单一叙事和默认中心的反思。"
+    }
+  },
+  "categoryMaxScores": {
+    "existentialism": 50.4,
+    "stoicism": 53.39999999999999,
+    "empiricism": 39,
+    "rationalism": 35.400000000000006,
+    "pragmatism": 34.2,
+    "kantianism": 45,
+    "utilitarianism": 44.4,
+    "postmodernism": 43.2
+  },
+  "categoryMinScores": {
+    "existentialism": -26.400000000000006,
+    "stoicism": -12.000000000000002,
+    "empiricism": -25.8,
+    "rationalism": -53.399999999999984,
+    "pragmatism": -9,
+    "kantianism": -30.000000000000004,
+    "utilitarianism": -27.000000000000007,
+    "postmodernism": -13.8
+  },
+  "tensionMap": {
+    "existentialism": {
+      "tense": [
+        "rationalism",
+        "empiricism"
+      ],
+      "ally": [
+        "postmodernism",
+        "stoicism"
+      ],
+      "tenseName": "理性/经验决定论",
+      "allyName": "后现代/斯多葛派"
+    },
+    "stoicism": {
+      "tense": [
+        "utilitarianism",
+        "existentialism"
+      ],
+      "ally": [
+        "kantianism",
+        "rationalism"
+      ],
+      "tenseName": "功利/激进存在派",
+      "allyName": "康德/理性主义"
+    },
+    "empiricism": {
+      "tense": [
+        "rationalism",
+        "kantianism"
+      ],
+      "ally": [
+        "utilitarianism",
+        "pragmatism"
+      ],
+      "tenseName": "纯理性/先验义务论",
+      "allyName": "功利/实用主义"
+    },
+    "rationalism": {
+      "tense": [
+        "empiricism",
+        "postmodernism"
+      ],
+      "ally": [
+        "kantianism",
+        "stoicism"
+      ],
+      "tenseName": "经验主义/解构派",
+      "allyName": "康德/斯多葛派"
+    },
+    "pragmatism": {
+      "tense": [
+        "kantianism",
+        "rationalism"
+      ],
+      "ally": [
+        "empiricism",
+        "utilitarianism"
+      ],
+      "tenseName": "绝对义务/纯粹理性",
+      "allyName": "经验/功利主义"
+    },
+    "kantianism": {
+      "tense": [
+        "utilitarianism",
+        "pragmatism"
+      ],
+      "ally": [
+        "rationalism",
+        "stoicism"
+      ],
+      "tenseName": "功利/实用主义",
+      "allyName": "理性/斯多葛派"
+    },
+    "utilitarianism": {
+      "tense": [
+        "kantianism",
+        "existentialism"
+      ],
+      "ally": [
+        "pragmatism",
+        "empiricism"
+      ],
+      "tenseName": "义务论/存在个体派",
+      "allyName": "实用/经验主义"
+    },
+    "postmodernism": {
+      "tense": [
+        "rationalism",
+        "empiricism"
+      ],
+      "ally": [
+        "existentialism",
+        "pragmatism"
+      ],
+      "tenseName": "启蒙理性/实证科学",
+      "allyName": "存在主义/实用主义"
+    }
+  },
+  "practiceMap": {
+    "existentialism": "在重要选择中明确自己愿意承担什么、定期检查哪些目标只是社会默认脚本、把价值承诺落实为行动",
+    "stoicism": "区分可控与不可控、写反思日记、练习事实和评价分离、在行动后复盘而不过度执着结果",
+    "empiricism": "查阅可靠资料、比较证据质量、在日常决策中记录结果、用概率和不确定性语言表达判断",
+    "rationalism": "梳理概念边界、检查论证是否自洽、寻找更一般的原则、通过逻辑推演发现隐含前提",
+    "pragmatism": "小规模试验方案、根据反馈修正做法、优先处理可行动问题、把理论转化为可检验的实践步骤",
+    "kantianism": "明确个人底线、尊重同意和边界、检查自己的规则能否公开适用于所有相关者",
+    "utilitarianism": "比较方案的收益和伤害、关注资源分配效率、评估政策对不同群体的实际影响",
+    "postmodernism": "分析话语和分类如何形成、检查默认中心和被排除经验、对广告、制度语言和身份标签保持反思"
+  },
+  "coreClaimsMap": {
+    "existentialism": [
+      "意义需要在选择和承担中生成",
+      "人无法把生活责任完全交给外部权威",
+      "本真生活需要持续检视社会脚本"
+    ],
+    "stoicism": [
+      "先区分可控与不可控，再决定行动",
+      "德性和判断比外部评价更稳定",
+      "情绪反应需要接受理性审查"
+    ],
+    "empiricism": [
+      "知识主张需要证据和可修正程序",
+      "不可检验断言应保持审慎",
+      "经验规律可靠但不等于逻辑必然"
+    ],
+    "rationalism": [
+      "复杂经验需要概念和原则来组织",
+      "逻辑一致性是判断的重要标准",
+      "某些形式真理具有强稳定性"
+    ],
+    "pragmatism": [
+      "观念的意义体现在实践后果中",
+      "理论应帮助人们解决具体问题",
+      "规则需要根据经验反馈持续修正"
+    ],
+    "kantianism": [
+      "人不能仅被当作实现目标的手段",
+      "行动规则需要经得起公开普遍化",
+      "好结果不能自动取消基本边界"
+    ],
+    "utilitarianism": [
+      "行动评价需要比较福祉和伤害",
+      "有限资源应尽量产生更大公共收益",
+      "亲疏距离不应决定痛苦的道德分量"
+    ],
+    "postmodernism": [
+      "知识和规范会受到语言与制度塑造",
+      "宏大叙事需要接受边缘经验的检验",
+      "命名和分类本身具有价值后果"
+    ]
+  },
+  "booksMap": {
+    "existentialism": {
+      "classics": [
+        "让-保罗·萨特《存在与虚无》",
+        "阿尔贝·加缪《西西弗神话》"
+      ],
+      "contemporary": [
+        "欧文·亚隆《存在主义心理治疗》",
+        "维克多·弗兰克尔《活出意义来》"
+      ],
+      "challenge": [
+        "米歇尔·福柯《规训与惩罚》——解构自由主体的神话",
+        "斯金纳《超越自由与尊严》——行为主义对绝对自由的否定"
+      ]
+    },
+    "stoicism": {
+      "classics": [
+        "马可·奥勒留《沉思录》",
+        "爱比克泰德《手册》"
+      ],
+      "contemporary": [
+        "马西莫·匹格里奇《哲学的指引》",
+        "威廉·B·埃尔文《像哲学家一样生活》"
+      ],
+      "challenge": [
+        "尼采《善恶的彼岸》——对禁欲和过度理性的猛烈抨击",
+        "大卫·休谟《人性论》——理性不过是激情的奴隶"
+      ]
+    },
+    "empiricism": {
+      "classics": [
+        "大卫·休谟《人类理解研究》",
+        "约翰·洛克《人类理解论》"
+      ],
+      "contemporary": [
+        "卡尔·波普尔《猜想与反驳》",
+        "理查德·道金斯《盲眼钟表匠》"
+      ],
+      "challenge": [
+        "康德《纯粹理性批判》——经验必须依赖先验的认知框架",
+        "托马斯·库恩《科学革命的结构》——科学发展受制于范式而非纯经验积累"
+      ]
+    },
+    "rationalism": {
+      "classics": [
+        "笛卡尔《第一哲学沉思集》",
+        "斯宾诺莎《伦理学》"
+      ],
+      "contemporary": [
+        "罗杰·彭罗斯《皇帝新脑》",
+        "史蒂芬·平克《当下的启蒙》"
+      ],
+      "challenge": [
+        "大卫·休谟《人类理解研究》——对因果律必然性的质疑",
+        "理查德·罗蒂《哲学和自然之镜》——解构哲学作为基础学科的迷思"
+      ]
+    },
+    "pragmatism": {
+      "classics": [
+        "威廉·詹姆斯《实用主义》",
+        "约翰·杜威《民主与教育》"
+      ],
+      "contemporary": [
+        "理查德·罗蒂《偶然、反讽与团结》",
+        "查尔斯·泰勒《本真性的伦理》"
+      ],
+      "challenge": [
+        "康德《道德形而上学奠基》——反对将道德降格为效用的工具",
+        "马克斯·霍克海默《工具理性的批判》——警惕实用逻辑对人性的异化"
+      ]
+    },
+    "kantianism": {
+      "classics": [
+        "康德《道德形而上学奠基》",
+        "康德《实践理性批判》"
+      ],
+      "contemporary": [
+        "约翰·罗尔斯《正义论》",
+        "迈克尔·桑德尔《公正：该如何做是好？》"
+      ],
+      "challenge": [
+        "约翰·斯图尔特·密尔《功利主义》——从结果导向抨击死板规则",
+        "尼采《论道德的谱系》——揭示道德法则背后的虚弱与怨恨"
+      ]
+    },
+    "utilitarianism": {
+      "classics": [
+        "杰里米·边沁《道德与立法原理导论》",
+        "约翰·斯图尔特·密尔《功利主义》"
+      ],
+      "contemporary": [
+        "彼得·辛格《实践伦理学》",
+        "威廉·麦卡斯基尔《做点好事》"
+      ],
+      "challenge": [
+        "约翰·罗尔斯《正义论》——论证为了整体利益牺牲个体的非正义性",
+        "伯纳德·威廉姆斯《伦理学与哲学的限度》——批判功利主义破坏了个人人格的完整性"
+      ]
+    },
+    "postmodernism": {
+      "classics": [
+        "米歇尔·福柯《规训与惩罚》",
+        "让-弗朗索瓦·利奥塔《后现代状况》"
+      ],
+      "contemporary": [
+        "让·鲍德里亚《消费社会》",
+        "韩炳哲《倦怠社会》"
+      ],
+      "challenge": [
+        "尤尔根·哈贝马斯《现代性的哲学话语》——捍卫启蒙运动未完成的交往理性",
+        "艾伦·索卡尔《知识的骗局》——来自科学界对解构主义语言滥用的硬核反击"
+      ]
+    }
+  },
+  "epistemologyMap": {
+    "existentialism": "意义不是预先写好的答案，而是在具体选择、承诺和承担中逐步形成。您倾向于把人生问题理解为需要亲自回应的处境，而非可由外部权威完全代答的题目。",
+    "stoicism": "可靠的行动来自对可控与不可控的区分。您倾向于先审查判断、欲望和反应方式，再决定如何面对外部评价、偶然损失和现实限制。",
+    "empiricism": "可靠知识需要接受观察、证据和可修正程序的检验。您倾向于对不可检验的断言保持谨慎，并重视数据、经验和公开论证。",
+    "rationalism": "经验材料需要借助逻辑、概念和原则才能获得解释力。您倾向于寻找深层结构、内在一致性和跨情境适用的理性根据。",
+    "pragmatism": "观念的意义体现在它如何改变探究和行动。您倾向于把理论视为解决问题、协调经验和改善实践后果的工具。",
+    "kantianism": "道德判断需要尊重可普遍化原则和人的主体地位。您倾向于为行动设置不可随意越过的边界，而不只比较结果收益。",
+    "utilitarianism": "行动评价需要认真比较后果、福祉和伤害分布。您倾向于在资源有限或选项冲突时寻找总体伤害更小、收益更大的方案。",
+    "postmodernism": "知识、身份和规范会受到语言、制度和权力关系塑造。您倾向于追问谁被默认代表、谁被排除，以及某套叙事如何形成权威。"
+  },
+  "blindSpotMap": {
+    "existentialism": "过度强调个人选择时，可能低估阶层、制度、身体条件和关系网络对行动空间的限制。",
+    "stoicism": "过度强调内在调适时，可能把本应被改变的外部不公过早转化为个人心态问题。",
+    "empiricism": "过度依赖可量化证据时，可能忽视意义、审美、价值承诺和弱势经验中难以被指标捕捉的部分。",
+    "rationalism": "过度追求体系一致时，可能低估偶然性、情感动机和复杂现实对理论模型的挑战。",
+    "pragmatism": "过度关注可用后果时，可能缺少稳定底线，并把短期有效误认为长期正当。",
+    "kantianism": "过度强调原则约束时，可能在多重义务冲突中低估具体伤害和处境差异。",
+    "utilitarianism": "过度追求总体收益时，可能弱化个体权利、少数处境和不可替代关系的道德分量。",
+    "postmodernism": "过度解构共同标准时，可能削弱公共讨论、证据评估和集体行动所需的最低共识。"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "category": "empiricism",
+      "text": "当一个主张无法说明哪些观察会支持或削弱它时，我会倾向于把它视为认识价值有限的信念，而不是可讨论真假的知识命题。",
+      "weights": {
+        "empiricism": 0.8,
+        "rationalism": -0.4,
+        "postmodernism": -0.2
+      }
+    },
+    {
+      "id": 2,
+      "category": "rationalism",
+      "text": "即使经验观察会出错，数学证明、逻辑推演和概念分析仍能给出某些不依赖具体观察的必然知识。",
+      "weights": {
+        "rationalism": 0.9,
+        "empiricism": -0.5,
+        "postmodernism": -0.3
+      }
+    },
+    {
+      "id": 3,
+      "category": "postmodernism",
+      "text": "科学、法律或医学分类并不是现实的透明复印件；它们也会反映制定者的制度位置、语言习惯和社会权力关系。",
+      "weights": {
+        "postmodernism": 0.8,
+        "rationalism": -0.5,
+        "empiricism": -0.2
+      }
+    },
+    {
+      "id": 4,
+      "category": "pragmatism",
+      "text": "评价一个理论时，我更关心它能否帮助人们提出更好的问题、预测后果并改善行动，而不只是它是否宣称对应某种终极实在。",
+      "weights": {
+        "pragmatism": 0.8,
+        "rationalism": -0.4,
+        "kantianism": -0.3
+      }
+    },
+    {
+      "id": 5,
+      "category": "kantianism",
+      "text": "我们接触到的世界并不是未经加工的原样现实；时间、空间、因果、对象等框架已经参与塑造了经验本身。",
+      "weights": {
+        "kantianism": 0.8,
+        "empiricism": -0.4,
+        "utilitarianism": -0.2
+      }
+    },
+    {
+      "id": 6,
+      "category": "existentialism",
+      "text": "在“我该如何生活”这类问题上，旁观式的客观证明不能替代个人的承诺、投入和承担。",
+      "weights": {
+        "existentialism": 0.9,
+        "rationalism": -0.4,
+        "empiricism": -0.3
+      }
+    },
+    {
+      "id": 7,
+      "category": "empiricism",
+      "text": "我们所谓的因果规律，很多时候来自对过去重复经验的归纳；它们很可靠，但未必具有逻辑上不可动摇的必然性。",
+      "weights": {
+        "empiricism": 0.8,
+        "rationalism": -0.5
+      }
+    },
+    {
+      "id": 8,
+      "category": "stoicism",
+      "text": "在把一件事判断为“损失、冒犯或失败”之前，我倾向于先区分事实描述和自己附加的价值评价。",
+      "weights": {
+        "stoicism": 0.8,
+        "existentialism": -0.3,
+        "postmodernism": -0.2
+      }
+    },
+    {
+      "id": 9,
+      "category": "rationalism",
+      "text": "面对复杂现象，我通常会假设其背后存在可被理性整理的结构，而不是满足于零散经验或不可解释的神秘感。",
+      "weights": {
+        "rationalism": 0.9,
+        "postmodernism": -0.5,
+        "empiricism": -0.3
+      }
+    },
+    {
+      "id": 10,
+      "category": "postmodernism",
+      "text": "当某套理论宣称自己揭示了人类历史或社会进步的总体方向时，我会特别留意它把哪些经验排除在叙事之外。",
+      "weights": {
+        "postmodernism": 0.8,
+        "rationalism": -0.5,
+        "kantianism": -0.2
+      }
+    },
+    {
+      "id": 11,
+      "category": "kantianism",
+      "text": "判断一个行为是否正当时，我会问：如果每个人都把同一原则当作行动规则，这个规则还能否自洽地维持下去。",
+      "weights": {
+        "kantianism": 0.9,
+        "utilitarianism": -0.5,
+        "pragmatism": -0.3
+      }
+    },
+    {
+      "id": 12,
+      "category": "utilitarianism",
+      "text": "在公共决策中，如果所有方案都会造成伤害，我倾向于选择能最大幅度减少总体严重伤害的方案，即使它会让部分人承担较高代价。",
+      "weights": {
+        "utilitarianism": 0.9,
+        "kantianism": -0.6,
+        "stoicism": -0.2
+      }
+    },
+    {
+      "id": 13,
+      "category": "existentialism",
+      "text": "处境、创伤和压力会限制选择空间，但它们不能完全取消一个人对自身行动的解释和承担。",
+      "weights": {
+        "existentialism": 0.8,
+        "stoicism": -0.2,
+        "rationalism": -0.3
+      }
+    },
+    {
+      "id": 14,
+      "category": "stoicism",
+      "text": "健康、财富和声望很重要，但它们不应决定一个人是否活得好；判断力、公正和勇气更接近生活质量的核心。",
+      "weights": {
+        "stoicism": 0.9,
+        "utilitarianism": -0.4,
+        "pragmatism": -0.2
+      }
+    },
+    {
+      "id": 15,
+      "category": "pragmatism",
+      "text": "道德规范应被看作人类解决共同生活问题的可修正工具；当旧规范持续制造伤害时，就需要重新检验和调整。",
+      "weights": {
+        "pragmatism": 0.8,
+        "kantianism": -0.5,
+        "rationalism": -0.3
+      }
+    },
+    {
+      "id": 16,
+      "category": "postmodernism",
+      "text": "一些看似天然高尚的道德词汇，也可能保留了特定历史中的利益安排和支配关系，需要追问其形成过程。",
+      "weights": {
+        "postmodernism": 0.8,
+        "kantianism": -0.4,
+        "stoicism": -0.2
+      }
+    },
+    {
+      "id": 17,
+      "category": "kantianism",
+      "text": "即使某项研究或政策可能带来巨大公共收益，也不能绕过当事人的知情同意和基本尊严。",
+      "weights": {
+        "kantianism": 0.9,
+        "utilitarianism": -0.5
+      }
+    },
+    {
+      "id": 18,
+      "category": "utilitarianism",
+      "text": "衡量福祉时，不能只计算快乐强度；学习、友谊、审美和自主性等较复杂的经验也应进入效用比较。",
+      "weights": {
+        "utilitarianism": 0.7,
+        "kantianism": -0.2
+      }
+    },
+    {
+      "id": 19,
+      "category": "empiricism",
+      "text": "许多道德判断不仅是在描述事实，也是在表达态度、情感和立场；它们不容易像物理命题那样直接验证。",
+      "weights": {
+        "empiricism": 0.8,
+        "kantianism": -0.4,
+        "rationalism": -0.4
+      }
+    },
+    {
+      "id": 20,
+      "category": "stoicism",
+      "text": "很多强烈情绪并非单纯由事件本身造成，而是由我们对事件意义的判断放大或维持。",
+      "weights": {
+        "stoicism": 0.8,
+        "existentialism": -0.4
+      }
+    },
+    {
+      "id": 21,
+      "category": "existentialism",
+      "text": "性格、家庭和生理因素会影响我，但它们不应被当作完整答案；我仍会通过后续行动持续塑造自己。",
+      "weights": {
+        "existentialism": 0.8,
+        "rationalism": -0.4
+      }
+    },
+    {
+      "id": 22,
+      "category": "stoicism",
+      "text": "真正的自由并不总是摆脱限制，而是在理解限制之后，让自己的意愿与不可改变的事实形成较清醒的关系。",
+      "weights": {
+        "stoicism": 0.8,
+        "existentialism": -0.4
+      }
+    },
+    {
+      "id": 23,
+      "category": "empiricism",
+      "text": "当我向内观察时，更容易看到不断变化的感受、记忆和欲望，而不是一个始终不变的自我实体。",
+      "weights": {
+        "empiricism": 0.8,
+        "rationalism": -0.4
+      }
+    },
+    {
+      "id": 24,
+      "category": "rationalism",
+      "text": "心智和身体不必被理解为两个彼此隔离的实体；它们可以是同一现实秩序在不同层面的表达。",
+      "weights": {
+        "rationalism": 0.8,
+        "empiricism": -0.4
+      }
+    },
+    {
+      "id": 25,
+      "category": "postmodernism",
+      "text": "身份并不只来自一个“真实内核”；它也在职业、家庭、网络平台和消费文化等不同场景中被持续生产。",
+      "weights": {
+        "postmodernism": 0.8,
+        "rationalism": -0.3
+      }
+    },
+    {
+      "id": 26,
+      "category": "kantianism",
+      "text": "即使科学能解释许多行为原因，社会仍需要把人视为能够回应理由、承担责任的行动者。",
+      "weights": {
+        "kantianism": 0.8,
+        "empiricism": -0.4
+      }
+    },
+    {
+      "id": 27,
+      "category": "pragmatism",
+      "text": "与其寻找隐藏在内心深处的固定真我，不如观察一个人长期形成的习惯、承诺和解决问题的方式。",
+      "weights": {
+        "pragmatism": 0.8,
+        "rationalism": -0.3
+      }
+    },
+    {
+      "id": 28,
+      "category": "existentialism",
+      "text": "很多人生目标看似是个人愿望，其实来自“大家都这样”的社会脚本；我需要定期检查哪些目标真正经过自己选择。",
+      "weights": {
+        "existentialism": 0.9,
+        "utilitarianism": -0.3
+      }
+    },
+    {
+      "id": 29,
+      "category": "utilitarianism",
+      "text": "在道德计算中，陌生人的痛苦和快乐不应只因为距离、身份或亲疏不同而被大幅贬值。",
+      "weights": {
+        "utilitarianism": 0.8,
+        "existentialism": -0.4
+      }
+    },
+    {
+      "id": 30,
+      "category": "stoicism",
+      "text": "即使外部自由受到限制，人仍保有解释处境、选择回应方式和维护内在秩序的空间。",
+      "weights": {
+        "stoicism": 0.8,
+        "postmodernism": -0.2
+      }
+    },
+    {
+      "id": 31,
+      "category": "postmodernism",
+      "text": "现代制度不只通过命令管理人，也通过指标、排名、档案和监控让人主动按制度标准审视自己。",
+      "weights": {
+        "postmodernism": 0.8,
+        "rationalism": -0.3
+      }
+    },
+    {
+      "id": 32,
+      "category": "utilitarianism",
+      "text": "如果重新分配资源能显著减少可避免的贫困、疾病和不安全感，财产权安排就应接受公共福利的检验。",
+      "weights": {
+        "utilitarianism": 0.9,
+        "kantianism": -0.5
+      }
+    },
+    {
+      "id": 33,
+      "category": "kantianism",
+      "text": "制度的正当性不只来自传统或抽象原则，也取决于它能否让公众持续发现问题、纠正错误并改善共同生活。",
+      "weights": {
+        "kantianism": 0.8,
+        "pragmatism": -0.4
+      }
+    },
+    {
+      "id": 34,
+      "category": "pragmatism",
+      "text": "即使多数人支持某项政策，也必须受到基本权利、程序正义和人格尊严的限制。",
+      "weights": {
+        "pragmatism": 0.8,
+        "kantianism": -0.4,
+        "rationalism": -0.3
+      }
+    },
+    {
+      "id": 35,
+      "category": "rationalism",
+      "text": "判断公共政策时，我更信任透明数据、可复核研究和试点结果，而不是单凭意识形态口号或道德姿态。",
+      "weights": {
+        "rationalism": 0.8,
+        "empiricism": -0.3,
+        "postmodernism": -0.4
+      }
+    },
+    {
+      "id": 36,
+      "category": "empiricism",
+      "text": "一个正义制度应当能从清晰、可辩护的原则中推导出来，而不是只随民意波动或短期利益变化。",
+      "weights": {
+        "empiricism": 0.9,
+        "rationalism": -0.3
+      }
+    },
+    {
+      "id": 37,
+      "category": "existentialism",
+      "text": "参与集体行动时，个人不能把责任完全交给组织、岗位或时代；仍要判断自己是否愿意为参与方式负责。",
+      "weights": {
+        "existentialism": 0.8,
+        "utilitarianism": -0.4
+      }
+    },
+    {
+      "id": 38,
+      "category": "postmodernism",
+      "text": "公共讨论中使用的词语会决定哪些人被看见、哪些经验被简化，因此语言本身就是政治和价值的一部分。",
+      "weights": {
+        "postmodernism": 0.8,
+        "empiricism": -0.2
+      }
+    },
+    {
+      "id": 39,
+      "category": "utilitarianism",
+      "text": "惩罚的主要理由应是减少未来伤害、修复关系或保护公众，而不是让受罚者单纯承受痛苦。",
+      "weights": {
+        "utilitarianism": 0.8,
+        "existentialism": -0.3
+      }
+    },
+    {
+      "id": 40,
+      "category": "stoicism",
+      "text": "面对社会不公，我应该尽自己能做的责任，但也要承认结果受许多因素影响，不能让成败完全摧毁内在秩序。",
+      "weights": {
+        "stoicism": 0.8,
+        "existentialism": -0.3
+      }
+    },
+    {
+      "id": 41,
+      "category": "stoicism",
+      "text": "遭遇突发问题时，我会先区分哪些部分能由我行动改变，哪些部分只能被接受或绕开。",
+      "weights": {
+        "stoicism": 0.8,
+        "existentialism": -0.3
+      }
+    },
+    {
+      "id": 42,
+      "category": "existentialism",
+      "text": "世界未必会回应人对终极意义的期待；承认这种落差后，人仍可以清醒地选择继续投入生活。",
+      "weights": {
+        "existentialism": 0.9,
+        "stoicism": -0.3
+      }
+    },
+    {
+      "id": 43,
+      "category": "rationalism",
+      "text": "面对痛苦时，把事件放入更大的因果背景和自然过程之中，有时能减少“为什么偏偏是我”的刺痛。",
+      "weights": {
+        "rationalism": 0.8,
+        "existentialism": -0.4
+      }
+    },
+    {
+      "id": 44,
+      "category": "empiricism",
+      "text": "人在灾难后容易寻找隐藏寓意，但许多不幸更可能是概率、环境和决策共同作用的结果，而不是命运信号。",
+      "weights": {
+        "empiricism": 0.8,
+        "rationalism": -0.2
+      }
+    },
+    {
+      "id": 45,
+      "category": "pragmatism",
+      "text": "经历挫折后，追问原因有其价值；但当解释无法继续推进时，更重要的是找出下一步能改善一点点的行动。",
+      "weights": {
+        "pragmatism": 0.8,
+        "existentialism": -0.3
+      }
+    },
+    {
+      "id": 46,
+      "category": "kantianism",
+      "text": "在压力和诱惑下仍能守住基本义务，比只在顺境中表现良好更能说明一个人的道德可靠性。",
+      "weights": {
+        "kantianism": 0.8,
+        "utilitarianism": -0.4
+      }
+    },
+    {
+      "id": 47,
+      "category": "postmodernism",
+      "text": "痛苦经验会受到社会语言和分类方式影响；一个标签可能带来理解和资源，也可能限制人理解自己的方式。",
+      "weights": {
+        "postmodernism": 0.8,
+        "empiricism": -0.3
+      }
+    },
+    {
+      "id": 48,
+      "category": "utilitarianism",
+      "text": "使用心理咨询、药物或其他支持来减少痛苦，是一种正当的现实帮助，不应被解释为道德失败或意志薄弱。",
+      "weights": {
+        "utilitarianism": 0.8,
+        "stoicism": -0.4
+      }
+    },
+    {
+      "id": 49,
+      "category": "stoicism",
+      "text": "适度预想可能的失败、误解和失去，可以帮助我提前准备；但这种练习应服务于清醒行动，而不是反复恐惧。",
+      "weights": {
+        "stoicism": 0.8,
+        "pragmatism": -0.2
+      }
+    },
+    {
+      "id": 50,
+      "category": "existentialism",
+      "text": "意识到生命有限，会让许多惯性目标失去说服力，也会迫使我重新判断什么值得投入时间。",
+      "weights": {
+        "existentialism": 0.8,
+        "stoicism": -0.3
+      }
+    },
+    {
+      "id": 51,
+      "category": "utilitarianism",
+      "text": "如果某种虚拟体验能稳定带来幸福、关系感和成就感，真实性本身是否仍具有压倒性价值，并不是显而易见的。",
+      "weights": {
+        "utilitarianism": 0.8,
+        "existentialism": -0.4
+      }
+    },
+    {
+      "id": 52,
+      "category": "kantianism",
+      "text": "即使一句谎言短期内能带来好结果，制度和关系仍需要把诚实、承诺和可追责性作为强约束。",
+      "weights": {
+        "kantianism": 0.9,
+        "utilitarianism": -0.6,
+        "pragmatism": -0.4
+      }
+    },
+    {
+      "id": 53,
+      "category": "postmodernism",
+      "text": "解释文本、艺术或制度时，作者原意重要，但不应垄断意义；后来的读者和受影响者也会产生新的合法解释。",
+      "weights": {
+        "postmodernism": 0.8,
+        "rationalism": -0.4
+      }
+    },
+    {
+      "id": 54,
+      "category": "empiricism",
+      "text": "判断人工智能或动物是否值得道德考虑时，我更愿意依据可观察的学习、痛苦反应和互动能力，而不是诉诸不可检验的灵魂概念。",
+      "weights": {
+        "empiricism": 0.8,
+        "rationalism": -0.3
+      }
+    },
+    {
+      "id": 55,
+      "category": "rationalism",
+      "text": "数学和逻辑命题似乎具有一种特殊的必然性：它们不随个人偏好、文化习惯或历史阶段轻易改变。",
+      "weights": {
+        "rationalism": 0.9,
+        "postmodernism": -0.5,
+        "empiricism": -0.3
+      }
+    },
+    {
+      "id": 56,
+      "category": "pragmatism",
+      "text": "教育的重点不应只是传递固定答案，也应训练学生提出问题、修正假设并在真实情境中合作解决问题。",
+      "weights": {
+        "pragmatism": 0.8,
+        "rationalism": -0.4,
+        "kantianism": -0.3
+      }
+    },
+    {
+      "id": 57,
+      "category": "existentialism",
+      "text": "如果一个人长期停留在外界认可但自己并不承担的生活安排中，这可能是一种把自由交给他人定义的自欺。",
+      "weights": {
+        "existentialism": 0.8,
+        "utilitarianism": -0.3
+      }
+    },
+    {
+      "id": 58,
+      "category": "stoicism",
+      "text": "面对网络评价，我应区分可纠正的事实错误、需要承担的责任和完全不可控的他人看法。",
+      "weights": {
+        "stoicism": 0.8,
+        "existentialism": -0.2
+      }
+    },
+    {
+      "id": 59,
+      "category": "utilitarianism",
+      "text": "一个存在者是否能感受痛苦和快乐，应当是判断其道德地位的重要依据，而不应只看它是否属于人类。",
+      "weights": {
+        "utilitarianism": 0.8,
+        "kantianism": -0.4
+      }
+    },
+    {
+      "id": 60,
+      "category": "kantianism",
+      "text": "涉及潜在人类生命、身体材料或高度脆弱个体的研究，即使目标有益，也需要比普通技术创新更严格的道德边界。",
+      "weights": {
+        "kantianism": 0.8,
+        "utilitarianism": -0.5
+      }
+    },
+    {
+      "id": 61,
+      "category": "existentialism",
+      "text": "重大选择中的焦虑并不只是信息不足，它也提醒我：没有任何外部权威能替我完成承担。",
+      "weights": {
+        "existentialism": 0.8,
+        "rationalism": -0.3
+      }
+    },
+    {
+      "id": 62,
+      "category": "stoicism",
+      "text": "面对长期疾病或衰老，除了争取治疗和支持，我也需要练习如实面对身体限制，并把注意力放回仍可选择的部分。",
+      "weights": {
+        "stoicism": 0.8,
+        "existentialism": -0.3
+      }
+    },
+    {
+      "id": 63,
+      "category": "postmodernism",
+      "text": "效率、产出和标准化并不是中立价值；当它们成为唯一尺度时，许多照护、闲暇和异质经验会被误判为无用。",
+      "weights": {
+        "postmodernism": 0.8,
+        "rationalism": -0.4,
+        "kantianism": -0.3
+      }
+    },
+    {
+      "id": 64,
+      "category": "utilitarianism",
+      "text": "在灾难或医疗资源极度紧缺时，应使用公开、一致的分配标准来最大化预期救助效果，而不是只依赖直觉或亲疏。",
+      "weights": {
+        "utilitarianism": 0.9,
+        "kantianism": -0.5
+      }
+    },
+    {
+      "id": 65,
+      "category": "rationalism",
+      "text": "如果存在更成熟的外星文明，它们的科学也许形式不同，但仍可能与我们共享某些逻辑、数学和推理规范。",
+      "weights": {
+        "rationalism": 0.8,
+        "empiricism": -0.4
+      }
+    },
+    {
+      "id": 66,
+      "category": "pragmatism",
+      "text": "与其急于给“意识本质”下最终定义，不如先建立可操作标准，判断哪些互动方式能减少伤害、改善合作和提升理解。",
+      "weights": {
+        "pragmatism": 0.9,
+        "rationalism": -0.5,
+        "empiricism": -0.3
+      }
+    },
+    {
+      "id": 67,
+      "category": "kantianism",
+      "text": "利用人的脆弱、无知或成瘾机制来达成销售、传播或管理目标，即使短期有效，也侵犯了对方作为理性主体的地位。",
+      "weights": {
+        "kantianism": 0.8,
+        "utilitarianism": -0.4
+      }
+    },
+    {
+      "id": 68,
+      "category": "empiricism",
+      "text": "历史发展没有保证会走向某个预设终点；许多制度和观念是偶然条件、冲突和选择长期叠加的结果。",
+      "weights": {
+        "empiricism": 0.8,
+        "rationalism": -0.4
+      }
+    },
+    {
+      "id": 69,
+      "category": "stoicism",
+      "text": "减少对名望、消费和控制感的依赖，常常比获得更多外部资源更能扩大一个人的自由。",
+      "weights": {
+        "stoicism": 0.8,
+        "existentialism": -0.4
+      }
+    },
+    {
+      "id": 70,
+      "category": "existentialism",
+      "text": "人生没有现成图纸可照抄；我更愿意把它理解为一项持续修订的实践，而不是发现某个固定命运。",
+      "weights": {
+        "existentialism": 0.9,
+        "stoicism": -0.4
+      }
+    }
+  ]
+}

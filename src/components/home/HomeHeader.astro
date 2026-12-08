@@ -1,0 +1,108 @@
+---
+import { localizeText } from '@/i18n/opencc';
+import { localizePath } from '@/i18n/paths';
+import type { Locale } from '@/i18n/types';
+import { getUiCopy } from '@/i18n/ui';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const ui = getUiCopy(locale);
+const otherLocale: Locale = locale === 'zh-Hans' ? 'zh-Hant' : 'zh-Hans';
+const otherLocaleHref = localizePath('/', otherLocale);
+
+const copy = {
+  resourceAria: localizeText('常用服务', locale),
+  resourceTitle: localizeText('常用服务', locale),
+  resourceDesc: localizeText('网络代理与 AI 服务', locale),
+  navAria: localizeText('站点链接与主题', locale),
+  contactLabel: localizeText('联系方式', locale),
+  siteDescLine1: localizeText('围绕性别理论、心理概念与人际关系的中文知识库，', locale),
+  siteDescLine2: localizeText('用于概念学习与自我探索', locale),
+  searchPlaceholder: localizeText('搜索内容（标题、标签或类型）', locale),
+  searchAria: localizeText('搜索内容', locale),
+};
+---
+
+<div class="corner-cards" role="region" aria-label={copy.resourceAria}>
+  <button
+    class="whichme-card resource"
+    type="button"
+    data-dialog-target="resourceDialog"
+    aria-controls="resourceDialog"
+  >
+    <span class="whichme-copy">
+      <span class="whichme-title">{copy.resourceTitle}</span>
+      <span class="whichme-desc">{copy.resourceDesc}</span>
+    </span>
+    <span class="card-arrow diagonal" aria-hidden="true"></span>
+  </button>
+</div>
+
+<nav class="header-links" aria-label={copy.navAria}>
+  <button
+    class="header-link support"
+    type="button"
+    data-prism-support-open
+    aria-controls="prismSupportDialog"
+  >
+    <span class="header-link-mark" aria-hidden="true">♥</span>
+    {ui.supportTitle}
+  </button>
+  <button
+    class="header-link contact"
+    type="button"
+    data-dialog-target="contactDialog"
+    aria-controls="contactDialog"
+  >
+    <span class="header-link-mark" aria-hidden="true">@</span>
+    {copy.contactLabel}
+  </button>
+  <span class="header-links-divider" aria-hidden="true"></span>
+  <a
+    class="header-link language"
+    id="languageToggle"
+    href={otherLocaleHref}
+    aria-label={ui.languageToggleAria}
+    title={ui.languageToggleAria}
+  >
+    <span class="header-link-mark" aria-hidden="true">🌐</span>
+    {ui.languageLabel}
+  </a>
+  <button
+    class="header-link theme"
+    id="themeToggle"
+    type="button"
+    aria-label={ui.themeLightAria}
+  >
+    <span class="header-link-mark" aria-hidden="true">☀</span>
+    {ui.themeLightLabel}
+  </button>
+</nav>
+
+<header>
+  <div class="site-badge">
+    <img class="site-badge-mark" src="/icon/logo.svg" alt="" aria-hidden="true" />
+    <span class="site-badge-label">{ui.brandName}</span>
+  </div>
+  <h1 class="site-title">{ui.homeTagline}</h1>
+  <p class="site-desc">
+    {copy.siteDescLine1}<br />
+    {copy.siteDescLine2}
+  </p>
+  <div class="search-wrap">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M21 20.3l-5.6-5.6a7.5 7.5 0 10-1.4 1.4l5.6 5.6 1.4-1.4zM5 10.5a5.5 5.5 0 1111 0 5.5 5.5 0 01-11 0z" />
+    </svg>
+    <input
+      id="cardSearch"
+      class="search-input"
+      type="search"
+      placeholder={copy.searchPlaceholder}
+      aria-label={copy.searchAria}
+      autocomplete="off"
+    />
+  </div>
+</header>

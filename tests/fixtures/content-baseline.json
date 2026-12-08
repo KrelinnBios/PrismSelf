@@ -1,0 +1,442 @@
+{
+  "capturedAt": "2026-12-07T20:03:50.145Z",
+  "pageCount": 35,
+  "pages": {
+    "/": {
+      "sourceFile": "index.html",
+      "title": "PrismSelf - 性别·心理·人际",
+      "ogTitle": "PrismSelf - 性别·心理·人际",
+      "description": "PrismSelf 是围绕性别理论、心理概念与人际关系的中文知识库，提供概念分析、专题指南、术语索引、社群记录、共鸣刻度、自评量表和关系沟通工具。",
+      "canonical": "https://prismself.vip/",
+      "themeColor": "#2f6f73",
+      "h1": "性别 · 心理 · 人际",
+      "staticTextLength": 1573
+    },
+    "/404": {
+      "sourceFile": "404.html",
+      "title": "PrismSelf - 页面未找到",
+      "ogTitle": "",
+      "description": "",
+      "canonical": "",
+      "themeColor": "#ffffff",
+      "h1": "页面未找到",
+      "staticTextLength": 28
+    },
+    "/Analyses/Gender-Theory-Panorama": {
+      "sourceFile": "Analyses/Gender-Theory-Panorama.html",
+      "title": "PrismSelf - 性别理论核心概念全景分析表",
+      "ogTitle": "PrismSelf - 性别理论核心概念全景分析表",
+      "description": "结合理论原典与近期研究，辨析性别操演性、做性别、交叉性、父权制、性别薪酬差距、男性凝视、矛盾性别歧视等十六个概念，区分理论解释、实证发现与实践建议。",
+      "canonical": "https://prismself.vip/Analyses/Gender-Theory-Panorama",
+      "themeColor": "#2f6f73",
+      "h1": "性别理论核心概念全景分析表",
+      "staticTextLength": 12478
+    },
+    "/Analyses/Interpersonal-Attraction-Comparison": {
+      "sourceFile": "Analyses/Interpersonal-Attraction-Comparison.html",
+      "title": "PrismSelf - 人际吸引类型全景分析表",
+      "ogTitle": "PrismSelf - 人际吸引类型全景分析表",
+      "description": "结合近期关系研究与社群术语，比较性、浪漫、审美、感官等九种吸引表述，辨析十二项相关体验，并说明研究依据与适用边界。",
+      "canonical": "https://prismself.vip/Analyses/Interpersonal-Attraction-Comparison",
+      "themeColor": "#2f6f73",
+      "h1": "人际吸引类型全景分析表",
+      "staticTextLength": 7948
+    },
+    "/Analyses/Interpersonal-Conflict-Analysis": {
+      "sourceFile": "Analyses/Interpersonal-Conflict-Analysis.html",
+      "title": "PrismSelf - 人际冲突概念全面分析表",
+      "ogTitle": "PrismSelf - 人际冲突概念全面分析表",
+      "description": "结合团队冲突、社会心理学、偏见与攻击研究，辨析竞争、争论、争吵、冷战、宽恕、偏见、歧视等十二个概念，并说明证据边界与应对原则。",
+      "canonical": "https://prismself.vip/Analyses/Interpersonal-Conflict-Analysis",
+      "themeColor": "#2f6f73",
+      "h1": "人际冲突概念全面分析表",
+      "staticTextLength": 7918
+    },
+    "/Analyses/LGBTQ-Comprehensive-Analysis": {
+      "sourceFile": "Analyses/LGBTQ-Comprehensive-Analysis.html",
+      "title": "PrismSelf - LGBTQ+ 概念全景辨析表",
+      "ogTitle": "PrismSelf - LGBTQ+ 概念全景辨析表",
+      "description": "结合近期研究，辨析 LGBTQ+ 身份、少数群体压力、权利运动、法律承认、支持实践与公共话语，厘清概念边界及证据的适用范围。",
+      "canonical": "https://prismself.vip/Analyses/LGBTQ-Comprehensive-Analysis",
+      "themeColor": "#2f6f73",
+      "h1": "LGBTQ+ 概念全景辨析表",
+      "staticTextLength": 8946
+    },
+    "/Analyses/Neutrality-Type-Analysis": {
+      "sourceFile": "Analyses/Neutrality-Type-Analysis.html",
+      "title": "PrismSelf - 中立类型全面分析表",
+      "ogTitle": "PrismSelf - 中立类型全面分析表",
+      "description": "从 16 个观察角度辨析“不表态、延迟判断或强调中立”可能承担的功能与风险，区分证据审慎、情境约束与遮蔽风险，并给出识别与应对思路。",
+      "canonical": "https://prismself.vip/Analyses/Neutrality-Type-Analysis",
+      "themeColor": "#2f6f73",
+      "h1": "中立类型全面分析表",
+      "staticTextLength": 8055
+    },
+    "/Analyses/Psychosexual-Concepts-Panorama": {
+      "sourceFile": "Analyses/Psychosexual-Concepts-Panorama.html",
+      "title": "PrismSelf - 性心理核心概念全景分析表",
+      "ogTitle": "PrismSelf - 性心理核心概念全景分析表",
+      "description": "结合近期研究与专业分类，辨析性取向、性吸引、欲望、唤起、行为、同意和性健康困扰等 30 个概念，说明证据边界与支持方式。",
+      "canonical": "https://prismself.vip/Analyses/Psychosexual-Concepts-Panorama",
+      "themeColor": "#2f6f73",
+      "h1": "性心理核心概念全景分析表",
+      "staticTextLength": 14691
+    },
+    "/Guides/Aromantic-Comprehensive-Guide": {
+      "sourceFile": "Guides/Aromantic-Comprehensive-Guide.html",
+      "title": "PrismSelf - 无浪漫全景指南",
+      "ogTitle": "PrismSelf - 无浪漫全景指南",
+      "description": "无浪漫全景指南，系统介绍无浪漫的定义、谱系、心理机制、常见误解、关系相处方式、社群文化与法律处境。",
+      "canonical": "https://prismself.vip/Guides/Aromantic-Comprehensive-Guide",
+      "themeColor": "#228b4f",
+      "h1": "",
+      "staticTextLength": 27217
+    },
+    "/Guides/Asexual-Comprehensive-Guide": {
+      "sourceFile": "Guides/Asexual-Comprehensive-Guide.html",
+      "title": "PrismSelf - 无性恋全景指南",
+      "ogTitle": "PrismSelf - 无性恋全景指南",
+      "description": "无性恋全景指南，系统介绍无性恋的定义、谱系、常见误解与社群资源。",
+      "canonical": "https://prismself.vip/Guides/Asexual-Comprehensive-Guide",
+      "themeColor": "#5b4de3",
+      "h1": "",
+      "staticTextLength": 34796
+    },
+    "/Guides/BDSM-Comprehensive-Guide": {
+      "sourceFile": "Guides/BDSM-Comprehensive-Guide.html",
+      "title": "PrismSelf - BDSM 全景指南",
+      "ogTitle": "PrismSelf - BDSM 全景指南",
+      "description": "BDSM 全景指南，介绍核心概念、角色与社群词汇、偏好探索、同意协商、事后照顾及风险与隐私边界。",
+      "canonical": "https://prismself.vip/Guides/BDSM-Comprehensive-Guide",
+      "themeColor": "#2f6f73",
+      "h1": "BDSM 全景指南",
+      "staticTextLength": 27611
+    },
+    "/Guides/Demisexual-Comprehensive-Guide": {
+      "sourceFile": "Guides/Demisexual-Comprehensive-Guide.html",
+      "title": "PrismSelf - 半性恋全景指南",
+      "ogTitle": "PrismSelf - 半性恋全景指南",
+      "description": "半性恋全景指南，系统介绍半性恋的定义、谱系定位、常见误解与自我认同。",
+      "canonical": "https://prismself.vip/Guides/Demisexual-Comprehensive-Guide",
+      "themeColor": "#5b4de3",
+      "h1": "",
+      "staticTextLength": 15422
+    },
+    "/Guides/Gender-Concepts-Comprehensive-Guide": {
+      "sourceFile": "Guides/Gender-Concepts-Comprehensive-Guide.html",
+      "title": "PrismSelf - 性别概念全景指南",
+      "ogTitle": "PrismSelf - 性别概念全景指南",
+      "description": "性别概念全景指南，系统解释性别认同、性别表达与相关核心术语。",
+      "canonical": "https://prismself.vip/Guides/Gender-Concepts-Comprehensive-Guide",
+      "themeColor": "#f5a9b8",
+      "h1": "性别概念全景指南",
+      "staticTextLength": 31736
+    },
+    "/Guides/Greysexual-Comprehensive-Guide": {
+      "sourceFile": "Guides/Greysexual-Comprehensive-Guide.html",
+      "title": "PrismSelf - 灰性恋全景指南",
+      "ogTitle": "PrismSelf - 灰性恋全景指南",
+      "description": "灰性恋全景指南，系统介绍灰性恋的定义、谱系定位、常见误解与社群语境。",
+      "canonical": "https://prismself.vip/Guides/Greysexual-Comprehensive-Guide",
+      "themeColor": "#5b4de3",
+      "h1": "",
+      "staticTextLength": 17691
+    },
+    "/Glossaries/Philosophy-Glossary": {
+      "sourceFile": "Glossaries/Philosophy-Glossary.html",
+      "title": "PrismSelf - 哲学术语表",
+      "ogTitle": "PrismSelf - 哲学术语表",
+      "description": "哲学术语表，以可搜索术语表形式收录 200 个哲学入门常见概念、问题意识与思想传统。",
+      "canonical": "https://prismself.vip/Glossaries/Philosophy-Glossary",
+      "themeColor": "#2f6f73",
+      "h1": "哲学术语表",
+      "staticTextLength": 919
+    },
+    "/Glossaries/Psychology-Glossary": {
+      "sourceFile": "Glossaries/Psychology-Glossary.html",
+      "title": "PrismSelf - 心理学术语表",
+      "ogTitle": "PrismSelf - 心理学术语表",
+      "description": "心理学术语表，以可搜索术语表形式收录 200 个心理学入门常见概念、研究方法与理论流派。",
+      "canonical": "https://prismself.vip/Glossaries/Psychology-Glossary",
+      "themeColor": "#2f6f73",
+      "h1": "心理学术语表",
+      "staticTextLength": 1186
+    },
+    "/Glossaries/SOGIESC-Glossary": {
+      "sourceFile": "Glossaries/SOGIESC-Glossary.html",
+      "title": "PrismSelf - SOGIESC 术语表",
+      "ogTitle": "PrismSelf - SOGIESC 术语表",
+      "description": "SOGIESC 术语表，以可搜索术语表形式收录 200 个性取向、性别认同与表达以及性别特征相关概念。",
+      "canonical": "https://prismself.vip/Glossaries/SOGIESC-Glossary",
+      "themeColor": "#2f6f73",
+      "h1": "SOGIESC 术语表",
+      "staticTextLength": 1989
+    },
+    "/Glossaries/Sexology-Glossary": {
+      "sourceFile": "Glossaries/Sexology-Glossary.html",
+      "title": "PrismSelf - 性学术语表",
+      "ogTitle": "PrismSelf - 性学术语表",
+      "description": "性学术语表，以可搜索术语表形式收录性健康、性反应、同意、避孕、性传播感染、亲密关系与研究伦理等常见概念。",
+      "canonical": "https://prismself.vip/Glossaries/Sexology-Glossary",
+      "themeColor": "#2f6f73",
+      "h1": "性学术语表",
+      "staticTextLength": 1394
+    },
+    "/Glossaries/Sociology-Glossary": {
+      "sourceFile": "Glossaries/Sociology-Glossary.html",
+      "title": "PrismSelf - 社会学术语表",
+      "ogTitle": "PrismSelf - 社会学术语表",
+      "description": "社会学术语表，以可搜索术语表形式收录 200 个社会学入门常见概念、研究方法与理论视角。",
+      "canonical": "https://prismself.vip/Glossaries/Sociology-Glossary",
+      "themeColor": "#2f6f73",
+      "h1": "社会学术语表",
+      "staticTextLength": 1188
+    },
+    "/Topics/A-Conversation-on-Asexuality": {
+      "sourceFile": "Topics/A-Conversation-on-Asexuality.html",
+      "title": "PrismSelf - 无性恋专题对谈",
+      "ogTitle": "PrismSelf - 无性恋专题对谈",
+      "description": "无性恋专题对谈：通过一位同性浪漫倾向无性恋者的个人经历，讨论性、身体亲密、恋爱、家庭与社群归属之间的复杂关系。",
+      "canonical": "https://prismself.vip/Topics/A-Conversation-on-Asexuality",
+      "themeColor": "#4870ac",
+      "h1": "无性恋专题对谈",
+      "staticTextLength": 9121
+    },
+    "/Topics/Asexual-Community-Survey": {
+      "sourceFile": "Topics/Asexual-Community-Survey.html",
+      "title": "PrismSelf - 无性恋社群现状与需求调查",
+      "ogTitle": "PrismSelf - 无性恋社群现状与需求调查",
+      "description": "无性恋社群现状与需求调查报告，呈现社群构成、处境与支持需求等数据与解读。",
+      "canonical": "https://prismself.vip/Topics/Asexual-Community-Survey",
+      "themeColor": "#2f6f73",
+      "h1": "无性恋社群现状与需求调查",
+      "staticTextLength": 40043
+    },
+    "/Bingos/Aro-Ace-Spectrum-Resonance": {
+      "sourceFile": "Bingos/Aro-Ace-Spectrum-Resonance.html",
+      "title": "PrismSelf - 无浪漫/无性恋谱系 · 共鸣刻度卡",
+      "ogTitle": "PrismSelf - 无浪漫/无性恋谱系 · 共鸣刻度卡",
+      "description": "无浪漫/无性恋谱系共鸣刻度卡，通过条目自评感受谱系认同与共鸣程度。",
+      "canonical": "https://prismself.vip/Bingos/Aro-Ace-Spectrum-Resonance",
+      "themeColor": "#203856",
+      "h1": "无浪漫/无性恋谱系 · 共鸣刻度卡",
+      "staticTextLength": 357
+    },
+    "/Bingos/Gender-Spectrum-Resonance": {
+      "sourceFile": "Bingos/Gender-Spectrum-Resonance.html",
+      "title": "PrismSelf - 性别身份与认同谱系 · 共鸣刻度卡",
+      "ogTitle": "PrismSelf - 性别身份与认同谱系 · 共鸣刻度卡",
+      "description": "性别身份与认同谱系共鸣刻度卡，通过条目自评探索性别体验与认同。",
+      "canonical": "https://prismself.vip/Bingos/Gender-Spectrum-Resonance",
+      "themeColor": "#287fa8",
+      "h1": "性别身份与认同谱系 · 共鸣刻度卡",
+      "staticTextLength": 385
+    },
+    "/Bingos/Neurodiversity-Resonance": {
+      "sourceFile": "Bingos/Neurodiversity-Resonance.html",
+      "title": "PrismSelf - 神经多样性 · 共鸣刻度卡",
+      "ogTitle": "PrismSelf - 神经多样性 · 共鸣刻度卡",
+      "description": "神经多样性共鸣刻度卡，通过条目自评感受神经多样性相关体验的共鸣程度。",
+      "canonical": "https://prismself.vip/Bingos/Neurodiversity-Resonance",
+      "themeColor": "#6d28d9",
+      "h1": "神经多样性 · 共鸣刻度卡",
+      "staticTextLength": 357
+    },
+    "/Scales/Aromantic-Spectrum-Scale": {
+      "sourceFile": "Scales/Aromantic-Spectrum-Scale.html",
+      "title": "PrismSelf - 无浪漫谱系自评量表",
+      "ogTitle": "PrismSelf - 无浪漫谱系自评量表",
+      "description": "无浪漫谱系自评量表，通过多维条目帮助你探索浪漫吸引相关的自我倾向；结果仅保存在本地。",
+      "canonical": "https://prismself.vip/Scales/Aromantic-Spectrum-Scale",
+      "themeColor": "#2f6f73",
+      "h1": "无浪漫谱系自评量表",
+      "staticTextLength": 3827
+    },
+    "/Scales/Asexual-Spectrum-Scale": {
+      "sourceFile": "Scales/Asexual-Spectrum-Scale.html",
+      "title": "PrismSelf - 无性恋谱系自评量表",
+      "ogTitle": "PrismSelf - 无性恋谱系自评量表",
+      "description": "无性恋谱系自评量表，通过多维条目帮助你探索性吸引相关的自我倾向；结果仅保存在本地。",
+      "canonical": "https://prismself.vip/Scales/Asexual-Spectrum-Scale",
+      "themeColor": "#2f6f73",
+      "h1": "无性恋谱系自评量表",
+      "staticTextLength": 3818
+    },
+    "/Scales/Big-Five-Personality-Scale": {
+      "sourceFile": "Scales/Big-Five-Personality-Scale.html",
+      "title": "PrismSelf - 大五人格倾向自评量表",
+      "ogTitle": "PrismSelf - 大五人格倾向自评量表",
+      "description": "大五人格倾向自评量表，通过 120 道本站原创中文情境题，从五个核心维度与三十个子面向梳理人格倾向；结果仅保存在本地。",
+      "canonical": "https://prismself.vip/Scales/Big-Five-Personality-Scale",
+      "themeColor": "#2f6f73",
+      "h1": "大五人格倾向自评量表",
+      "staticTextLength": 1865
+    },
+    "/Scales/Feminist-Leanings-Scale": {
+      "sourceFile": "Scales/Feminist-Leanings-Scale.html",
+      "title": "PrismSelf - 女权主义流派倾向自评量表",
+      "ogTitle": "PrismSelf - 女权主义流派倾向自评量表",
+      "description": "女权主义流派倾向自评量表，帮助你了解自身在各女权主义流派上的倾向；结果仅保存在本地。",
+      "canonical": "https://prismself.vip/Scales/Feminist-Leanings-Scale",
+      "themeColor": "#2f6f73",
+      "h1": "女权主义流派倾向自评量表",
+      "staticTextLength": 1357
+    },
+    "/Scales/Gender-Exploration-Scale": {
+      "sourceFile": "Scales/Gender-Exploration-Scale.html",
+      "title": "PrismSelf - 多元性别认同与探索自评量表",
+      "ogTitle": "PrismSelf - 多元性别认同与探索自评量表",
+      "description": "多元性别认同与探索自评量表，通过多维条目辅助性别体验的自我梳理；结果仅保存在本地。",
+      "canonical": "https://prismself.vip/Scales/Gender-Exploration-Scale",
+      "themeColor": "#2f6f73",
+      "h1": "多元性别认同与探索自评量表",
+      "staticTextLength": 1373
+    },
+    "/Scales/Neurodiversity-Experience-Scale": {
+      "sourceFile": "Scales/Neurodiversity-Experience-Scale.html",
+      "title": "PrismSelf - 神经多样性体验自评量表",
+      "ogTitle": "PrismSelf - 神经多样性体验自评量表",
+      "description": "通过 120 道原创中文情境题，从八个维度梳理感官、注意、执行功能、沟通、转换、活动调节、过载与掩饰体验；结果仅保存在本地。",
+      "canonical": "https://prismself.vip/Scales/Neurodiversity-Experience-Scale",
+      "themeColor": "#2f6f73",
+      "h1": "神经多样性体验自评量表",
+      "staticTextLength": 1852
+    },
+    "/Scales/Philosophical-Leanings-Scale": {
+      "sourceFile": "Scales/Philosophical-Leanings-Scale.html",
+      "title": "PrismSelf - 哲学流派倾向自评量表",
+      "ogTitle": "PrismSelf - 哲学流派倾向自评量表",
+      "description": "哲学流派倾向自评量表，帮助你了解自身在各哲学流派上的倾向；结果仅保存在本地。",
+      "canonical": "https://prismself.vip/Scales/Philosophical-Leanings-Scale",
+      "themeColor": "#2f6f73",
+      "h1": "哲学流派倾向自评量表",
+      "staticTextLength": 1233
+    },
+    "/Scales/Sexual-Orientation-Scale": {
+      "sourceFile": "Scales/Sexual-Orientation-Scale.html",
+      "title": "PrismSelf - 性取向自评量表",
+      "ogTitle": "PrismSelf - 性取向自评量表",
+      "description": "性取向自评量表，通过多维条目帮助你探索性取向相关的自我倾向；结果仅保存在本地。",
+      "canonical": "https://prismself.vip/Scales/Sexual-Orientation-Scale",
+      "themeColor": "#2f6f73",
+      "h1": "性取向自评量表",
+      "staticTextLength": 3776
+    },
+    "/Scales/Sexual-Preference-Scale": {
+      "sourceFile": "Scales/Sexual-Preference-Scale.html",
+      "title": "PrismSelf - 亲密互动与性偏好自评量表",
+      "ogTitle": "PrismSelf - 亲密互动与性偏好自评量表",
+      "description": "通过 90 道原创中文情境题，从十五个维度梳理成年人在亲密互动与性幻想中的当前偏好；结果仅保存在本地。",
+      "canonical": "https://prismself.vip/Scales/Sexual-Preference-Scale",
+      "themeColor": "#2f6f73",
+      "h1": "亲密互动与性偏好自评量表",
+      "staticTextLength": 1844
+    },
+    "/Tools/Relationship-Needs-Menu": {
+      "sourceFile": "Tools/Relationship-Needs-Menu.html",
+      "title": "PrismSelf - 关系需求菜单",
+      "ogTitle": "PrismSelf - 关系需求菜单",
+      "description": "关系需求菜单，一个用于梳理和沟通亲密关系需求与边界的互动对话工具。",
+      "canonical": "https://prismself.vip/Tools/Relationship-Needs-Menu",
+      "themeColor": "#2f6f73",
+      "h1": "关系需求菜单",
+      "staticTextLength": 401
+    },
+    "/Tools/Self-Intro-Card": {
+      "sourceFile": "Tools/Self-Intro-Card.html",
+      "title": "PrismSelf - 自我介绍卡",
+      "ogTitle": "PrismSelf - 自我介绍卡",
+      "description": "填写性别认同、代词与称呼偏好，选择配色和字体，添加文字与本地图片，生成自己的自我介绍卡。",
+      "canonical": "https://prismself.vip/Tools/Self-Intro-Card",
+      "themeColor": "#2f6f73",
+      "h1": "自我介绍卡",
+      "staticTextLength": 1103
+    }
+  },
+  "glossaries": {
+    "philosophy-glossary.js": {
+      "categoryCount": 8,
+      "categoryKeys": [
+        "method",
+        "being",
+        "knowledge",
+        "mind",
+        "ethics",
+        "politics",
+        "language",
+        "traditions"
+      ],
+      "termCount": 200,
+      "firstTerm": "哲学",
+      "lastTerm": "阴阳"
+    },
+    "psychology-glossary.js": {
+      "categoryCount": 8,
+      "categoryKeys": [
+        "foundations",
+        "biological",
+        "cognition",
+        "development",
+        "personality",
+        "social",
+        "clinical",
+        "schools"
+      ],
+      "termCount": 200,
+      "firstTerm": "心理学",
+      "lastTerm": "智力"
+    },
+    "sexology-glossary.js": {
+      "categoryCount": 8,
+      "categoryKeys": [
+        "foundations",
+        "body",
+        "response",
+        "consent",
+        "health",
+        "reproduction",
+        "relationships",
+        "research"
+      ],
+      "termCount": 200,
+      "firstTerm": "性学",
+      "lastTerm": "研究保密"
+    },
+    "sociology-glossary.js": {
+      "categoryCount": 8,
+      "categoryKeys": [
+        "foundations",
+        "theory",
+        "culture",
+        "interaction",
+        "inequality",
+        "institutions",
+        "economy",
+        "change"
+      ],
+      "termCount": 200,
+      "firstTerm": "社会学",
+      "lastTerm": "数据化"
+    },
+    "sogiesc-glossary.js": {
+      "categoryCount": 12,
+      "categoryKeys": [
+        "core",
+        "orientation",
+        "behavior",
+        "gender",
+        "expression",
+        "body",
+        "care",
+        "diagnosis",
+        "norms",
+        "stigma",
+        "culture",
+        "rights"
+      ],
+      "termCount": 203,
+      "firstTerm": "SOGIESC",
+      "lastTerm": "性别标记"
+    }
+  }
+}

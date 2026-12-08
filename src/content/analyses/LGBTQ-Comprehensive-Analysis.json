@@ -1,0 +1,574 @@
+{
+  "slug": "LGBTQ-Comprehensive-Analysis",
+  "title": "LGBTQ+ 概念全景辨析表",
+  "description": "结合近期研究，辨析 LGBTQ+ 身份、少数群体压力、权利运动、法律承认、支持实践与公共话语，厘清概念边界及证据的适用范围。",
+  "cardTag": "LGBTQ+",
+  "cardType": "概念辨析",
+  "cardColor": "pride-rainbow",
+  "keywords": [],
+  "publishedAt": "2026-11-26",
+  "updatedAt": "2026-11-26",
+  "originalPath": "/Analyses/LGBTQ-Comprehensive-Analysis",
+  "themeColor": "#2f6f73",
+  "related": [],
+  "category": "analysis",
+  "headerHtml": "<div class=\"header-tag\">性别研究 · 社会学 · 公共卫生</div>\n      <h1>LGBTQ+ 概念全景辨析表</h1>\n      <p class=\"subtitle\">个人身份、集体行动、组织支持与公共话语彼此关联，却各自回答不同的问题；理解这些区别，才能准确讨论具体的人、主张与行为。</p>\n      <div class=\"meta-row\">\n        <div class=\"meta-item\">📚 分析维度 <span>4 大层面</span></div>\n        <div class=\"meta-item\">📌 核心概念 <span>12 项精选</span></div>\n      </div>",
+  "controls": [
+    {
+      "id": "all",
+      "label": "全览（12）"
+    },
+    {
+      "id": "identity",
+      "label": "身份与群体（3）"
+    },
+    {
+      "id": "movement",
+      "label": "运动与诉求（3）"
+    },
+    {
+      "id": "org",
+      "label": "组织与支持（3）"
+    },
+    {
+      "id": "norm",
+      "label": "规范与争议（3）"
+    }
+  ],
+  "tableId": "lgbtTable",
+  "tableHeaders": [
+    "概念",
+    "含义与辨析",
+    "核心属性",
+    "典型表现",
+    "边界与局限",
+    "所属范畴"
+  ],
+  "rows": [
+    {
+      "id": "lgbt_population",
+      "category": "identity",
+      "rowClass": "row-identity",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-detail-key=\"lgbt_population\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">LGBTQ+ 群体</span><span class=\"concept-en\">LGBTQ+\n                  Population</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"lgbt_population\">解析 →</button>\n            </td>",
+        "<td data-label=\"含义与辨析\">LGBTQ+ 是涵盖多种性取向与性别经验的统称：L、G、B 通常指女同性恋、男同性恋和双性恋，T 指跨性别，Q 可指酷儿或仍在探索身份的人，+ 包含其他相关身份。<strong>性取向、性别认同、性别表达和性征是不同维度</strong>，不能相互推定。<a href=\"#ref-1\" aria-label=\"参考文献 1\">[1]</a></td>",
+        "<td data-label=\"核心属性\">\n              <div class=\"tag-list\"><span class=\"tag\">多维概念</span><span class=\"tag\">自我命名</span><span class=\"tag\">内部多样</span><span class=\"tag\">非单一实体</span></div>\n            </td>",
+        "<td data-label=\"典型表现\">不同维度可以有多种组合，是否使用某个标签由当事人决定。<span class=\"highlight-text\">例：一位跨性别女性可以是异性恋、女同性恋、双性恋或无性恋；仅凭她的性别认同，无法判断她会被谁吸引。</span></td>",
+        "<td data-label=\"边界与局限\">研究中的“性与性别少数”与日常的 LGBTQ+ 自称并不完全重合。个体观点不能代表整个群体，群体统计也不能用来判断某个人。身份本身不说明其政治立场、健康状况或是否需要医疗服务。</td>",
+        "<td data-label=\"所属范畴\"><span class=\"badge lv-identity\"><span class=\"badge-dot\"></span>身份与群体</span></td>"
+      ]
+    },
+    {
+      "id": "coming_out",
+      "category": "identity",
+      "rowClass": "row-identity",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-detail-key=\"coming_out\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">出柜 / 自我认同</span><span class=\"concept-en\">Coming Out &amp;\n                  Identity</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"coming_out\">解析 →</button>\n            </td>",
+        "<td data-label=\"含义与辨析\">“出柜”通常指向他人披露性取向或性别认同；<strong>认识自身身份、自我接纳和对外披露是相关但不同的过程</strong>。一个人可以清楚且接纳自己的身份，同时只向少数人披露。披露的对象、时机和范围可能随情境变化。<a href=\"#ref-3\" aria-label=\"参考文献 3\">[3]</a></td>",
+        "<td data-label=\"核心属性\">\n              <div class=\"tag-list\"><span class=\"tag\">个人抉择</span><span class=\"tag\">情境依赖</span><span class=\"tag\">持续过程</span><span class=\"tag\">隐私自主</span></div>\n            </td>",
+        "<td data-label=\"典型表现\">对朋友谈及伴侣，却暂不向家人或同事披露；也有人选择公开分享经历。<span class=\"highlight-text\">例：一位双性恋者在朋友面前已出柜，在工作中只谈与任务有关的事。这种隐私边界不能用来衡量其身份是否“真实”。</span></td>",
+        "<td data-label=\"边界与局限\">披露可能带来支持，也可能招致拒绝或暴露风险；长期隐藏同样会消耗心力，两者都与“少数群体压力”有关。不能把“越公开越健康”当成普遍规律。出柜可以具有政治意义，但不是身份义务。未经同意向他人揭露身份（outing）可能侵犯隐私并危及安全。</td>",
+        "<td data-label=\"所属范畴\"><span class=\"badge lv-identity\"><span class=\"badge-dot\"></span>身份与群体</span></td>"
+      ]
+    },
+    {
+      "id": "minority_stress",
+      "category": "identity",
+      "rowClass": "row-identity",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-detail-key=\"minority_stress\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">污名 / 少数群体压力</span><span class=\"concept-en\">Stigma &amp;\n                  Minority Stress</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"minority_stress\">解析 →</button>\n            </td>",
+        "<td data-label=\"含义与辨析\">“少数群体压力”指一个人因所属群体受到污名化，而在日常压力之外额外承受的持续压力；<strong>压力来自社会环境，而不是身份本身</strong>。它既包括歧视、拒绝与暴力等外部事件，也包括预期被拒绝、隐藏身份和把负面看法内化等过程。<a href=\"#ref-10\" aria-label=\"参考文献 10\">[10]</a><a href=\"#ref-11\" aria-label=\"参考文献 11\">[11]</a></td>",
+        "<td data-label=\"核心属性\">\n              <div class=\"tag-list\"><span class=\"tag\">社会来源</span><span class=\"tag\">外部与内化</span><span class=\"tag\">长期累积</span><span class=\"tag\">可被缓冲</span></div>\n            </td>",
+        "<td data-label=\"典型表现\">到新环境时反复斟酌是否暴露身份，长期面对玩笑式贬损，或不自觉地用社会偏见评判自己。<span class=\"highlight-text\">例：一位跨性别者每次就医都要预先准备如何解释证件与外表不一致；这份额外的准备本身就是压力来源。</span></td>",
+        "<td data-label=\"边界与局限\">它是解释群体层面健康差异的理论框架，不是诊断，也不能说明某个人的困扰一定源于身份。社会支持、社群联结和应对资源可以起到缓冲作用；把健康差异直接归因于身份本身，则忽略了研究反复指向的社会环境因素。<a href=\"#ref-4\" aria-label=\"参考文献 4\">[4]</a><a href=\"#ref-5\" aria-label=\"参考文献 5\">[5]</a></td>",
+        "<td data-label=\"所属范畴\"><span class=\"badge lv-identity\"><span class=\"badge-dot\"></span>身份与群体</span></td>"
+      ]
+    },
+    {
+      "id": "lgbt_movement",
+      "category": "movement",
+      "rowClass": "row-movement",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-detail-key=\"lgbt_movement\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">LGBTQ+ 权利运动</span><span class=\"concept-en\">LGBTQ+\n                  Rights Movement</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"lgbt_movement\">解析 →</button>\n            </td>",
+        "<td data-label=\"含义与辨析\">\n              围绕性取向、性别认同、性别表达及性征相关的不平等待遇展开的<strong>集体行动与社会网络</strong>，议题包括免受暴力、反歧视、关系与身份的法律承认，以及医疗可及性。参与者、组织及策略会随地区和历史条件变化。<a href=\"#ref-7\" aria-label=\"参考文献 7\">[7]</a>\n            </td>",
+        "<td data-label=\"核心属性\">\n              <div class=\"tag-list\"><span class=\"tag\">权利导向</span><span class=\"tag\">历史进程</span><span class=\"tag\">策略多元</span><span class=\"tag\">非单一组织</span></div>\n            </td>",
+        "<td data-label=\"典型表现\">法律倡导、公共教育、社区互助和集会抗议都可能成为运动的一部分。<span class=\"highlight-text\">例：围绕就业歧视，有人推动规则修改，有人提供法律援助，也有人记录当事人的经历；采取这些行动的人可以合作，也可能对优先事项有分歧。</span></td>",
+        "<td data-label=\"边界与局限\">共同遭遇不平等待遇，不意味着拥有一致的政治主张。研究提示应重视制度环境与健康的关系，但某项政策的效果仍需单独评估，不能由运动名称或参与者身份直接推定。<a href=\"#ref-4\" aria-label=\"参考文献 4\">[4]</a></td>",
+        "<td data-label=\"所属范畴\"><span class=\"badge lv-movement\"><span class=\"badge-dot\"></span>运动与诉求</span></td>"
+      ]
+    },
+    {
+      "id": "pride",
+      "category": "movement",
+      "rowClass": "row-movement",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-detail-key=\"pride\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">骄傲游行 / 可见度</span><span class=\"concept-en\">Pride &amp;\n                  Visibility</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"pride\">解析 →</button>\n            </td>",
+        "<td data-label=\"含义与辨析\">骄傲活动（Pride）结合纪念、抗议、庆祝与社群联结；“骄傲”回应的是身份被污名化的历史。<strong>可见度</strong>则更广，指相关的人与生活经验进入公共视野的程度，并不只由游行体现。<a href=\"#ref-7\" aria-label=\"参考文献 7\">[7]</a></td>",
+        "<td data-label=\"核心属性\">\n              <div class=\"tag-list\"><span class=\"tag\">文化实践</span><span class=\"tag\">可见度策略</span><span class=\"tag\">自愿参与</span><span class=\"tag\">多元形式</span></div>\n            </td>",
+        "<td data-label=\"典型表现\">游行、电影展、纪念活动，以及媒体中对日常生活的呈现。活动日期与形式因地区而异，并非都在六月。<span class=\"highlight-text\">例：有人参与游行，有人更愿意参加小型聚会，还有人不参加公开活动。仅凭参与方式，无法判断其自我接纳或权利立场。</span></td>",
+        "<td data-label=\"边界与局限\">可见度不等于社会接纳，也不保证实际支持；还要看谁被呈现、当事人能否自主决定以及是否安全。商业赞助是否有益，应结合具体的劳动政策、资源投入和活动治理来评价。</td>",
+        "<td data-label=\"所属范畴\"><span class=\"badge lv-movement\"><span class=\"badge-dot\"></span>运动与诉求</span></td>"
+      ]
+    },
+    {
+      "id": "legal_recognition",
+      "category": "movement",
+      "rowClass": "row-movement",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-detail-key=\"legal_recognition\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">法律承认</span><span class=\"concept-en\">Legal\n                  Recognition</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"legal_recognition\">解析 →</button>\n            </td>",
+        "<td data-label=\"含义与辨析\">指法律是否承认、以何种方式承认相关的身份与关系，常见议题包括<strong>同性伴侣关系的登记或婚姻</strong>、法律性别变更、反歧视保护，以及是否将同性性行为入罪。各司法辖区差异很大，相关法律既可能推进，也可能倒退。<a href=\"#ref-14\" aria-label=\"参考文献 14\">[14]</a></td>",
+        "<td data-label=\"核心属性\">\n              <div class=\"tag-list\"><span class=\"tag\">制度层面</span><span class=\"tag\">地区差异</span><span class=\"tag\">可进可退</span><span class=\"tag\">分项评估</span></div>\n            </td>",
+        "<td data-label=\"典型表现\">伴侣能否共同监护子女、就医时能否以家属身份签字；证件上的性别能否变更，又需满足哪些条件。<span class=\"highlight-text\">例：一个地区可能承认同性伴侣登记，却没有就业反歧视保护；“是否友好”无法用一个开关概括。</span></td>",
+        "<td data-label=\"边界与局限\">法律承认不等于社会接纳，纸面上的权利也可能因申请门槛、费用或执行问题而难以使用。有研究发现婚姻平权政策与青少年自杀未遂比例下降相关，但这是群体层面的关联，不能直接推出某一项立法的效果。<a href=\"#ref-13\" aria-label=\"参考文献 13\">[13]</a></td>",
+        "<td data-label=\"所属范畴\"><span class=\"badge lv-movement\"><span class=\"badge-dot\"></span>运动与诉求</span></td>"
+      ]
+    },
+    {
+      "id": "lgbt_org",
+      "category": "org",
+      "rowClass": "row-org",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-detail-key=\"lgbt_org\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">LGBTQ+ 组织</span><span class=\"concept-en\">LGBTQ+\n                  Organizations</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"lgbt_org\">解析 →</button>\n            </td>",
+        "<td data-label=\"含义与辨析\">\n              为 LGBTQ+ 人群开展互助、服务、研究、教育或政策倡导的具体组织，包括正式机构和非正式社群团体。组织有自身的职责、资源与决策方式；“服务某类人群”和“获授权代表某些成员”是不同关系。\n            </td>",
+        "<td data-label=\"核心属性\">\n              <div class=\"tag-list\"><span class=\"tag\">具体行动主体</span><span class=\"tag\">治理与资源</span><span class=\"tag\">特定职责</span><span class=\"tag\">有限代表性</span></div>\n            </td>",
+        "<td data-label=\"典型表现\">法律援助组织、社区中心、同伴互助小组和政策倡导机构。<span class=\"highlight-text\">例：某组织受成员委托提交政策意见，可以在这次授权的范围内代表成员；其服务对象或其他 LGBTQ+ 人士仍可能持不同意见。</span>\n            </td>",
+        "<td data-label=\"边界与局限\">代表性要看授权、参与机制及覆盖范围，服务质量要看资质、保密与实际效果。研究发现，倡导组织往往更关注成员中处境较有利的部分，而身处多重边缘位置的人更容易被忽视。对资金或治理提出有依据的批评属于机构问责；若把问题归咎于整个群体，或夹带身份贬损，则需另行判断。<a href=\"#ref-18\" aria-label=\"参考文献 18\">[18]</a>\n            </td>",
+        "<td data-label=\"所属范畴\"><span class=\"badge lv-org\"><span class=\"badge-dot\"></span>组织与支持</span></td>"
+      ]
+    },
+    {
+      "id": "ally",
+      "category": "org",
+      "rowClass": "row-org",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-detail-key=\"ally\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">盟友 / 支持者</span><span class=\"concept-en\">Ally &amp;\n                  Support</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"ally\">解析 →</button>\n            </td>",
+        "<td data-label=\"含义与辨析\">“盟友”通常指在某项不平等关系中，支持受影响群体的人及其实践。它常用于非 LGBTQ+ 支持者，也可描述<strong>社群内部跨身份的支持</strong>，如顺性别同性恋者支持跨性别者。它既可作为自我称谓，也需要由实际行动体现。</td>",
+        "<td data-label=\"核心属性\">\n              <div class=\"tag-list\"><span class=\"tag\">关系与实践</span><span class=\"tag\">具体支持</span><span class=\"tag\">尊重自主</span><span class=\"tag\">持续调整</span></div>\n            </td>",
+        "<td data-label=\"典型表现\">维护保密边界、回应歧视、协助获得资源，并让当事人参与与自己有关的决定。<span class=\"highlight-text\">例：朋友向你出柜后，你先确认哪些信息可以对谁说，再商量需要什么支持；支持无需以公开替对方发声为前提。</span></td>",
+        "<td data-label=\"边界与局限\">自称盟友、公开表态与让对方实际感到被支持并非同一回事。社会支持研究总体发现其与较少心理困扰相关，但不能据此认定某种“盟友行为”必然有效。<a href=\"#ref-6\" aria-label=\"参考文献 6\">[6]</a></td>",
+        "<td data-label=\"所属范畴\"><span class=\"badge lv-org\"><span class=\"badge-dot\"></span>组织与支持</span></td>"
+      ]
+    },
+    {
+      "id": "affirming_care",
+      "category": "org",
+      "rowClass": "row-org",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-detail-key=\"affirming_care\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">肯定性支持 / 扭转治疗</span><span class=\"concept-en\">Affirming\n                  Care &amp; Conversion Practices</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"affirming_care\">解析 →</button>\n            </td>",
+        "<td data-label=\"含义与辨析\"><strong>肯定性支持</strong>把多元的性取向与性别认同视为人类的正常差异，目标是协助当事人应对其自身提出的困扰与处境；“扭转治疗”（又称转化治疗）则泛指以改变或压抑性取向、性别认同为目标的做法，实施者可能是医疗、宗教或家庭等不同主体。<a href=\"#ref-15\" aria-label=\"参考文献 15\">[15]</a><a href=\"#ref-17\" aria-label=\"参考文献 17\">[17]</a></td>",
+        "<td data-label=\"核心属性\">\n              <div class=\"tag-list\"><span class=\"tag\">服务取向</span><span class=\"tag\">当事人主导</span><span class=\"tag\">目标之别</span><span class=\"tag\">专业共识</span></div>\n            </td>",
+        "<td data-label=\"典型表现\">肯定性的咨询围绕当事人关心的议题展开，如家庭关系、焦虑或身份探索，不预设结局；扭转做法则可能以“矫正”为名，借助说教、羞辱、隔离或强制手段。<span class=\"highlight-text\">例：同样是“聊聊你的困惑”，一种是陪对方弄清自己想要什么，另一种是事先决定了“正确答案”。</span></td>",
+        "<td data-label=\"边界与局限\">肯定性支持不等于替人确定身份或推动某种医疗决定，探索与不确定同样应被尊重。扭转做法的伤害证据多来自回忆式横断面调查，不能单独证明因果；但多个专业组织与联合国独立专家都认为它缺乏依据，并可能造成伤害。<a href=\"#ref-15\" aria-label=\"参考文献 15\">[15]</a><a href=\"#ref-16\" aria-label=\"参考文献 16\">[16]</a></td>",
+        "<td data-label=\"所属范畴\"><span class=\"badge lv-org\"><span class=\"badge-dot\"></span>组织与支持</span></td>"
+      ]
+    },
+    {
+      "id": "political_correctness",
+      "category": "norm",
+      "rowClass": "row-norm",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-detail-key=\"political_correctness\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">政治正确</span><span class=\"concept-en\">Political\n                  Correctness</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"political_correctness\">解析\n                →</button>\n            </td>",
+        "<td data-label=\"含义与辨析\">“政治正确”是含义随语境变化、常带褒贬的<strong>公共话语标签</strong>：有人用它指减少污名的表达规范，有人用它批评感受到的言论约束。使用这个词时，需要说明具体指称的是礼貌惯例、机构规则，还是法律要求。<a href=\"#ref-19\" aria-label=\"参考文献 19\">[19]</a></td>",
+        "<td data-label=\"核心属性\">\n              <div class=\"tag-list\"><span class=\"tag\">争议标签</span><span class=\"tag\">语境依赖</span><span class=\"tag\">规范来源不同</span><span class=\"tag\">需具体界定</span></div>\n            </td>",
+        "<td data-label=\"典型表现\">称谓争议、机构语言指引和对表达边界的讨论，都可能被冠以这一标签。<span class=\"highlight-text\">例：私下商量如何称呼，与单位处理持续的针对性贬损，是不同层次的问题；把两者都称作“政治正确”会遗漏关键差别。</span>\n            </td>",
+        "<td data-label=\"边界与局限\">说某项要求“政治正确”，既不能证明它合理，也不能证明它无理。应分别核对其目的、证据、适用范围和执行方式；法律责任还取决于司法辖区及具体事实，不能由标签直接判断。</td>",
+        "<td data-label=\"所属范畴\"><span class=\"badge lv-norm\"><span class=\"badge-dot\"></span>规范与争议</span></td>"
+      ]
+    },
+    {
+      "id": "cancel_culture",
+      "category": "norm",
+      "rowClass": "row-norm",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-detail-key=\"cancel_culture\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">取消文化 / 问责</span><span class=\"concept-en\">Cancel\n                  Culture &amp; Accountability</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"cancel_culture\">解析 →</button>\n            </td>",
+        "<td data-label=\"含义与辨析\">\n              “取消文化”是对公开谴责、抵制、撤邀或终止合作等现象的争议性统称，不同研究与讨论采用的定义并不一致。“问责”强调说明行为、承担责任并处理后果，可以包括纠正与修复，两者范围并不重合。<a href=\"#ref-8\" aria-label=\"参考文献 8\">[8]</a><a href=\"#ref-9\" aria-label=\"参考文献 9\">[9]</a>\n            </td>",
+        "<td data-label=\"核心属性\">\n              <div class=\"tag-list\"><span class=\"tag\">定义有争议</span><span class=\"tag\">非 LGBTQ+ 专属</span><span class=\"tag\">行动须区分</span><span class=\"tag\">程序与后果</span></div>\n            </td>",
+        "<td data-label=\"典型表现\">公众批评、消费者抵制、平台限制账号、雇主处分，涉及不同主体和权力。<span class=\"highlight-text\">例：要求澄清事实、撤回一次邀请和组织持续骚扰，在手段与后果上差异很大；不能仅凭“取消”或“问责”的说法认定其性质。</span>\n            </td>",
+        "<td data-label=\"边界与局限\">感到“不敢说”、实际受到处分和遭遇威胁是不同结果，研究时需要分别测量。评价事件则要核实证据、程序、回应是否相称及修复空间。网络热度既不代表群体共识，也不等于伤害或责任的大小。</td>",
+        "<td data-label=\"所属范畴\"><span class=\"badge lv-norm\"><span class=\"badge-dot\"></span>规范与争议</span></td>"
+      ]
+    },
+    {
+      "id": "sexual_prejudice",
+      "category": "norm",
+      "rowClass": "row-norm",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-detail-key=\"sexual_prejudice\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">恐同 / 恐跨</span><span class=\"concept-en\">Homophobia,\n                  Transphobia &amp; Sexual Prejudice</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"sexual_prejudice\">解析 →</button>\n            </td>",
+        "<td data-label=\"含义与辨析\">“恐同”“恐跨”是日常及部分研究中对同性恋者、跨性别者的敌意、贬低与歧视的概括性说法。研究术语需区分对象与层次：“性偏见”（sexual prejudice）通常指基于性取向的负面态度；针对跨性别者的偏见与歧视，可用“反跨性别偏见／污名”（anti-trans prejudice/stigma）等概念描述。制度与文化层面的不平等，还需区分异性恋主义、顺性别主义或结构性污名，不能全部归为个人态度。<a href=\"#ref-12\" aria-label=\"参考文献 12\">[12]</a><a href=\"#ref-20\" aria-label=\"参考文献 20\">[20]</a></td>",
+        "<td data-label=\"核心属性\">\n              <div class=\"tag-list\"><span class=\"tag\">态度与制度</span><span class=\"tag\">不止恐惧</span><span class=\"tag\">程度有别</span><span class=\"tag\">可以改变</span></div>\n            </td>",
+        "<td data-label=\"典型表现\">贬损性玩笑、拒绝提供服务、家庭排斥和针对他们的暴力，也包括默认人人都是异性恋或顺性别的制度安排。<span class=\"highlight-text\">例：表格只提供“丈夫 / 妻子”选项，不一定出于敌意，却同样会把一部分家庭排除在外。</span></td>",
+        "<td data-label=\"边界与局限\">反对某项政策，不自动等于偏见；以“只是观点”为偏见性言行辩护，也不能抹去其影响。判断时应看具体言行、对象与后果，而不是只看用了哪个标签。<a href=\"#ref-12\" aria-label=\"参考文献 12\">[12]</a></td>",
+        "<td data-label=\"所属范畴\"><span class=\"badge lv-norm\"><span class=\"badge-dot\"></span>规范与争议</span></td>"
+      ]
+    }
+  ],
+  "details": {
+    "lgbt_population": {
+      "title": "LGBTQ+ 群体",
+      "en": "LGBTQ+ Population",
+      "lv": "lv-identity",
+      "badge": "身份与群体",
+      "sections": [
+        {
+          "h": "先分清四个维度",
+          "p": "性取向涉及性或浪漫吸引的模式，研究时常分别测量吸引、行为和身份标签；三者不一定完全对应。性别认同是一个人对自身性别的认识，性别表达是服饰、称谓等呈现方式，性征则包括染色体、激素、生殖解剖和第二性征等身体特征。仅凭外表、伴侣或某一种性征，无法可靠推定其余维度。[1]"
+        },
+        {
+          "h": "缩写的范围取决于语境",
+          "p": "Q 可指酷儿（queer），也可指仍在探索性取向或性别认同（questioning）；“+”常涵盖无性恋、泛性恋、非二元等身份。在 LGBTQIA+ 等写法中，I 通常指间性，A 常指无性恋、无浪漫倾向等。间性首先涉及性征变异，不等同于某种性取向或非二元性别。不同文化与个人对这些词的使用有差异，不能替当事人指定标签。[1]"
+        },
+        {
+          "h": "研究分组不等于个人自称",
+          "p": "调查可能按吸引、行为或自我认同划分性少数人群，因此不同研究中的人数和比例未必能直接比较。有同性性行为的人未必自称同性恋或双性恋，间性者也未必认同 LGBTQ+。理解数据时，要先看研究问了什么、纳入了谁，以及哪些人没有被覆盖。[1]"
+        },
+        {
+          "h": "身份不替代健康与立场判断",
+          "p": "LGBTQ+ 身份本身不是精神疾病诊断。WHO 明确将 ICD-11 的性别不一致移出精神和行为障碍章节；医疗需求仍需针对个人评估。[2] 同样，个别人的发言不能代表整个群体；把群体层面的统计关系直接套用到某个个体，则可能犯生态学谬误。身份标签不能替代对一个人的了解。"
+        }
+      ]
+    },
+    "coming_out": {
+      "title": "出柜 / 自我认同",
+      "en": "Coming Out & Identity",
+      "lv": "lv-identity",
+      "badge": "身份与群体",
+      "sections": [
+        {
+          "h": "认识自己与告诉别人，是两件事",
+          "p": "日常语言有时把认识、接纳与披露身份都称为“出柜历程”，但研究时需要分开。一个人可以接纳自己而选择保密，也可能已经向别人披露，却仍在整理自己的感受。这些过程没有人人适用的先后顺序，也不能用公开程度来判断身份是否确定。"
+        },
+        {
+          "h": "近期研究发现了什么",
+          "p": "一项 2026 年刊载、2025 年在线发表的系统综述整合了 95 项研究，其中 18 项为纵向定量研究、77 项为质性研究。纵向研究多数提示披露后心理健康有所改善，但质性研究也呈现了恐惧、他人回应和社会处境带来的不同经历。结果受文化与社会经济条件影响，不能推出“每个人现在出柜都会更好”。[3]"
+        },
+        {
+          "h": "披露是持续的隐私协商",
+          "p": "披露可以只发生在某段关系中，也可能在换工作、建立新关系后需要重新考虑。不披露、主动隐藏和他人已经知情并非简单的两端。决定披露前，现实中的安全、经济依赖、保密条件与可获得的支持都值得考虑；朋友或机构也不应把知悉身份当成可以继续转告的授权。"
+        }
+      ]
+    },
+    "minority_stress": {
+      "title": "污名 / 少数群体压力",
+      "en": "Stigma & Minority Stress",
+      "lv": "lv-identity",
+      "badge": "身份与群体",
+      "sections": [
+        {
+          "h": "压力从哪里来",
+          "p": "Meyer 在 2003 年的经典综述中区分了两类来源：“远端”指歧视、拒绝和暴力等外部事件；“近端”指由此引发的内部过程，包括预期被拒绝、隐藏身份，以及把社会的负面看法内化。框架同时强调，社群联结与应对资源可以缓冲这些压力。[10]"
+        },
+        {
+          "h": "性别少数的版本",
+          "p": "Hendricks 与 Testa 在 2012 年把这一模型用于与跨性别及性别不一致者相关的临床工作，补充了与性别相关的歧视、拒绝与暴力，以及身份不被承认等来源，例如被持续误称、证件与自我认同不一致。[11]"
+        },
+        {
+          "h": "怎样读相关研究",
+          "p": "结构性污名研究把视线从个人转向法律、政策与社会态度，元分析发现这些环境指标与健康结果相关。[4][5] 这些都是群体层面的关联；理解某个人的处境，仍需了解其具体经历。这一框架也不是要把相关人群描述为脆弱的，许多人在同样的处境中发展出韧性与互助。"
+        }
+      ]
+    },
+    "lgbt_movement": {
+      "title": "LGBTQ+ 权利运动",
+      "en": "LGBTQ+ Rights Movement",
+      "lv": "lv-movement",
+      "badge": "运动与诉求",
+      "sections": [
+        {
+          "h": "运动由多种行动连接起来",
+          "p": "社会运动可以包含组织、松散网络和个人行动，既有协商、教育与服务，也有抗议和诉讼。1969 年石墙事件是美国相关历史的重要节点，但不是全球运动的唯一起点。不同地区的法律条件、宗教、家庭制度与殖民历史，会影响议题与行动方式。"
+        },
+        {
+          "h": "共同议题不等于共同策略",
+          "p": "即使都关注减少歧视，参与者也可能对优先事项、合作对象和表达方式有不同判断。经典运动研究讨论了身份何时被突出、何时被弱化，以及这些选择与政治环境的关系。[7] 评价策略需要看目标、资源、风险和结果；存在多种策略，并不意味着它们在任何情境下都同样有效。"
+        },
+        {
+          "h": "公共卫生研究为何关注制度",
+          "p": "2025 年一项元分析综合了 82 篇研究，发现通过法律、政策和社会态度等客观指标测量的结构性污名，与 LGBTQ+ 人群较差的健康结果相关。部分研究采用纵向或准实验设计，使对环境影响的判断更有依据；但具体政策、群体与健康结局仍有差异，不能把整体关联直接换算成任何一项倡议的效果。[4]"
+        }
+      ]
+    },
+    "pride": {
+      "title": "骄傲游行 / 可见度",
+      "en": "Pride & Visibility",
+      "lv": "lv-movement",
+      "badge": "运动与诉求",
+      "sections": [
+        {
+          "h": "骄傲活动与可见度并不等同",
+          "p": "Pride 可以同时承载纪念、抗议、庆祝与相互支持。可见度还包括影视呈现、新闻报道和日常生活中的公开身份。游行的热度、媒体曝光量、公众态度与制度保护是不同指标，不能用其中一个替代其余几个。"
+        },
+        {
+          "h": "被看见之后发生什么，同样重要",
+          "p": "公开活动可以为一些人提供联结和表达的机会，也可能带来被识别、骚扰或隐私失控的风险。社会支持与较少心理困扰相关，并不等于任何公开活动都有同样的健康效果。[6] 评估活动时，还需了解参与者是否感到安全、被接纳，以及哪些人的经历没有被呈现。"
+        },
+        {
+          "h": "参与方式和商业合作都要具体看",
+          "p": "有人偏好大型活动，有人选择小范围互助，也有人不参与。对赞助或商业化的评价，可以落实到员工待遇、资金流向、无障碍安排和参与者决策权等问题。单凭彩虹标识不能确认实际支持，单凭商业合作也不足以判断活动的全部价值。"
+        }
+      ]
+    },
+    "legal_recognition": {
+      "title": "法律承认",
+      "en": "Legal Recognition",
+      "lv": "lv-movement",
+      "badge": "运动与诉求",
+      "sections": [
+        {
+          "h": "承认的不是一件事",
+          "p": "ILGA World 的全球法律追踪把相关法律分为多个类别，如同性性行为入罪、反歧视保护、伴侣关系承认和法律性别承认，并分别统计。一个地区可能在某一项上推进，在另一项上维持原状甚至倒退；比较不同地区时，应说明比较的是哪一项。[14]"
+        },
+        {
+          "h": "研究如何看法律与健康",
+          "p": "Raifman 等人在 2017 年使用美国 1999—2015 年的青少年风险行为调查数据，比较陆续实现婚姻平权的州与未实现的州，发现政策实施后高中生自杀未遂比例相对下降约 7%，在性少数学生中约为 14%。这一设计让政策关联的判断更有依据，但作者也指出，它不能确定背后的具体机制。[13]"
+        },
+        {
+          "h": "条文之外还要看执行",
+          "p": "权利能否实际使用，取决于申请条件、费用、行政裁量与执法情况；法律性别变更是否要求医疗程序，各地差异也很大。了解某地现状时，宜查阅最新的官方或专业数据库，避免引用过时的数字。"
+        }
+      ]
+    },
+    "lgbt_org": {
+      "title": "LGBTQ+ 组织",
+      "en": "LGBTQ+ Organizations",
+      "lv": "lv-org",
+      "badge": "组织与支持",
+      "sections": [
+        {
+          "h": "先看组织承担什么工作",
+          "p": "社区互助、法律援助、心理服务与政策倡导需要的能力和责任不同。志愿者同伴支持不能自动等同于专业诊疗，提供诊疗的服务也应具备相应资质。一个组织可以专注某项需求，不必同时承担服务与倡导的全部职能。"
+        },
+        {
+          "h": "代表谁，需要说明依据",
+          "p": "成员选举、议题授权、公开咨询与服务对象反馈，可以提供不同程度的代表性依据。组织规模或媒体曝光量本身不能替代这些程序；接受某项服务，也不代表赞同该组织的全部主张。对于某项声明，准确的说法通常是“该组织认为”，而非“LGBTQ+ 群体认为”。Strolovitch 对美国 286 个倡导组织的研究还发现，组织往往更优先回应成员中处境较有利者的议题，而身处多重边缘位置的子群体更容易被忽视。[18]"
+        },
+        {
+          "h": "问责应围绕可核查的事实",
+          "p": "评价组织可以查看资金使用、利益冲突、服务质量、投诉渠道和隐私保护。调查或披露治理问题时，也应保护服务对象的敏感信息。合理批评与歧视并不能凭批评者的一句自我说明来区分，需要看是否有事实依据、是否采用一致标准，以及是否把具体问题扩大为身份贬损。"
+        }
+      ]
+    },
+    "ally": {
+      "title": "盟友 / 支持者",
+      "en": "Ally & Support",
+      "lv": "lv-org",
+      "badge": "组织与支持",
+      "sections": [
+        {
+          "h": "盟友是一种有具体对象的关系",
+          "p": "一个人可能在某个维度受到边缘化，在另一个维度拥有更多资源或话语空间。因此，LGBTQ+ 人士也可以成为其他子群体的盟友。自称盟友可以表达承诺，但对方是否实际获得支持，还要看保密、资源、沟通方式与行动后果。"
+        },
+        {
+          "h": "支持的价值有研究依据，也有边界",
+          "p": "2026 年一项元分析综合了 253 项研究，发现亲友、伴侣、学校或工作环境中的支持，与较少的抑郁、焦虑等心理困扰相关。该分析汇总的是横断面关联，不能确定因果方向，也没有直接检验“盟友”标签的效果。更准确的结论是：支持与心理健康有关，具体支持措施仍需评估。[6]"
+        },
+        {
+          "h": "把支持落实到对方需要的事",
+          "p": "具体支持可以是尊重称谓、守住保密边界、协助处理歧视，或帮助联系所需资源。公开发声是否合适，要考虑当事人的意愿与处境。发生误解时，可以确认问题、简短更正并调整行为；善意值得考虑，但并不能代替对实际影响的回应。"
+        }
+      ]
+    },
+    "affirming_care": {
+      "title": "肯定性支持 / 扭转治疗",
+      "en": "Affirming Care & Conversion Practices",
+      "lv": "lv-org",
+      "badge": "组织与支持",
+      "sections": [
+        {
+          "h": "分歧在于目标",
+          "p": "美国心理学会 2015 年发布的跨性别与性别不一致者心理实践指南，要求从业者理解性别多样性、尊重当事人的自我认同，并关注歧视带来的压力。[17] 肯定性支持的关键不在于给出某种结论，而在于不把某种身份预设为需要消除的问题；当事人仍在探索时，同样可以获得支持。"
+        },
+        {
+          "h": "伤害证据来自哪里",
+          "p": "Turban 等人在 2020 年分析了 2015 年美国跨性别调查中 27,715 名成人的数据：回忆曾经历性别认同扭转的受访者，终生自杀未遂的几率约为未经历者的两倍，10 岁前经历者约为四倍。研究依赖回忆且为横断面设计，不能确定因果，但与其他研究和专业共识的方向一致。[16]"
+        },
+        {
+          "h": "国际层面的判断",
+          "p": "联合国性取向和性别认同问题独立专家 2020 年的专题报告指出，这类做法都基于“一个人的性取向或性别认同可以且应当被改变”的前提，本质上具有贬低性和歧视性；视所造成痛苦的严重程度，可能构成酷刑或残忍、不人道、有辱人格的待遇。报告建议各国予以禁止。[15]"
+        }
+      ]
+    },
+    "political_correctness": {
+      "title": "政治正确",
+      "en": "Political Correctness",
+      "lv": "lv-norm",
+      "badge": "规范与争议",
+      "sections": [
+        {
+          "h": "先明确争论的是哪一项要求",
+          "p": "“政治正确”没有跨语境统一的操作性定义。讨论时，可以把它换成更具体的问题：希望使用什么称谓？谁制定了规则？规则约束什么行为？违反后会有什么后果？这些信息决定了讨论的是人际礼貌、组织治理还是法律权利。"
+        },
+        {
+          "h": "语言规范需要放回使用情境",
+          "p": "同一个词在不同地区、世代或关系中可能有不同含义；当事人的自称也未必适合陌生人用来称呼整个群体。不确定时，可以在合适且不迫使对方公开身份的场合询问。一次口误、反复无视更正和针对性贬损，不能只按用了哪个词来归类。"
+        },
+        {
+          "h": "经验问题与规范判断需要分清",
+          "p": "研究可以考察某种表达与归属感、歧视经历或表达意愿的关系；一项要求是否公平、限制是否适当，还涉及伦理、程序和适用法律。对规范提出具体质疑，并不自动等于反对平等；声称“没有恶意”，也不能自动排除实际伤害或责任。"
+        },
+        {
+          "h": "态度本身也有不同成分",
+          "p": "即使在心理测量中，“政治正确”也需要先拆分再研究。Strauts 与 Blanton 2015 年编制的量表，把人们对政治正确的关注分为两个部分：听到冒犯性表达时的情绪反应，以及主动纠正他人的倾向。同一个标签之下，个人在意的方面可能并不相同。[19]"
+        }
+      ]
+    },
+    "cancel_culture": {
+      "title": "取消文化 / 问责",
+      "en": "Cancel Culture & Accountability",
+      "lv": "lv-norm",
+      "badge": "规范与争议",
+      "sections": [
+        {
+          "h": "同一个标签可能指不同现象",
+          "p": "有研究从数字问责与公共话语的历史出发讨论“取消”，也有研究调查人们是否感到观点不受欢迎、因而不愿表达。[8][9] 这些研究对象并不相同。感知到表达压力值得研究，但它不能直接当成实际撤职、封禁或骚扰的发生率，更不能说明某个身份群体支持这些行为。"
+        },
+        {
+          "h": "先核实行动，再讨论是否相称",
+          "p": "公开批评、停止消费、平台处分、雇主决定和法律制裁，具有不同的权力来源及程序要求。评价时需要核实原始信息与上下文、是否给出理由、是否有回应或申诉机会，以及后果与已证实的行为是否相称。批评有事实依据，也不意味着任何回应手段都合理。"
+        },
+        {
+          "h": "问责可以包含纠正与修复",
+          "p": "更正错误、停止伤害、补偿损失和调整制度，都可能是问责的一部分。对话是否适合，要考虑安全、权力关系和当事人意愿；不能要求受影响者以原谅或接触来证明其合理。威胁、泄露隐私和持续骚扰，也不会因为被称作“问责”就获得正当性。"
+        }
+      ]
+    },
+    "sexual_prejudice": {
+      "title": "恐同 / 恐跨",
+      "en": "Homophobia, Transphobia & Sexual Prejudice",
+      "lv": "lv-norm",
+      "badge": "规范与争议",
+      "sections": [
+        {
+          "h": "为什么研究者常说“性偏见”",
+          "p": "“恐同”一词广泛流传，但“恐惧”并不能概括所有负面态度，也容易让人误以为其动机只有害怕。Herek 与 McLemore 使用“性偏见”（sexual prejudice）指基于性取向的负面态度，不预设其心理动机；这一概念主要讨论女同性恋、男同性恋和双性恋人群，并非针对跨性别者偏见的通用名称。[12] 反跨性别污名研究则强调，应按其具体对象与层次单独界定相关构念，不能直接照搬性少数研究工具。[20]"
+        },
+        {
+          "h": "个人态度与制度安排是不同层次",
+          "p": "个人偏见是一层；法律、政策和默认流程中的不平等是另一层，后者即使没有个人敌意也能持续运作。针对跨性别者的污名研究还会区分制度、互动和个体层面；LGBTQ+ 健康研究则考察结构性污名与健康的关联。[4][20] 区分层次，有助于找到对应的改变途径：个人层面可以借助接触与对话，制度层面则需要修改规则。"
+        },
+        {
+          "h": "如何讨论具体事件",
+          "p": "指出某个言行带有偏见，是对行为的评价，并非对一个人的全面定性；反过来，“我没有恶意”也不能抹去实际影响。上述综述还讨论了群体间接触等可能促使人们减少偏见的因素，说明改变是可能的，但具体干预的效果仍需单独评估。[12]"
+        }
+      ]
+    }
+  },
+  "panels": [
+    {
+      "icon": "🔀",
+      "title": "LGBTQ+ ≠ 运动",
+      "textHtml": "身份描述一个人如何理解自己，运动涉及围绕议题的集体行动。一个人是否参与、支持哪些主张，需要了解其实际表达，不能从身份标签直接推定。"
+    },
+    {
+      "icon": "🏛️",
+      "title": "组织代表性有范围",
+      "textHtml": "组织可以获得成员授权，也可以汇集诉求，但需要说明代表谁、经过什么程序。核查其资金和治理有助于问责；把机构问题扩大为整个群体的特征，则是另一回事。"
+    },
+    {
+      "icon": "💬",
+      "title": "语言、规则与权利",
+      "textHtml": "礼貌称谓、机构规范和法律权利彼此相关，但依据与约束力不同。讨论争议时，说清具体要求、行为和影响，比笼统归为“政治正确”更有助于判断。"
+    },
+    {
+      "icon": "📢",
+      "title": "问责要落实到行为",
+      "textHtml": "批评、抵制、机构处分与骚扰不能混为一谈。判断具体事件，需要同时考虑事实、各方权力、程序和后果；任何一方使用的标签都不能代替这些核查。"
+    }
+  ],
+  "extraSectionsHtml": [],
+  "disclaimersHtml": [
+    "<div class=\"disclaimer-box\">\n      <strong>概念之间有关联，但不能互相替代：</strong>身份可能影响一个人面临怎样的社会处境，却不能替代其观点；组织和运动可以汇集诉求，却需要说明代表范围。这四层是便于讨论的划分，并不是相互隔绝的领域，也不是一套经过验证的心理分类。<br><br>\n      <strong>近期研究补充：</strong>2025 年的综述与元分析发现，结构性污名，即制度和社会环境中限制机会、资源与福祉的条件，与 LGBTQ+ 人群较差的健康结果相关。2026 年针对跨性别与非二元人群的元分析，也发现结构、人际和个体层面的污名与较差健康相关。这与表中“污名 / 少数群体压力”的框架方向一致，提示需要同时关注社会环境和个人支持，但不能用群体关联解释每个人的困扰，更不能把身份本身视为疾病。<a href=\"#ref-2\" aria-label=\"参考文献 2\">[2]</a><a href=\"#ref-4\" aria-label=\"参考文献 4\">[4]</a><a href=\"#ref-5\" aria-label=\"参考文献 5\">[5]</a>\n    </div>"
+  ],
+  "references": {
+    "title": "参考文献",
+    "leadHtml": "共识报告用于界定概念，研究用于说明关联，权利与程序判断还需伦理和法律依据。表内例子不是研究个案。",
+    "summaryLabel": "查看文献（20 条）",
+    "itemsHtml": [
+      {
+        "id": "ref-1",
+        "html": "National Academies of Sciences, Engineering, and Medicine. (2022). <a href=\"https://www.nationalacademies.org/read/26424/chapter/1\" target=\"_blank\" rel=\"noopener noreferrer\">Measuring Sex, Gender Identity, and Sexual Orientation.</a> <span class=\"reference-note\">共识报告；参见第 2、5—7 章，测量建议主要面向美国。</span>"
+      },
+      {
+        "id": "ref-2",
+        "html": "World Health Organization. (无日期). <a href=\"https://www.who.int/standards/classifications/frequently-asked-questions/gender-incongruence-and-transgender-health-in-the-icd\" target=\"_blank\" rel=\"noopener noreferrer\">Gender incongruence and transgender health in the ICD.</a> <span class=\"reference-note\">ICD-11 分类说明；性别多元身份本身不属于精神疾病。</span>"
+      },
+      {
+        "id": "ref-3",
+        "html": "Wainipitapong, S., et al. (2026). <a href=\"https://doi.org/10.1080/00918369.2025.2540371\" target=\"_blank\" rel=\"noopener noreferrer\">LGBTQ+ Identity Disclosure and Mental Health Outcomes: A Systematic Review of Qualitative and Longitudinal Quantitative Studies.</a> <em>Journal of Homosexuality.</em> <span class=\"reference-note\">系统综述；披露效果依赖社会文化环境，不是统一的出柜建议。</span>"
+      },
+      {
+        "id": "ref-4",
+        "html": "Lattanner, M. R., et al. (2025). <a href=\"https://doi.org/10.1146/annurev-publhealth-071723-013336\" target=\"_blank\" rel=\"noopener noreferrer\">State of the Science of Structural Stigma and LGBTQ+ Health: Meta-Analytic Evidence, Research Gaps, and Future Directions.</a> <em>Annual Review of Public Health.</em> <span class=\"reference-note\">元分析；综合多种研究设计，研究间仍有未解释的差异。</span>"
+      },
+      {
+        "id": "ref-5",
+        "html": "Huynh, K. D., et al. (2026). <a href=\"https://doi.org/10.1037/amp0001630\" target=\"_blank\" rel=\"noopener noreferrer\">A systematic review and meta-analysis of the associations between structural, interpersonal, and individual stigma and health outcomes for transgender and nonbinary people.</a> <em>American Psychologist.</em> <span class=\"reference-note\">元分析；跨性别与非二元人群的关联不等于个体因果。</span>"
+      },
+      {
+        "id": "ref-6",
+        "html": "Katz, B. A., et al. (2026). <a href=\"https://doi.org/10.1016/j.cpr.2025.102686\" target=\"_blank\" rel=\"noopener noreferrer\">Social support and internalizing psychopathology among sexual and gender minority individuals: A meta-analysis.</a> <em>Clinical Psychology Review.</em> <span class=\"reference-note\">横断面关联的元分析；社会支持不限于盟友支持，也不直接证明干预效果。</span>"
+      },
+      {
+        "id": "ref-7",
+        "html": "Bernstein, M. (1997). <a href=\"https://doi.org/10.1086/231250\" target=\"_blank\" rel=\"noopener noreferrer\">Celebration and Suppression: The Strategic Uses of Identity by the Lesbian and Gay Movement.</a> <em>American Journal of Sociology.</em> <span class=\"reference-note\">运动策略的历史研究；不代表今天所有地区与群体。</span>"
+      },
+      {
+        "id": "ref-8",
+        "html": "Clark, M. D. (2020). <a href=\"https://doi.org/10.1177/2057047320961562\" target=\"_blank\" rel=\"noopener noreferrer\">DRAG THEM: A brief etymology of so-called “cancel culture”.</a> <em>Communication and the Public.</em> <span class=\"reference-note\">术语史与理论讨论；不研究发生率或因果效果。</span>"
+      },
+      {
+        "id": "ref-9",
+        "html": "Norris, P. (2023). <a href=\"https://doi.org/10.1177/00323217211037023\" target=\"_blank\" rel=\"noopener noreferrer\">Cancel Culture: Myth or Reality?</a> <em>Political Studies.</em> <span class=\"reference-note\">政治学者的表达感知调查；不能推算公众受处分频率或 LGBTQ+ 人群态度。</span>"
+      },
+      {
+        "id": "ref-10",
+        "html": "Meyer, I. H. (2003). <a href=\"https://doi.org/10.1037/0033-2909.129.5.674\" target=\"_blank\" rel=\"noopener noreferrer\">Prejudice, Social Stress, and Mental Health in Lesbian, Gay, and Bisexual Populations: Conceptual Issues and Research Evidence.</a> <em>Psychological Bulletin.</em> <span class=\"reference-note\">少数群体压力模型的经典综述；早期研究多基于美国样本。</span>"
+      },
+      {
+        "id": "ref-11",
+        "html": "Hendricks, M. L., &amp; Testa, R. J. (2012). <a href=\"https://doi.org/10.1037/a0029597\" target=\"_blank\" rel=\"noopener noreferrer\">A Conceptual Framework for Clinical Work with Transgender and Gender Nonconforming Clients: An Adaptation of the Minority Stress Model.</a> <em>Professional Psychology: Research and Practice.</em> <span class=\"reference-note\">理论框架文章，用于指导临床工作，并非实证检验。</span>"
+      },
+      {
+        "id": "ref-12",
+        "html": "Herek, G. M., &amp; McLemore, K. A. (2013). <a href=\"https://doi.org/10.1146/annurev-psych-113011-143826\" target=\"_blank\" rel=\"noopener noreferrer\">Sexual Prejudice.</a> <em>Annual Review of Psychology.</em> <span class=\"reference-note\">综述；主要讨论美国异性恋者对性少数的态度，较少涉及跨性别议题。</span>"
+      },
+      {
+        "id": "ref-13",
+        "html": "Raifman, J., et al. (2017). <a href=\"https://doi.org/10.1001/jamapediatrics.2016.4529\" target=\"_blank\" rel=\"noopener noreferrer\">Difference-in-Differences Analysis of the Association Between State Same-Sex Marriage Policies and Adolescent Suicide Attempts.</a> <em>JAMA Pediatrics.</em> <span class=\"reference-note\">美国州级准实验分析；显示关联，未确定具体机制。</span>"
+      },
+      {
+        "id": "ref-14",
+        "html": "ILGA World. (2024). <a href=\"https://ilga.org/resources/laws-on-us-global-overview-2024/\" target=\"_blank\" rel=\"noopener noreferrer\">Laws on Us: A Global Overview of Legal Progress and Backtracking on SOGIESC.</a> <span class=\"reference-note\">全球法律追踪报告；各国法律变化较快，具体现状请以最新数据库为准。</span>"
+      },
+      {
+        "id": "ref-15",
+        "html": "Madrigal-Borloz, V. (2020). <a href=\"https://digitallibrary.un.org/record/3870697\" target=\"_blank\" rel=\"noopener noreferrer\">Practices of So-called “Conversion Therapy”: Report of the Independent Expert on Protection against Violence and Discrimination Based on Sexual Orientation and Gender Identity (A/HRC/44/53).</a> United Nations Human Rights Council. <span class=\"reference-note\">联合国人权专题报告；属于规范与政策判断，不是临床研究。</span>"
+      },
+      {
+        "id": "ref-16",
+        "html": "Turban, J. L., et al. (2020). <a href=\"https://doi.org/10.1001/jamapsychiatry.2019.2285\" target=\"_blank\" rel=\"noopener noreferrer\">Association Between Recalled Exposure to Gender Identity Conversion Efforts and Psychological Distress and Suicide Attempts Among Transgender Adults.</a> <em>JAMA Psychiatry.</em> <span class=\"reference-note\">基于 2015 年美国跨性别调查的横断面分析；暴露信息依赖回忆。</span>"
+      },
+      {
+        "id": "ref-17",
+        "html": "American Psychological Association. (2015). <a href=\"https://doi.org/10.1037/a0039906\" target=\"_blank\" rel=\"noopener noreferrer\">Guidelines for Psychological Practice with Transgender and Gender Nonconforming People.</a> <em>American Psychologist.</em> <span class=\"reference-note\">专业实践指南；适用于美国执业背景，其他地区需结合当地规范。</span>"
+      },
+      {
+        "id": "ref-18",
+        "html": "Strolovitch, D. Z. (2007). <a href=\"https://press.uchicago.edu/ucp/books/book/chicago/A/bo5378434.html\" target=\"_blank\" rel=\"noopener noreferrer\">Affirmative Advocacy: Race, Class, and Gender in Interest Group Politics.</a> University of Chicago Press. <span class=\"reference-note\">美国倡导组织调查与访谈；讨论多重边缘群体的代表性，不限于 LGBTQ+ 组织。</span>"
+      },
+      {
+        "id": "ref-19",
+        "html": "Strauts, E., &amp; Blanton, H. (2015). <a href=\"https://doi.org/10.1016/j.paid.2015.02.012\" target=\"_blank\" rel=\"noopener noreferrer\">That’s Not Funny: Instrument Validation of the Concern for Political Correctness Scale.</a> <em>Personality and Individual Differences.</em> <span class=\"reference-note\">量表编制研究；样本与测量基于美国语境。</span>"
+      },
+      {
+        "id": "ref-20",
+        "html": "King, W. M., Hughto, J. M. W., &amp; Operario, D. (2020). <a href=\"https://doi.org/10.1016/j.socscimed.2020.112867\" target=\"_blank\" rel=\"noopener noreferrer\">Transgender stigma: A critical scoping review of definitions, domains, and measures used in empirical research.</a> <em>Social Science &amp; Medicine, 250</em>, 112867. <span class=\"reference-note\">范围综述；区分制度、互动和个体层面的反跨性别污名，并指出定义与测量存在差异，研究样本主要来自美国。</span>"
+      }
+    ]
+  },
+  "sectionOrder": [
+    "panels",
+    "disclaimer",
+    "references"
+  ],
+  "customCss": "/* 页面主题层：仅保留仍生效的旧样式；统一皮肤见 analysis-common.css（在其后加载并覆盖同名规则）。 */\n    * {\n      margin: 0;\n      padding: 0;\n      box-sizing: border-box;\n    }\n\n    .row-identity {\n      background: linear-gradient(135deg, #eff6ff, #e8f0fe);\n      border-left: 3px solid #2563eb;\n    }\n\n    .row-movement {\n      background: linear-gradient(135deg, #fff7ed, #fff3e6);\n      border-left: 3px solid #ea580c;\n    }\n\n    .row-org {\n      background: linear-gradient(135deg, #f0fdf4, #eafaf1);\n      border-left: 3px solid #15803d;\n    }\n\n    .row-norm {\n      background: linear-gradient(135deg, #fdf2f8, #fce7f3);\n      border-left: 3px solid #db2777;\n    }\n\n    .highlight-text {\n      margin-top: 4px;\n      font-size: 0.79rem;\n      padding: 2px 8px;\n      border-radius: 10px;\n      font-style: italic;\n      font-weight: 500;\n    }\n\n    .lv-identity .badge-dot {\n      background: #2563eb;\n    }\n\n    .lv-movement .badge-dot {\n      background: #ea580c;\n    }\n\n    .lv-org .badge-dot {\n      background: #15803d;\n    }\n\n    .lv-norm .badge-dot {\n      background: #db2777;\n    }\n\n    .disclaimer-box {\n      border: 1px solid #fed7aa;\n      border-radius: 16px;\n      padding: 14px 18px;\n      margin: 18px 0;\n      font-size: 0.8rem;\n      line-height: 1.5;\n    }\n\n    .disclaimer-box strong {\n      color: #c2410c;\n    }\n\n    @media (max-width: 780px) {\n      body {\n        padding: 8px;\n      }\n\n      h1 {\n        font-size: 1.25rem;\n      }\n\n      table,\n      thead,\n      tbody,\n      th,\n      td,\n      tr {\n        min-width: 100%;\n        width: 100%;\n      }\n\n      tr {\n        margin-bottom: 24px;\n        border-radius: 24px;\n        background: white;\n        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);\n        padding: 16px 18px;\n        border-left: 5px solid;\n      }\n\n      tr.row-identity {\n        border-left-color: #2563eb;\n      }\n\n      tr.row-movement {\n        border-left-color: #ea580c;\n      }\n\n      tr.row-org {\n        border-left-color: #15803d;\n      }\n\n      tr.row-norm {\n        border-left-color: #db2777;\n      }\n\n      td {\n        flex-wrap: wrap;\n      }\n\n      td::before {\n        width: 90px;\n        flex-shrink: 0;\n      }\n\n      td.concept-cell {\n        border: none;\n        padding: 0;\n        width: 100%;\n        text-align: left;\n        flex-direction: row !important;\n        align-items: center !important;\n        justify-content: space-between !important;\n        gap: 10px !important;\n      }\n\n      td.concept-cell::before {\n        display: none;\n      }\n\n      .concept-pill {\n        flex-direction: row !important;\n        align-items: center !important;\n        gap: 8px !important;\n        flex-wrap: wrap !important;\n      }\n\n      .concept-name {\n        font-size: 0.98rem !important;\n      }\n\n      .concept-en {\n        font-size: 0.75rem !important;\n        padding: 2px 8px !important;\n        margin-top: 0 !important;\n      }\n\n      .detail-btn {\n        margin-top: 0 !important;\n        margin-left: auto !important;\n        flex-shrink: 0 !important;\n        font-size: 0.77rem !important;\n        padding: 2px 8px !important;\n      }\n\n      .panels {\n        grid-template-columns: 1fr 1fr;\n        gap: 10px;\n      }\n\n      .controls {\n        gap: 4px;\n      }\n\n      .filter-btn {\n        font-size: 0.77rem;\n        padding: 3px 8px;\n      }\n\n      .modal-box {\n        width: 95%;\n        padding: 20px 16px;\n        border-radius: 24px;\n        max-height: 85vh;\n      }\n\n      .modal-title {\n        font-size: 1.2rem;\n      }\n\n    }\n\n    @media (max-width: 480px) {\n      .panels {\n        grid-template-columns: 1fr;\n      }\n\n      .meta-row {\n        gap: 4px;\n      }\n\n      .meta-item {\n        font-size: 0.77rem;\n        padding: 3px 8px;\n      }\n\n      td::before {\n        width: 70px;\n      }\n\n      .concept-cell {\n        gap: 6px !important;\n      }\n\n      .concept-pill {\n        gap: 6px !important;\n      }\n\n      .concept-name {\n        font-size: 0.92rem !important;\n      }\n\n      .concept-en {\n        font-size: 0.75rem !important;\n        padding: 2px 6px !important;\n      }\n\n      .detail-btn {\n        font-size: 0.76rem !important;\n        padding: 2px 6px !important;\n      }\n\n    }\n\n    :root[data-theme=\"dark\"] .row-identity {\n      background: linear-gradient(135deg, #121d2e, #101826);\n    }\n\n    :root[data-theme=\"dark\"] .row-movement {\n      background: linear-gradient(135deg, #2a1c12, #241910);\n    }\n\n    :root[data-theme=\"dark\"] .row-org {\n      background: linear-gradient(135deg, #0f2417, #0d2014);\n    }\n\n    :root[data-theme=\"dark\"] .row-norm {\n      background: linear-gradient(135deg, #2a1320, #24101a);\n    }\n\n    :root[data-theme=\"dark\"] .disclaimer-box {\n      background: #2a1d12;\n      border-color: #5c3a1e;\n      color: #f0c79a;\n    }\n\n    :root[data-theme=\"dark\"] .disclaimer-box strong {\n      color: #fdba74;\n    }\n\n    :root[data-theme=\"dark\"] td::before {\n      color: #c4b5fd;\n    }"
+}

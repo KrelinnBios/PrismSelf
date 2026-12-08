@@ -6,95 +6,82 @@
 
 这是理解本仓库的最高优先级前提。
 
-- PrismSelf 已进入稳定维护状态，功能和内容已基本定型。
-- 本项目不再承担新内容开发、架构演进或大规模内容扩展任务。
-- 后续维护限于缺陷修复、兼容性调整、必要的文档修正和现有内容更新。
-- 除非用户明确要求新增内容或功能，否则默认把当前实现视为最终形态，不主动提出内容扩展、技术栈升级或"顺便优化"。
+- PrismSelf 已完成从独立 HTML 向基于 **Astro 5 + React 19 + TypeScript + Tailwind CSS v4 + MDX + OpenCC（构建期）** 静态内容站点的架构迁移，功能和内容已稳定定型。
+- 本项目不再承担大规模内容扩张或后端化演进；后续维护限于缺陷修复、可访问性与兼容性调整、内容勘误更新、测试完善和必要的文档修正。
+- 除非用户明确要求新增内容或功能，否则默认把当前实现视为最终形态，不主动引入无实际需求的服务端状态、账户系统或数据库。
 
 ## 信息优先级
 
 遇到描述冲突时按以下顺序判断：
 
 1. 用户当前明确要求。
-2. 当前仓库的 HTML、CSS、JavaScript 源码和静态资源。
-3. 本文件记录的实现约束和历史决定。
-4. README 等面向用户的说明文字。
+2. 当前仓库的 `src/`、`public/`、`astro.config.mjs` 等源码与配置。
+3. 本文件记录的实现约束与专项规范。
+4. `README.md` 等面向使用者的说明文字。
 
 ## 项目概览
 
 PrismSelf 是围绕性别理论、心理概念与人际关系的中文知识库，提供概念分析、专题指南、术语索引、社群记录、共鸣刻度、自评量表和关系沟通工具。
 
-- 项目没有构建步骤，页面由原生 HTML、CSS 和 JavaScript 组成。
-- `index.html` 是知识图谱式首页和全部内容入口。
-- 网站可直接打开，也可部署到任意静态托管平台。
+- 项目基于 Astro 静态生成（`output: 'static'`，构建目录 `./dist`），仅在交互区域按需使用 React Islands，纯内容页（Guides、Topics）零客户端框架水合。
+- 构建阶段通过 `opencc-js`（`cn -> t` + 人工覆盖表）直接产出 `/`（简体）与 `/zh-hant/`（繁体）两套完整静态页面；浏览器端**绝不**引入 `opencc-js`。
+- 部署目标为 Cloudflare Workers Static Assets（`wrangler.jsonc` 指向 `./dist`）。
 - 页面内容用于学习、自我探索和个人理解辅助，不构成医疗、心理、法律或其他专业建议。
-- 代码与工程文件采用 MIT License；有权许可的原创文档和网站预设内容采用 CC BY-NC-SA 4.0。第三方材料和参与者表达按各自权利状态处理。
+- 代码与工程文件采用 MIT License；有权许可的原创文档和网站预设内容采用 CC BY-NC-SA 4.0。
 
 ## 目录与关键文件
 
 | 路径 | 职责 |
 | --- | --- |
-| `index.html` | 首页、分类导航、搜索与内容卡片 |
-| `Analyses/` | 概念辨析、主题分析和对照页面 |
-| `Guides/` | 长篇指南、术语表和科普页面 |
-| `Topics/` | 调查报告、专题对谈与社群观察页面 |
-| `Bingos/` | 共鸣刻度与宾果类互动页面 |
-| `Scales/` | 自评量表 |
-| `Tools/` | 关系沟通与个人梳理工具 |
-| `Glossaries/` | 术语类页面 |
-| `scripts/` | 本地预览、批量维护和品牌资源生成脚本 |
-| `update-records.js` | 首页“最近更新”日期与页面路径分组 |
-| `icon/logo.svg` | 站点图标与 README 展示图 |
-| `og-image/` | 社交分享卡片资源 |
-| `sitemap.xml`、`robots.txt` | 搜索引擎发现与抓取配置 |
+| `src/pages/` | Astro 页面路由（`index`、`404`、各分类简体及 `/zh-hant/` 镜像、`sitemap.xml.ts`） |
+| `src/layouts/` | 公共页面壳：`BaseLayout.astro`、`ContentLayout.astro`、`InteractiveLayout.astro` |
+| `src/components/` | UI 组件、首页模块（`home/`）、内容渲染组件（`content/`）、目录导航（`navigation/`）、交互页外壳（`interactive/`）、共享元件（`shared/`） |
+| `src/content/` | Zod 校验的内容集合：`analyses/`（JSON）、`guides/`（MDX）、`glossaries/`（JSON）、`topics/`（MDX） |
+| `src/features/` | 交互业务模块：`bingos/`（共鸣刻度）、`scales/`（9 套量表定义/引擎/组件）、`tools/`（关系需求菜单、自我介绍卡）及各自 `registry.ts` |
+| `src/config/` | `site.ts`（站点元信息与全局常数）、`catalog.ts`（首页目录/搜索索引/更新记录与 sitemap 聚合） |
+| `src/i18n/` | 构建期 OpenCC 转换、人工词表覆盖（`overrides.ts`）、路径规范化与 UI 文案 |
+| `src/lib/` | 客户端 localStorage / sessionStorage 封装、Canvas 导出工具、SEO 结构化数据、排版工具 |
+| `src/styles/` | 全局设计令牌（`tokens.css`）、全局基础样式（`global.css`）及分类样式（`categories/*.css`） |
+| `src/scripts/` | 公共 Chrome 客户端脚本（`site-chrome.ts`：主题切换、语言持久化、支持弹窗、移动端提示、滚动条与隐私受控访问统计） |
+| `public/` | 静态透传资源（`icon/`、`og-image/`、`assets/`、`robots.txt`、`_headers`、`_redirects`） |
+| `scripts/` | 工程校验与品牌资源脚本（`verify-content-parity.mjs`、`render-brand-assets.ps1`） |
+| `tests/` | Vitest 单元测试（`unit/`）、Playwright E2E（`e2e/`）与基线夹具（`fixtures/`） |
+| `astro.config.mjs`、`wrangler.jsonc` | Astro 构建（含 `zh-hant.html -> zh-hant/index.html` 整理）与 Cloudflare 静态部署配置 |
 
 ## 开始任务前
 
-- 先读取目标页面、对应分类的共享资源以及首页入口，不根据文件名猜测页面结构。
-- 修改内容结论、定义或统计数据前，先核对现有引用和必要语境。
-- 修改共享 CSS 或 JavaScript 前，先确认影响范围；共享文件可能同时影响整个分类。
-- 优先做最小、可验证的改动，不因为局部需求重排大型 HTML、批量格式化或清理无关页面。
-- 涉及新增、删除或重命名页面时，提前确认首页入口、更新记录、站点地图和站内链接需要同步的范围。
+- 先读取目标模块、所在分类布局/样式及测试文件，不凭猜测直接改写业务逻辑。
+- 修改共享布局、样式或引擎前，确认受影响的分类或量表范围。
+- 涉及新增、删除或重命名内容时，关注 `src/content.config.ts`、`src/config/catalog.ts` 排序列表以及 `verify-content-parity.mjs` / 单元测试断言。
 
 ## 修改原则
 
-- 保持项目为可独立部署的静态站点，不引入仅在特定后端或框架中可用的功能。
-- 使用 UTF-8 保存文本，保留文件原有换行风格；不要因小改动重排整份大型 HTML。
-- 优先修改所在分类的共享 CSS 或 JavaScript，但不要为单页特例扩大共享规则的影响范围。
-- 保持相对路径可用。分类目录中的页面引用仓库根资源时通常使用 `../`，同目录共享资源使用 `./`。
-- 新增交互必须兼顾键盘操作、清晰焦点、移动端布局和深色模式，不只验证桌面浅色主题。
-- 不把自评或共鸣结果描述为诊断、医学结论或专业评估。涉及身份和社群的内容应避免污名化、绝对化和替读者下结论。
-- 引用、定义和统计数据应保留来源及必要语境；修改结论时同步核对参考资料。
-- 用户填写的量表、工具和导出数据应继续在本地处理。未经明确设计与说明，不新增远程上传、分析追踪或隐式网络请求。
-- Git diff 只包含本次任务需要的内容，不混入无关格式化、临时文件或生成物。
+- 保持项目为纯静态部署，不引入需要 Worker 服务端动态渲染或数据库的功能。
+- 使用 UTF-8 保存文本，不引入大面积无关格式化。
+- 严禁在客户端脚本（`src/scripts/*.ts`）或 React Islands（`*.tsx`）中导入 `opencc-js` / `src/i18n/opencc.ts` / `src/i18n/ui.ts`；全部简繁文本在 Astro 服务端组件或构建期数据工厂预转换后作为 props 传入。
+- 静态Guides/Topics页应保持零 React Island水合。
+- 保留既有的 `localStorage` / `sessionStorage` 键名与数据结构兼容，不将作答结果、工具输入或隐私偏好上传至任何远端接口。
+- 访问统计严格遵守本地环境跳过与 DNT / GPC 信号拦截。
+- 新增或修改交互时同时验证桌面端与移动端布局、浅色/深色主题、键盘导航和焦点管理。
 
 ## 字体体系
 
-- 全局字体令牌集中在 `assets/theme.css`：`--font-ui`、`--font-body`、`--font-heading`、`--font-reading`、`--font-mono`。共享分类样式和页面优先复用变量，保留知识站宋体标题、指南和术语正文的既有风格。
-- 简体采用 Noto Sans SC / Noto Serif SC，繁体采用对应 TC 字族；跟随 `assets/language.js` 设置的 HTML lang 自动切换。单一 Google Fonts 样式表按需提供字体，系统字体回退；优先同源托管但不引入强制构建步骤。
-- 404 独立定义同一界面字体令牌；专题保留有实际用途的等宽、文档语义变量和单色符号字体，不使用未提供资源的图标字体。
-- 雷达图和关系需求菜单 Canvas 导出从当前语言的字体令牌读取字族，等待实际字体加载后测量、重绘或导出；自我介绍卡的本机与按需在线字体选择功能保持独立，不受默认界面字体限制。共享样式变更遵循分类资源与全局主题版本规则。
+- 全局字体令牌集中在 `src/styles/tokens.css`：`--font-ui`、`--font-body`、`--font-heading`、`--font-reading`、`--font-mono`。
+- 简体采用 Noto Sans SC / Noto Serif SC，繁体采用对应 TC 字族，随 `<html lang>` 自动切换；由单一 Google Fonts 样式表按需加载并配系统回退。
+- 雷达图与关系需求菜单 Canvas 导出从当前语言的 CSS 字体令牌读取字族，等待字体就绪后再测量与导出；自我介绍卡（`src/features/tools/self-intro-card/`）的本机字体探测（`queryLocalFonts` / Canvas probe）与按需 jsDelivr 在线字体功能保持独立，且不得将其 CSS 字体族名称（如 `"Noto Sans SC"`）交给 OpenCC 转换。
 
 ## 专项规范导航
 
-原有项目特有约束已按主题迁移到以下**仓库内部**文件，相关任务必须先阅读对应专题；根目录的项目状态、安全边界和提交规则仍对整个仓库有效。目录级 `AGENTS.md` 只作局部导航，不覆盖根规则。
-
-- [pages ](docs/agent/pages.md)：既有页面修改、新增、删除、重命名和导航维护。
-- [assets-cache ](docs/agent/assets-cache.md)：共享 CSS、JS、静态资源、版本哈希与缓存一致性。
-- [maintenance ](docs/agent/maintenance.md)：维护脚本、索引检查、开发环境与实机验收。
+- [pages](docs/agent/pages.md)：内容集合、交互功能入口、页面新增/修改与 URL 规范。
+- [assets-cache](docs/agent/assets-cache.md)：样式分层、Vite 内容哈希静态资源与 Cloudflare 缓存策略。
+- [maintenance](docs/agent/maintenance.md)：开发构建、单元测试、内容一致性检查、Playwright E2E 与实机验收。
 
 ## 文档同步
 
-- `README.md` 面向项目使用者；`AGENTS.md` 只记录编码代理需要遵守的维护规则和项目边界。
-- README 章节遵循 RepoRules 的建议顺序，按实际内容保留；专业边界、隐私与许可信息须完整准确。
-- README 项目简介准确说明项目定位；没有实际范围歧义时不补充用途或范围套话。
-- 功能概览优先采用扁平列表，标签简短准确，不强制四字或重复范围声明。
-- 顶部 logo 统一使用仓库根目录下的 `icon/logo.svg`。
-- 修改公开功能、内容边界、隐私处理、许可证、页面分类或公开 URL 时，检查 README 是否需要同步。
+- `README.md` 与 `README.zh-Hant.md` 面向项目使用者；顶部 logo 统一指向 `public/icon/logo.svg`，需保持专业边界、隐私说明与 MIT / CC BY-NC-SA 4.0 许可准确完整。
+- 修改公开路由、构建命令或架构边界时，同步检查本文件与 `docs/agent/*.md`。
 
 ## 提交约定
 
-- 一个提交聚焦一个明确主题，避免把内容更新、视觉重构和批量清理混在一起。
-- 提交信息简短说明实际结果。
-- 不提交本地预览、编辑器状态、临时导出或与任务无关的生成文件。
-- 工作区已有其他修改时，只处理并提交本次任务涉及的内容。
+- 一个提交聚焦一个明确主题，避免混入临时导出或测试产物。
+- 不提交 `dist/`、`.astro/`、`.wrangler/`、`test-results/`、`playwright-report/` 或本地预览截图。

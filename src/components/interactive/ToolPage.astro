@@ -1,0 +1,48 @@
+---
+import '@/styles/categories/tools.css';
+import InteractiveLayout from '@/layouts/InteractiveLayout.astro';
+import type { Locale } from '@/i18n/types';
+import { getToolMeta } from '@/features/tools/registry';
+import { getLocalizedMenuBundle } from '@/features/tools/relationship-needs/data';
+import RelationshipNeedsMenu from '@/features/tools/relationship-needs/RelationshipNeedsMenu';
+import { getLocalizedSelfIntroBundle } from '@/features/tools/self-intro-card/presets';
+import SelfIntroCardApp from '@/features/tools/self-intro-card/SelfIntroCardApp';
+
+interface Props {
+  slug: string;
+  locale: Locale;
+}
+
+const { slug, locale } = Astro.props;
+const meta = getToolMeta(slug);
+
+if (!meta) {
+  throw new Error(`Unknown tool slug: ${slug}`);
+}
+
+const menuBundle =
+  slug === 'Relationship-Needs-Menu' ? getLocalizedMenuBundle(locale) : null;
+const selfIntroBundle =
+  slug === 'Self-Intro-Card' ? getLocalizedSelfIntroBundle(locale) : null;
+---
+
+<InteractiveLayout
+  locale={locale}
+  path={meta.originalPath}
+  title={meta.title}
+  description={meta.description}
+  themeColor={meta.themeColor}
+  headline={meta.title}
+>
+  {menuBundle && <RelationshipNeedsMenu client:load bundle={menuBundle} />}
+  {
+    selfIntroBundle && (
+      <main class="page">
+        <SelfIntroCardApp client:load bundle={selfIntroBundle} />
+        <noscript>
+          <p>{selfIntroBundle.noscrText}</p>
+        </noscript>
+      </main>
+    )
+  }
+</InteractiveLayout>

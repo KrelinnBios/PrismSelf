@@ -1,0 +1,501 @@
+{
+  "slug": "Interpersonal-Attraction-Comparison",
+  "title": "人际吸引类型全景分析表",
+  "description": "结合近期关系研究与社群术语，比较性、浪漫、审美、感官等九种吸引表述，辨析十二项相关体验，并说明研究依据与适用边界。",
+  "cardTag": "人际关系",
+  "cardType": "类型比较",
+  "cardColor": "blue",
+  "keywords": [],
+  "publishedAt": "2026-11-26",
+  "updatedAt": "2026-11-26",
+  "originalPath": "/Analyses/Interpersonal-Attraction-Comparison",
+  "themeColor": "#2f6f73",
+  "related": [],
+  "category": "analysis",
+  "headerHtml": "<div class=\"header-tag\">心理学 · 性学 · 社群经验</div>\n      <h1>人际吸引类型全景分析表</h1>\n      <p class=\"subtitle\">觉得好看、想拥抱、想交朋友、想恋爱，或被对方的思考打动：这些感受可以重叠，也可以不同。用具体的愿望理解吸引，再分别讨论关系与边界。</p>\n      <span class=\"spectrum-note\"><strong>如何理解这张表：</strong>\n        分离吸引模型（SAM）主要帮助人们分别描述性吸引与浪漫吸引，网络社群也将它扩展到其他体验。本表汇集八种常用或描述性的说法，三组仅为阅读安排，并非已验证的八类心理系统。可以选用贴切的词，也可以暂时不分类。<a href=\"#ref-1\" aria-label=\"参考文献 1\">[1]</a></span>\n      <div class=\"meta-row\">\n        <div class=\"meta-item\">📚 资料依据 <span>关系研究与社群术语</span></div>\n        <div class=\"meta-item\">📌 内容范围 <span>9 个条目 + 12 项辨析</span></div>\n        <div class=\"meta-item\">⚖️ 阅读分组 <span>3 类主题</span></div>\n      </div>",
+  "controls": [
+    {
+      "id": "all",
+      "label": "全览（9）"
+    },
+    {
+      "id": "body",
+      "label": "身体感知吸引（3）"
+    },
+    {
+      "id": "emotion",
+      "label": "情感关系吸引（4）"
+    },
+    {
+      "id": "cognitive",
+      "label": "认知与意义（2）"
+    }
+  ],
+  "tableId": "attractionTable",
+  "tableHeaders": [
+    "概念",
+    "含义与边界",
+    "体验重点",
+    "研究依据与局限",
+    "主观体验与例子",
+    "与性／浪漫的关系",
+    "容易混淆的地方",
+    "阅读分组"
+  ],
+  "rows": [
+    {
+      "id": "sexual",
+      "category": "body",
+      "rowClass": "row-body",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-detail-key=\"sexual\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">性吸引</span><span class=\"concept-en\">Sexual\n                  Attraction</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"sexual\">解析 →</button>\n            </td>",
+        "<td data-label=\"含义与边界\">对特定对象产生性意味的兴趣或接近愿望。它可伴随幻想、欲望或身体反应，但不等同于决定行动，也不保证想建立关系。</td>",
+        "<td data-label=\"体验重点\">这个人对我有性意味的吸引力；与一般性欲、身体唤起分别理解。</td>",
+        "<td data-label=\"研究依据与局限\">性取向共识报告区分吸引、行为与身份；Diamond 的经典模型讨论爱与欲望的区别，但不是八类吸引的验证。<a href=\"#ref-2\" aria-label=\"参考文献 2\">[2]</a><a href=\"#ref-3\" aria-label=\"参考文献 3\">[3]</a></td>",
+        "<td data-label=\"主观体验与例子\">可能想象性相关接触，也可能只感到一种难以具体描述的兴趣。<span class=\"highlight-text\">例：某人对一位熟人有性吸引，但不想恋爱，也决定不展开性互动。</span></td>",
+        "<td data-label=\"与性／浪漫的关系\">\n              <div class=\"tag-list\"><span class=\"tag tag-sex\">性：所描述的体验</span><span class=\"tag tag-may\">浪漫：可并存</span></div>\n            </td>",
+        "<td data-label=\"容易混淆的地方\">外貌欣赏、拥抱或身体反应不能单独证明性吸引，更不能证明同意。2024 年综述确认非自愿情境中也可能出现身体唤起。<a href=\"#ref-4\" aria-label=\"参考文献 4\">[4]</a></td>",
+        "<td data-label=\"阅读分组\"><span class=\"badge lv-body\"><span class=\"badge-dot\"></span>身体感知</span></td>"
+      ]
+    },
+    {
+      "id": "aesthetic",
+      "category": "body",
+      "rowClass": "row-body",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-detail-key=\"aesthetic\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">审美吸引</span><span class=\"concept-en\">Aesthetic\n                  Attraction</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"aesthetic\">解析 →</button>\n            </td>",
+        "<td data-label=\"含义与边界\">对某个人的外貌、仪态或整体美感产生欣赏与注意。社群用语多侧重外表，也有人将声音等感官美感包括在内；未必伴随触碰、恋爱或性愿望。</td>",
+        "<td data-label=\"体验重点\">我欣赏对方呈现出的美感；欣赏本身就可以是完整体验。</td>",
+        "<td data-label=\"研究依据与局限\">面孔吸引力研究讨论美感评价与初始浪漫兴趣的关联，不能直接验证或否定社群所说的独立审美体验。<a href=\"#ref-1\" aria-label=\"参考文献 1\">[1]</a><a href=\"#ref-5\" aria-label=\"参考文献 5\">[5]</a></td>",
+        "<td data-label=\"主观体验与例子\">被外表或表达方式吸引注意，同时可以没有进一步接近的愿望。<span class=\"highlight-text\">例：很欣赏某位演员的仪态和穿搭，却不想与其约会或发生性接触。</span>\n            </td>",
+        "<td data-label=\"与性／浪漫的关系\">\n              <div class=\"tag-list\"><span class=\"tag tag-none\">性：非必要</span><span class=\"tag tag-none\">浪漫：非必要</span></div>\n            </td>",
+        "<td data-label=\"容易混淆的地方\">同一人可以同时体验审美与其他吸引。“觉得好看”本身不说明想要哪种关系，也不授权对他人的身体作越界评价。</td>",
+        "<td data-label=\"阅读分组\"><span class=\"badge lv-body\"><span class=\"badge-dot\"></span>身体感知</span></td>"
+      ]
+    },
+    {
+      "id": "sensual",
+      "category": "body",
+      "rowClass": "row-body",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-detail-key=\"sensual\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">感官吸引</span><span class=\"concept-en\">Sensual\n                  Attraction</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"sensual\">解析 →</button>\n            </td>",
+        "<td data-label=\"含义与边界\">在本表采用的社群用法中，指想与特定对象发生非性的身体接近或触碰，如拥抱、牵手、依偎。英语 sensual 在其他语境中也可带有性意味。</td>",
+        "<td data-label=\"体验重点\">我想与对方有某种身体接近；是否舒适、触碰如何被理解，需要本人说明。</td>",
+        "<td data-label=\"研究依据与局限\">2024 年元分析发现触摸干预对部分身心健康指标有益，但研究的是干预效果，未证明一种独立吸引类型，更不能推广到不受欢迎的触碰。<a href=\"#ref-6\" aria-label=\"参考文献 6\">[6]</a></td>",
+        "<td data-label=\"主观体验与例子\">希望亲近某个人，满足也可以停留在触碰本身。<span class=\"highlight-text\">例：想与朋友牵手散步，并明确不希望因此被理解为恋爱或性邀请。</span></td>",
+        "<td data-label=\"与性／浪漫的关系\">\n              <div class=\"tag-list\"><span class=\"tag tag-none\">此处指非性接近</span><span class=\"tag tag-may\">浪漫：可并存</span></div>\n            </td>",
+        "<td data-label=\"容易混淆的地方\">动作本身没有固定的关系含义；同样的拥抱可有不同意义。想被某人触碰也不等于接受任何方式，其他吸引是否并存需分别了解。</td>",
+        "<td data-label=\"阅读分组\"><span class=\"badge lv-body\"><span class=\"badge-dot\"></span>身体感知</span></td>"
+      ]
+    },
+    {
+      "id": "romantic",
+      "category": "emotion",
+      "rowClass": "row-emotion",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-detail-key=\"romantic\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">浪漫吸引</span><span class=\"concept-en\">Romantic\n                  Attraction</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"romantic\">解析 →</button>\n            </td>",
+        "<td data-label=\"含义与边界\">对特定对象产生被本人理解为浪漫的好感，或希望有浪漫互动、建立恋爱关系。什么被理解为浪漫，受个人经验与文化影响。</td>",
+        "<td data-label=\"体验重点\">我以浪漫的方式喜欢这个人；可能想约会，也可能因处境选择不建立关系。</td>",
+        "<td data-label=\"研究依据与局限\">恋爱生物机制研究的样本及报告方式限制了结论的推广；2024 年无浪漫倾向者调查也呈现多样经验，不能预设人人都需要浪漫吸引。<a href=\"#ref-7\" aria-label=\"参考文献 7\">[7]</a><a href=\"#ref-8\" aria-label=\"参考文献 8\">[8]</a></td>",
+        "<td data-label=\"主观体验与例子\">可能期待约会、回应或共同生活，也可能体验温和而持续的好感。<span class=\"highlight-text\">例：某人希望与朋友开始恋爱，但没有对这位朋友的性吸引。</span></td>",
+        "<td data-label=\"与性／浪漫的关系\">\n              <div class=\"tag-list\"><span class=\"tag tag-may\">性：可并存</span><span class=\"tag tag-rom\">浪漫：所描述的体验</span></div>\n            </td>",
+        "<td data-label=\"容易混淆的地方\">心跳、嫉妒、想念、照料或希望成为重要的人，都不是浪漫吸引的专属指标。浪漫吸引、长期的爱与关系承诺也不是同一概念。</td>",
+        "<td data-label=\"阅读分组\"><span class=\"badge lv-emotion\"><span class=\"badge-dot\"></span>情感关系</span></td>"
+      ]
+    },
+    {
+      "id": "emotional",
+      "category": "emotion",
+      "rowClass": "row-emotion",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-detail-key=\"emotional\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">情感吸引</span><span class=\"concept-en\">Emotional\n                  Attraction</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"emotional\">解析 →</button>\n            </td>",
+        "<td data-label=\"含义与边界\">用于描述想了解对方的感受、分享内心体验并建立信任的愿望。它可以出现在友谊、伴侣或其他关系中，与其他吸引的边界并不固定。</td>",
+        "<td data-label=\"体验重点\">我想与这个人在情感上靠近，希望被理解，也愿意理解对方。</td>",
+        "<td data-label=\"研究依据与局限\">日记研究支持自我披露、感到被对方理解、感到被关心与亲密感之间的联系；它测量的是互动中的亲密，并未划定独立的“情感吸引”类别。<a href=\"#ref-9\" aria-label=\"参考文献 9\">[9]</a></td>",
+        "<td data-label=\"主观体验与例子\">希望与对方分享感受，遇事时想到向其倾诉，也愿意听取回应。<span class=\"highlight-text\">例：与一位朋友谈过困难后感到被认真对待，希望继续了解彼此，同时保留不想谈的部分。</span></td>",
+        "<td data-label=\"与性／浪漫的关系\">\n              <div class=\"tag-list\"><span class=\"tag tag-none\">性：非必要</span><span class=\"tag tag-none\">浪漫：非必要</span>\n              </div>\n            </td>",
+        "<td data-label=\"容易混淆的地方\">感到被理解，不等于已经充分了解或可以完全信任对方；亲密也不要求分享所有秘密。深度交心同样可以是友谊的重要部分。</td>",
+        "<td data-label=\"阅读分组\"><span class=\"badge lv-emotion\"><span class=\"badge-dot\"></span>情感关系</span></td>"
+      ]
+    },
+    {
+      "id": "platonic",
+      "category": "emotion",
+      "rowClass": "row-emotion",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-detail-key=\"platonic\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">柏拉图式吸引</span><span class=\"concept-en\">Platonic\n                  Attraction</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"platonic\">解析 →</button>\n            </td>",
+        "<td data-label=\"含义与边界\">社群语境中常指想与特定对象成为朋友，或建立本人视为非浪漫的亲密关系。它可以包含陪伴、交心、照顾和重要承诺，不限于轻松相处。</td>",
+        "<td data-label=\"体验重点\">我想与这个人建立或加深友谊；希望的亲密程度与相处方式因人而异。</td>",
+        "<td data-label=\"研究依据与局限\">2023 年成人友谊综述显示，友谊质量和支持等与福祉相关；这不是“柏拉图式吸引”的诊断或独立机制证据。<a href=\"#ref-1\" aria-label=\"参考文献 1\">[1]</a><a href=\"#ref-10\" aria-label=\"参考文献 10\">[10]</a></td>",
+        "<td data-label=\"主观体验与例子\">可以期待共同活动，也可以重视深入交流、长期陪伴或相互照料。<span class=\"highlight-text\">例：很想与某人成为亲密朋友，愿意认真倾听、安排见面，但不把这份愿望理解为恋爱。</span>\n            </td>",
+        "<td data-label=\"与性／浪漫的关系\">\n              <div class=\"tag-list\"><span class=\"tag tag-none\">此处强调友谊愿望</span><span class=\"tag tag-may\">其他吸引可并存</span></div>\n            </td>",
+        "<td data-label=\"容易混淆的地方\">不能用是否交心区分它与情感吸引，也不能从关系有多亲密推断“其实在恋爱”。酷儿柏拉图关系（QPR）是关系称谓，不是这份吸引自动带来的安排。<a href=\"#ref-1\" aria-label=\"参考文献 1\">[1]</a></td>",
+        "<td data-label=\"阅读分组\"><span class=\"badge lv-emotion\"><span class=\"badge-dot\"></span>情感关系</span></td>"
+      ]
+    },
+    {
+      "id": "alterous",
+      "category": "emotion",
+      "rowClass": "row-emotion",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-detail-key=\"alterous\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">它向吸引</span><span class=\"concept-en\">Alterous\n                  Attraction</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"alterous\">解析 →</button>\n            </td>",
+        "<td data-label=\"含义与边界\">社群用语，指想与特定对象在情感上亲近，但这份愿望<strong>不一定被本人归为浪漫或柏拉图式</strong>。它常用来描述难以放进“恋爱／友谊”二分的感受。</td>",
+        "<td data-label=\"体验重点\">我想和这个人很亲近，却说不清这算友情还是恋爱，也不想被迫二选一。</td>",
+        "<td data-label=\"研究依据与局限\">术语来自无浪漫倾向社群的整理，尚无专门的实证研究；亲密过程研究与无性恋、无浪漫倾向者的质性研究，只说明亲密经验可以超出常见的关系脚本。<a href=\"#ref-1\" aria-label=\"参考文献 1\">[1]</a><a href=\"#ref-11\" aria-label=\"参考文献 11\">[11]</a></td>",
+        "<td data-label=\"主观体验与例子\">可能希望长期分享生活、彼此依靠，同时不觉得这是恋爱。<span class=\"highlight-text\">例：某人很想与一位朋友每天交流近况、遇事先想到对方，却觉得“恋爱”和“普通朋友”都不足以形容这份感受。</span>\n            </td>",
+        "<td data-label=\"与性／浪漫的关系\">\n              <div class=\"tag-list\"><span class=\"tag tag-none\">不必归入浪漫</span><span class=\"tag tag-may\">其他吸引可并存</span></div>\n            </td>",
+        "<td data-label=\"容易混淆的地方\">它不是浪漫吸引的“弱化版”，也不是尚未想清楚的过渡状态，但本人以后改用其他词同样正常。它与情感吸引有重叠，使用者看重的是不必先作关系归类。<a href=\"#ref-1\" aria-label=\"参考文献 1\">[1]</a></td>",
+        "<td data-label=\"阅读分组\"><span class=\"badge lv-emotion\"><span class=\"badge-dot\"></span>情感关系</span></td>"
+      ]
+    },
+    {
+      "id": "intellectual",
+      "category": "cognitive",
+      "rowClass": "row-cognitive",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-detail-key=\"intellectual\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">智识吸引</span><span class=\"concept-en\">Intellectual\n                  Attraction</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"intellectual\">解析 →</button>\n            </td>",
+        "<td data-label=\"含义与边界\">描述被某人的思考方式、问题意识、见解或交流方式吸引，希望继续与其讨论。它可以是合作或友谊兴趣，也可与性或浪漫吸引并存。</td>",
+        "<td data-label=\"体验重点\">与这个人交流让我好奇、获得启发，或愿意重新思考原有观点。</td>",
+        "<td data-label=\"研究依据与局限\">SAM 的社群扩展中包含这一说法；相似性研究考察相似程度与吸引的关联，并未验证“智识吸引”是独立机制。相似也不是交流有吸引力的必要条件。<a href=\"#ref-1\" aria-label=\"参考文献 1\">[1]</a><a href=\"#ref-12\" aria-label=\"参考文献 12\">[12]</a></td>",
+        "<td data-label=\"主观体验与例子\">期待继续讨论、共同学习或创作，而未必想发展其他关系。<span class=\"highlight-text\">例：对方分析一部电影的方式很有启发，你想继续交流，即使你们对结论有分歧。</span>\n            </td>",
+        "<td data-label=\"与性／浪漫的关系\">\n              <div class=\"tag-list\"><span class=\"tag tag-none\">性：非必要</span><span class=\"tag tag-none\">浪漫：非必要</span>\n              </div>\n            </td>",
+        "<td data-label=\"容易混淆的地方\">学历、知识量或流利表达不能直接代表思考能力；“智性恋”有时强调智力相关的性吸引，不能与一般的智识欣赏互换。</td>",
+        "<td data-label=\"阅读分组\"><span class=\"badge lv-cognitive\"><span class=\"badge-dot\"></span>认知与意义</span></td>"
+      ]
+    },
+    {
+      "id": "spiritual",
+      "category": "cognitive",
+      "rowClass": "row-cognitive",
+      "cellsHtml": [
+        "<td class=\"concept-cell\" data-detail-key=\"spiritual\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">精神吸引</span><span class=\"concept-en\">Spiritual\n                  Attraction</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"spiritual\">解析 →</button>\n            </td>",
+        "<td data-label=\"含义与边界\">本表用来描述因生命信念、价值取向或对意义的理解而产生的亲近感。有人赋予它宗教或灵性含义，也有人只是指价值共鸣；用词需结合语境。</td>",
+        "<td data-label=\"体验重点\">对方理解或重视的某些事，对我也很重要；希望继续了解这种共鸣。</td>",
+        "<td data-label=\"研究依据与局限\">相似性研究区分实际相似与感觉相似；2026 年质性研究也呈现多种亲密经验。这些资料都不能验证灵魂契合或独立的“精神吸引”系统。<a href=\"#ref-11\" aria-label=\"参考文献 11\">[11]</a><a href=\"#ref-12\" aria-label=\"参考文献 12\">[12]</a></td>",
+        "<td data-label=\"主观体验与例子\">感到对方能理解自己重视的问题，但仍可能在其他方面有差异。<span class=\"highlight-text\">例：听到对方谈论照顾他人与生活意义，你感到共鸣，希望进一步了解其实际做法。</span></td>",
+        "<td data-label=\"与性／浪漫的关系\">\n              <div class=\"tag-list\"><span class=\"tag tag-none\">性：非必要</span><span class=\"tag tag-none\">浪漫：非必要</span>\n              </div>\n            </td>",
+        "<td data-label=\"容易混淆的地方\">强烈的熟悉感不等于已经了解对方，也不保证价值一致或关系合适。感受可以认真对待，信任仍需观察实际互动与边界。</td>",
+        "<td data-label=\"阅读分组\"><span class=\"badge lv-cognitive\"><span class=\"badge-dot\"></span>认知与意义</span></td>"
+      ]
+    }
+  ],
+  "details": {
+    "sexual": {
+      "title": "性吸引",
+      "en": "Sexual Attraction",
+      "lv": "lv-body",
+      "badge": "身体感知吸引",
+      "sections": [
+        {
+          "h": "吸引强调这个人对我的性意味",
+          "p": "性吸引常指对特定对象产生性相关的兴趣或接近愿望；一般性欲描述兴趣或动机，身体唤起则涉及主观兴奋及生理反应。它们可能一起出现，也可能不同步。研究中这些词的定义并不完全一致，需要看具体测量了什么。[2]"
+        },
+        {
+          "h": "有吸引与愿意行动是两件事",
+          "p": "一个人可能受吸引却不愿接触，也可能出于其他自愿理由参与性活动而没有对对象的性吸引。因此，实际行为不能单独认证身份或感受。涉及他人的互动仍需其当下、具体且可撤回的同意；2024 年综述确认，非自愿情境中也可能出现身体唤起，不能把身体反应当作意愿。[4]"
+        },
+        {
+          "h": "性与浪漫可以分别描述",
+          "p": "Diamond 的经典模型讨论浪漫爱与性欲望的联系和区别，为理解不完全重合的经验提供了理论视角。[3] 社群中的 SAM 进一步提供了分别描述性吸引与浪漫吸引的语言，但并不要求人人使用两套标签，也不意味着所有人的体验都能清楚拆分。[1]"
+        },
+        {
+          "h": "不由单个信号决定标签",
+          "p": "外貌、声音、熟悉程度、交流或其他线索都可能与某个人的体验有关；性吸引并非只能由外表即时触发。身体反应、幻想或一次相处也不能单独决定取向。可以先记录具体感受、意愿和边界，再考虑是否需要命名。"
+        }
+      ]
+    },
+    "aesthetic": {
+      "title": "审美吸引",
+      "en": "Aesthetic Attraction",
+      "lv": "lv-body",
+      "badge": "身体感知吸引",
+      "sections": [
+        {
+          "h": "欣赏可以停留在美感本身",
+          "p": "在社群用语中，审美吸引常用来描述对某个人外貌或美感的欣赏，无需伴随性或浪漫愿望。[1] 有人也用它描述声音、仪态或整体呈现。使用时可以具体说明自己被什么打动；它可以单独出现，也可以与其他吸引一起出现。"
+        },
+        {
+          "h": "实验中的吸引力评分不是全部体验",
+          "p": "研究常让参与者评价面孔吸引力，或测量观看面孔时的脑活动。Ueda 的综述指出，美感评价如何转化为初始浪漫兴趣、互动如何形成持续吸引，仍有未解决的问题。[5] 对照片打高分，与想认识照片中的人、想触碰或想恋爱，不是同一项测量。"
+        },
+        {
+          "h": "对美的判断有共同点，也有差异",
+          "p": "个人经历、文化环境与具体情境，都值得在解释审美偏好时考虑。不能把某一种主流外貌当成所有人的标准，也不宜把所有美感简单归结为单一生物特征或某种权力机制。判断一位具体的人怎样感受，仍需要其本人描述。"
+        },
+        {
+          "h": "表达欣赏也需要边界",
+          "p": "“我欣赏你的穿搭”可以只是欣赏；对方是否欢迎这样的评价、希望怎样回应，要看关系和场合。审美感受不要求进一步建立关系，也不意味着可以拍摄、触碰或持续评论他人的身体。"
+        }
+      ]
+    },
+    "sensual": {
+      "title": "感官吸引",
+      "en": "Sensual Attraction",
+      "lv": "lv-body",
+      "badge": "身体感知吸引",
+      "sections": [
+        {
+          "h": "这里采用的是特定社群用法",
+          "p": "AUREA 用 sensual attraction 描述对某个人的非性触碰或身体接近愿望，例如拥抱或依偎。[1] 英语 sensual 在其他语境中可能包含性意味，因此看到同一个词时仍需核对含义。本表强调的是接近本身，不把它预设为性活动的前奏。"
+        },
+        {
+          "h": "触摸研究能够说明什么",
+          "p": "2024 年系统综述中，137 项研究进入元分析，另有 75 项进入综述，发现触摸干预对部分疼痛、焦虑等指标有益。[6] 这些研究比较的是干预与对照条件，涉及不同人群和触摸方式；它们并未验证“感官吸引”的分类，也不能证明某人需要接受不喜欢的触碰。"
+        },
+        {
+          "h": "同一个动作可以有不同意义",
+          "p": "牵手可以被理解为友谊、浪漫、安抚或其他互动。想与某个人依偎，也不说明对其没有其他吸引；只是这些体验需要分别了解。愿意被某个人拥抱，还不等于愿意接受其所有触碰或任何时候的接近。"
+        },
+        {
+          "h": "不喜欢触碰也不代表缺少亲密",
+          "p": "有人喜欢身体接近，有人只在特定条件下喜欢，也有人更偏好保持距离。可以直接谈希望的动作、时长与停止方式；不需要用接受触碰证明信任。亲密还可以通过交谈、共同活动或其他双方认可的方式表达。"
+        }
+      ]
+    },
+    "romantic": {
+      "title": "浪漫吸引",
+      "en": "Romantic Attraction",
+      "lv": "lv-emotion",
+      "badge": "情感关系吸引",
+      "sections": [
+        {
+          "h": "浪漫感受没有一套通用动作",
+          "p": "有人用期待约会、表白或成为恋人来描述浪漫吸引，也有人先有难以具体化的浪漫好感。想念、心跳、照料和共同生活并非浪漫独有；同样的活动，在不同关系中可能有不同意义。判断重点是本人如何理解这份感受，而不是完成了多少项恋爱行为。[1]"
+        },
+        {
+          "h": "把吸引、爱与关系安排分开理解",
+          "p": "对某人有浪漫吸引，不保证双方互相喜欢，也不意味着一定希望或适合建立关系。长期的爱、依恋、承诺与排他安排需要另外讨论；它们没有统一的组合，也不能按某种激素接替顺序为所有人设定热恋期限。[3][7]"
+        },
+        {
+          "h": "脑活动重叠不等于恋爱成瘾",
+          "p": "2024 年元分析比较了 21 项浪漫爱与 28 项成瘾障碍的脑影像研究，观察到部分重叠与差异。[16] 这些是特定任务下的群体结果，不能用来诊断“爱上了谁”或认定恋爱本身属于成瘾；相关研究的样本代表性与报告一致性也有限。[7]"
+        },
+        {
+          "h": "很少或没有浪漫吸引也有表达空间",
+          "p": "2024 年针对 1,642 名无浪漫倾向便利样本参与者的质性调查，呈现了多样的浪漫经验、自我理解与污名经历。[8] 这不构成身份检测，但提醒我们不能把浪漫兴趣当作人人必有的成长阶段。是否建立伴侣关系、重视哪些关系，仍由本人决定。"
+        }
+      ]
+    },
+    "emotional": {
+      "title": "情感吸引",
+      "en": "Emotional Attraction",
+      "lv": "lv-emotion",
+      "badge": "情感关系吸引",
+      "sections": [
+        {
+          "h": "交心的愿望与已经建立的亲密不同",
+          "p": "情感吸引可以描述想了解某个人、分享感受和建立信任的愿望。已经感到亲密则涉及过去与现在的互动；一方很想靠近，也不保证另一方有同样愿望。这个词与友谊、浪漫和其他联结有较大重叠，不是彼此互斥的类别。"
+        },
+        {
+          "h": "研究关注披露后得到怎样的回应",
+          "p": "两项经典事件日记研究发现，自我披露、对方披露及感知到的回应性与互动中的亲密感相关。[9] 回应性指感到对方理解、重视并关心自己。它是一种主观感知，不能直接当作对方完全可信的证明，也不能把统计关联理解为“多透露秘密就会更亲密”。"
+        },
+        {
+          "h": "亲密不要求没有隐私",
+          "p": "可以愿意谈感受，同时保留暂时不想谈的经历。倾听和支持也不是无限责任，需要考虑双方的精力、时间与边界。某次被理解的感受很珍贵，但了解对方是否可靠，仍要看其长期行动和如何回应拒绝。"
+        },
+        {
+          "h": "不按关系名称限制深度",
+          "p": "朋友之间可以深入交心，伴侣之间也可能主要通过共同活动建立连接。不能把交心全部归为情感吸引、再把友谊限定为轻松陪伴。关系可以变化，也不需要因为越来越亲密就被命名为恋爱。[10]"
+        }
+      ]
+    },
+    "platonic": {
+      "title": "柏拉图式吸引",
+      "en": "Platonic Attraction",
+      "lv": "lv-emotion",
+      "badge": "情感关系吸引",
+      "sections": [
+        {
+          "h": "这里强调想与某个人成为朋友",
+          "p": "在相关社群用法中，柏拉图式吸引通常指向友谊或其他非浪漫亲近愿望；个别人对这个词的范围有不同理解。[1] 中文“柏拉图式爱情”又可能指没有性活动的恋爱，两种说法不能直接互换。使用时说明自己希望怎样相处，会更清楚。"
+        },
+        {
+          "h": "友谊可以有很深的情感内容",
+          "p": "2023 年系统综述综合 38 篇研究，讨论友谊质量、支持、共同活动及福祉之间的关系。[10] 因此，“是否交心”不适合作为友谊与情感吸引的分界。朋友可以一起消磨时间，也可以分享困难、共同承担重要事务；深度本身不使关系变成浪漫。"
+        },
+        {
+          "h": "亲密经验比单一关系脚本更丰富",
+          "p": "2026 年在线发表的质性研究分析了 69 名无性恋大学生与研究生的资料，提出容纳多种连接方式的亲密框架。[11] 它有助于理解以性或恋爱为中心的描述可能遗漏什么，但不是人群比例研究，也没有验证固定的吸引清单。"
+        },
+        {
+          "h": "吸引与关系称谓不要混在一起",
+          "p": "酷儿柏拉图关系（QPR）通常用于描述超出当地一般友谊预期、并被当事人理解为非浪漫的承诺关系；各方对接触、性与共同生活的安排可能不同。[1] 不是所有深厚友谊都需要这个名字，也不能凭某人的柏拉图式吸引就替双方决定关系。"
+        }
+      ]
+    },
+    "alterous": {
+      "title": "它向吸引",
+      "en": "Alterous Attraction",
+      "lv": "lv-emotion",
+      "badge": "情感关系吸引",
+      "sections": [
+        {
+          "h": "为什么需要这个词",
+          "p": "AUREA 的术语表把它描述为对情感亲近的兴趣或愿望，不一定是柏拉图式的，也不一定是浪漫的；也有人用它替代“-浪漫”“-性”之类的后缀来描述自己。[1] 它的作用在于，让人不必先给感受贴上“恋爱”或“友谊”的标签。"
+        },
+        {
+          "h": "与情感吸引、柏拉图式吸引的关系",
+          "p": "三者都可能包含交心与依靠。情感吸引强调想了解对方、也被对方了解；柏拉图式吸引强调友谊方向；它向吸引则强调这份亲近不必归入任何既定的关系类别。同一段感受用哪个词，由本人决定。"
+        },
+        {
+          "h": "研究能说明什么",
+          "p": "亲密过程研究发现，自我披露以及感到被理解、被关心，与亲密感相关。[9] 2026 年一项针对无性恋者的质性研究，也记录了多种超出常见脚本的亲密经验。[11] 这些研究都没有直接检验“它向吸引”这一类别，它目前主要是一个帮助表达的社群词汇。"
+        },
+        {
+          "h": "关系安排要另外商量",
+          "p": "有它向吸引，不代表对方必须回应，也不会自动决定双方要建立什么关系。是否形成酷儿柏拉图关系或其他约定，需要双方说明各自的期待与边界。"
+        }
+      ]
+    },
+    "intellectual": {
+      "title": "智识吸引",
+      "en": "Intellectual Attraction",
+      "lv": "lv-cognitive",
+      "badge": "认知与意义",
+      "sections": [
+        {
+          "h": "具体说清被怎样的思考打动",
+          "p": "智识吸引可以描述对某人的提问、解释、想象或推理方式感兴趣，期待继续交流。启发可能来自相似观点，也可能来自有根据的不同意见。它是帮助描述体验的用语，不要求某个智商门槛，也不等于只愿与高学历者相处。[1]"
+        },
+        {
+          "h": "观点相似只是可能线索",
+          "p": "Montoya 等的元分析区分实际相似与感知相似，发现它们与吸引的关联随互动情境变化。[12] 喜欢一个人可能伴随“我们很像”的印象，但这不能证明实际观点完全一致。相似性研究也不直接验证智识吸引有一套独立心理机制。"
+        },
+        {
+          "h": "欣赏思考与性或浪漫兴趣分开",
+          "p": "可以想与对方讨论、合作或成为朋友，同时没有恋爱或性愿望。有些人用“智性恋”描述智力相关的性吸引，这与一般智识欣赏的侧重点不同。是否采用某个自称由本人决定；不能从聊得投入或欣赏才华替对方推断取向。"
+        },
+        {
+          "h": "交流质量也包括如何对待彼此",
+          "p": "熟悉术语、表达流畅或掌握很多知识，不足以说明愿意倾听或尊重不同意见。是否让人有空间提问、承认不知道、保留分歧，同样影响相处体验。智识兴趣可以变化，也不天然比身体或情感吸引更高级、更持久。"
+        }
+      ]
+    },
+    "spiritual": {
+      "title": "精神吸引",
+      "en": "Spiritual Attraction",
+      "lv": "lv-cognitive",
+      "badge": "认知与意义",
+      "sections": [
+        {
+          "h": "同一个词可能有几种含义",
+          "p": "有人用精神吸引描述共同信仰或灵性体验，有人指对生活意义、责任或价值的共鸣。中文“精神”也常被用来泛指非身体层面的亲近，因此与英语 spiritual 并非处处对应。先说明实际体验，比假定所有人说的是同一件事更准确。"
+        },
+        {
+          "h": "共鸣感与客观了解之间有距离",
+          "p": "听到对方说出自己重视的想法，可能让人感到熟悉或被理解。相似性研究提醒我们，“觉得相似”和根据双方资料比较出的相似并非同一指标。[12] 强烈共鸣值得表达，但还需要在具体分歧、承诺和日常行动中了解彼此。"
+        },
+        {
+          "h": "相关研究不能证明灵魂契合",
+          "p": "多样亲密的质性研究帮助呈现个人怎样建立连接，却不是对命定关系或灵魂共振的验证。[11] 本表将精神吸引作为描述性词语，不将其设为独立机制或更高层次的吸引，也不把不同宗教中的关系概念直接视作同义词。"
+        },
+        {
+          "h": "按具体互动判断关系",
+          "p": "平静、兴奋或焦虑都不能单独证明关系健康或危险。更有用的是看能否自由表达不同意见、保留隐私、拒绝请求和维持其他重要关系。若出现威胁、控制或持续越界，应处理这些行为；不必先判断共鸣是真是假，也不能仅凭“精神吸引”这个标签断定存在操控。"
+        }
+      ]
+    }
+  },
+  "panels": [
+    {
+      "icon": "🫀",
+      "title": "身体感知吸引",
+      "textHtml": "性吸引、审美吸引和感官吸引分别强调性意味、美感欣赏与非性接近。把它们放在一组便于比较，并不表示性吸引只来自外貌，或这些体验有专属的身体信号。"
+    },
+    {
+      "icon": "💙",
+      "title": "情感关系吸引",
+      "textHtml": "想恋爱、想交心和想成为朋友可以重叠，也有人的亲近愿望不归入其中任何一种。友谊也能包含深度理解与长期承诺；想要某种关系、对特定人受吸引，以及双方已经作出的约定，需要分别说明。"
+    },
+    {
+      "icon": "🧠",
+      "title": "认知与意义",
+      "textHtml": "智识与精神吸引可以帮助描述“我被什么打动”，但一次深刻交流或强烈共鸣，并不代表已经充分了解对方。是否适合长期相处，还要看实际互动、各自需求和边界。"
+    }
+  ],
+  "extraSectionsHtml": [
+    "<div class=\"extra-section\">\n      <h3>📌 十二项相关体验与辨析</h3>\n      <p>下面沿用一些日常说法，分别说明吸引人的线索、希望怎样相处，以及需要另行理解的依附现象。它们不是十二种经验证的吸引类型，也不构成互斥的人格分类。</p>\n      <div class=\"extra-grid\">\n        <div class=\"extra-card\">\n          <h4>🏠 安全感吸引</h4>\n          <p>有时打动人的是对方回应稳定、愿意倾听，让自己更安心。回应性研究关注被理解和关心的感受，但“感到安全”不等于已确认所有方面都安全，也不是一种固定的吸引类型。<a href=\"#ref-9\" aria-label=\"参考文献 9\">[9]</a></p>\n        </div>\n        <div class=\"extra-card\">\n          <h4>🌀 共鸣吸引</h4>\n          <p>相近的音乐、阅读或其他兴趣可能让交流更容易。共同爱好、感觉被理解和想建立关系是不同体验；喜欢同一首歌，不保证对生活方式或边界有相同期待。<a href=\"#ref-12\" aria-label=\"参考文献 12\">[12]</a></p>\n        </div>\n        <div class=\"extra-card\">\n          <h4>🎭 身份认同吸引</h4>\n          <p>共同语言、文化或身份经验，可能让人预期更容易被理解。共享标签并不意味着拥有相同经历或观点，也不能仅凭社群归属推定双方的安全感、吸引或关系意愿。</p>\n        </div>\n        <div class=\"extra-card\">\n          <h4>🔋 能量/气场吸引</h4>\n          <p>“气场”可以概括声音、表情、动作、表达方式和场合共同形成的印象。它有助于表达尚难拆分的感受，但不表示测到了某种能量、频率或不可见的吸引力场。</p>\n        </div>\n        <div class=\"extra-card\">\n          <h4>🌱 潜力吸引</h4>\n          <p>有人会被对方的目标、学习意愿或自己想象中的未来打动。应把已观察到的行动与尚未兑现的期待分开；偏好研究不能保证某个人按预想成长，也不能将“潜力吸引”归于单一进化机制。<a href=\"#ref-13\" aria-label=\"参考文献 13\">[13]</a></p>\n        </div>\n        <div class=\"extra-card\">\n          <h4>🌊 创伤性依附（非吸引类型）</h4>\n          <p>通常指受害者对施害者仍有强烈依附，可用于理解部分伤害关系。2025 年跨文化研究仍指出测量与推广的局限。它不是共同经历逆境后的亲近，也不能仅凭“舍不得离开”来判定；需同时了解现实威胁、资源和支持。<a href=\"#ref-14\" aria-label=\"参考文献 14\">[14]</a></p>\n        </div>\n        <div class=\"extra-card\">\n          <h4>⚡ 魅力吸引</h4>\n          <p>“有魅力”是对感染力、表达或整体印象的评价，可能与审美、智识或浪漫兴趣重叠。觉得某人令人着迷，与希望认识其本人、相信其观点或愿意服从其决定，是不同的事。</p>\n        </div>\n        <div class=\"extra-card\">\n          <h4>👑 社会/地位吸引</h4>\n          <p>成就、资源或影响力可能影响评价，但口头择偶偏好与现实互动中的喜欢并不总一致。研究中的平均关联，也不能用来概括某个性别或替个人断定动机。<a href=\"#ref-13\" aria-label=\"参考文献 13\">[13]</a></p>\n        </div>\n        <div class=\"extra-card\">\n          <h4>🎨 创造力吸引</h4>\n          <p>可能被对方的创意、作品或解决问题的方式打动。这更适合作为吸引线索来描述：欣赏作品、希望合作、想与创作者成为朋友或恋人，不能彼此代替。</p>\n        </div>\n        <div class=\"extra-card\">\n          <h4>🤝 照料吸引</h4>\n          <p>想照顾某个人与希望被其照顾，是相关但不同的愿望；还可能涉及关怀、责任、依恋或现实需要。它们不能单独证明浪漫吸引，接受照顾也不意味着欠下亲密关系的义务。</p>\n        </div>\n        <div class=\"extra-card\">\n          <h4>🪞 镜像吸引</h4>\n          <p>“像看见另一个自己”可能来自经历或观点相似，也可能是初识时的推测。元分析区分实际相似与感知相似，二者的关联随情境而变；不能由熟悉感推断相同创伤、人格结构或共同命运。<a href=\"#ref-12\" aria-label=\"参考文献 12\">[12]</a></p>\n        </div>\n        <div class=\"extra-card\">\n          <h4>🌒 禁忌吸引</h4>\n          <p>禁忌或阻力可能改变注意与感受，却没有“越反对越爱”的普遍定律。2014 年对“罗密欧与朱丽叶效应”的重复研究未复现原结果，较多干预反而与较差关系质量相关；这同样不能证明外界反对总是正确。<a href=\"#ref-15\" aria-label=\"参考文献 15\">[15]</a></p>\n        </div>\n      </div>\n    </div>"
+  ],
+  "disclaimersHtml": [
+    "<div class=\"disclaimer-box\">\n      <strong>把感受与关系决定分别说清：</strong>可以先描述“我希望和这个人做什么、哪些事不想做”，再决定某个标签是否有帮助。不确定、很少体验某类吸引，或同时有多种感受，都不需要靠这张表获得认证。<br><br>\n      <strong>关系需要双方参与：</strong>一方的吸引不保证互相喜欢，也不决定关系名称、排他安排或身体边界。双方可以按自己的理解协商，并随时表达拒绝与变化。本表用于学习和自我理解，不作诊断；若存在持续困扰、控制或暴力，可以根据实际需要寻求支持。\n    </div>"
+  ],
+  "references": {
+    "title": "参考文献",
+    "leadHtml": "社群资料记录词语用法，研究分别考察吸引、亲密或关系，尚未验证本表的八类划分。样本与文化范围有限，表内例子不是研究个案。",
+    "summaryLabel": "查看文献（16 条）",
+    "itemsHtml": [
+      {
+        "id": "ref-1",
+        "html": "AUREA. (2021，更新). <a href=\"https://www.aromanticism.org/en/basic-terms\" target=\"_blank\" rel=\"noopener noreferrer\">Basic Terms.</a> / <a href=\"https://www.aromanticism.org/en/attraction-relationship-terms\" target=\"_blank\" rel=\"noopener noreferrer\">Attraction and Relationship Terms.</a> <span class=\"reference-note\">社群术语；记录 SAM、各类吸引与 QPR 用法，定义并非人人一致。</span>"
+      },
+      {
+        "id": "ref-2",
+        "html": "National Academies of Sciences, Engineering, and Medicine. (2022). <a href=\"https://www.nationalacademies.org/read/26424/chapter/1\" target=\"_blank\" rel=\"noopener noreferrer\">Measuring Sex, Gender Identity, and Sexual Orientation.</a> <span class=\"reference-note\">共识报告；区分吸引、行为与身份，测量建议主要面向美国。</span>"
+      },
+      {
+        "id": "ref-3",
+        "html": "Diamond, L. M. (2003). <a href=\"https://doi.org/10.1037/0033-295X.110.1.173\" target=\"_blank\" rel=\"noopener noreferrer\">What does sexual orientation orient? A biobehavioral model distinguishing romantic love and sexual desire.</a> <em>Psychological Review.</em> <span class=\"reference-note\">理论模型；讨论浪漫爱与性欲望的联系和区别。</span>"
+      },
+      {
+        "id": "ref-4",
+        "html": "Vandervoort, M., et al. (2024). <a href=\"https://doi.org/10.1007/s10508-024-02852-2\" target=\"_blank\" rel=\"noopener noreferrer\">Victim Sexual Arousal During Nonconsensual Sex: A Scoping Review.</a> <em>Archives of Sexual Behavior.</em> <span class=\"reference-note\">范围综述；非自愿情境也可能有身体反应，资料不足以确定发生率。</span>"
+      },
+      {
+        "id": "ref-5",
+        "html": "Ueda, R. (2022). <a href=\"https://doi.org/10.3389/fpsyg.2022.896514\" target=\"_blank\" rel=\"noopener noreferrer\">Neural Processing of Facial Attractiveness and Romantic Love: An Overview and Suggestions for Future Empirical Studies.</a> <em>Frontiers in Psychology.</em> <span class=\"reference-note\">研究概览；面孔美感、初始兴趣与长期吸引的关系仍待研究。</span>"
+      },
+      {
+        "id": "ref-6",
+        "html": "Packheiser, J., et al. (2024). <a href=\"https://doi.org/10.1038/s41562-024-01841-8\" target=\"_blank\" rel=\"noopener noreferrer\">A systematic review and multivariate meta-analysis of the physical and mental health benefits of touch interventions.</a> <em>Nature Human Behaviour.</em> <span class=\"reference-note\">触摸干预元分析；有盲法与小样本偏倚局限，未验证感官吸引。</span>"
+      },
+      {
+        "id": "ref-7",
+        "html": "Bode, A., &amp; Kowal, M. (2023). <a href=\"https://doi.org/10.3389/fpsyg.2023.983419\" target=\"_blank\" rel=\"noopener noreferrer\">Toward consistent reporting of sample characteristics in studies investigating the biological mechanisms of romantic love.</a> <em>Frontiers in Psychology.</em> <span class=\"reference-note\">非系统综述；恋爱生物机制研究的样本代表性与可比性不足。</span>"
+      },
+      {
+        "id": "ref-8",
+        "html": "Fowler, J. A., et al. (2024). <a href=\"https://doi.org/10.1080/19317611.2024.2311158\" target=\"_blank\" rel=\"noopener noreferrer\">Exploring Aromanticism Through an Online Qualitative Investigation With the Aromantic Community: “Freeing, Alienating, and Utterly Fantastic”.</a> <em>International Journal of Sexual Health.</em> <span class=\"reference-note\">便利样本的质性调查；呈现经验多样性，不能估计人群比例。</span>"
+      },
+      {
+        "id": "ref-9",
+        "html": "Laurenceau, J.-P., et al. (1998). <a href=\"https://doi.org/10.1037/0022-3514.74.5.1238\" target=\"_blank\" rel=\"noopener noreferrer\">Intimacy as an interpersonal process: The importance of self-disclosure, partner disclosure, and perceived partner responsiveness in interpersonal exchanges.</a> <em>Journal of Personality and Social Psychology.</em> <span class=\"reference-note\">日记研究；披露与回应性关联亲密感，不证明披露越多越好。</span>"
+      },
+      {
+        "id": "ref-10",
+        "html": "Pezirkianidis, C., et al. (2023). <a href=\"https://doi.org/10.3389/fpsyg.2023.1059057\" target=\"_blank\" rel=\"noopener noreferrer\">Adult friendship and wellbeing: A systematic review with practical implications.</a> <em>Frontiers in Psychology.</em> <span class=\"reference-note\">系统综述；友谊与福祉的证据随结局不同，不能保证个别关系的效果。</span>"
+      },
+      {
+        "id": "ref-11",
+        "html": "Mollet, A. L., et al. (2026，在线发表). <a href=\"https://doi.org/10.1080/00224499.2026.2658111\" target=\"_blank\" rel=\"noopener noreferrer\">Expansive Intimacies: Celebrating the Intimacy of Asexual and Aromantic People.</a> <em>The Journal of Sex Research.</em> <span class=\"reference-note\">基于 69 名无性恋大学生与研究生资料的亲密框架；不是分类验证或普查。</span>"
+      },
+      {
+        "id": "ref-12",
+        "html": "Montoya, R. M., et al. (2008). <a href=\"https://doi.org/10.1177/0265407508096700\" target=\"_blank\" rel=\"noopener noreferrer\">Is actual similarity necessary for attraction? A meta-analysis of actual and perceived similarity.</a> <em>Journal of Social and Personal Relationships.</em> <span class=\"reference-note\">元分析；实际相似与感知相似的关联依赖互动情境。</span>"
+      },
+      {
+        "id": "ref-13",
+        "html": "Eastwick, P. W., et al. (2014). <a href=\"https://doi.org/10.1037/a0032432\" target=\"_blank\" rel=\"noopener noreferrer\">The predictive validity of ideal partner preferences: A review and meta-analysis.</a> <em>Psychological Bulletin.</em> <span class=\"reference-note\">偏好预测效度元分析；不是择偶公式，也未直接检验“潜力吸引”。</span>"
+      },
+      {
+        "id": "ref-14",
+        "html": "Chenneville, T., et al. (2025). <a href=\"https://doi.org/10.1002/bsl.2723\" target=\"_blank\" rel=\"noopener noreferrer\">Similarities and Differences in Trauma Bonding Among Young Adults in the U.S. and Kenya: Implications for Forensic Assessment.</a> <em>Behavioral Sciences &amp; the Law.</em> <span class=\"reference-note\">美、肯年轻成人自报研究；测量与文化差异限制了个体解释。</span>"
+      },
+      {
+        "id": "ref-15",
+        "html": "Sinclair, H. C., et al. (2014). <a href=\"https://doi.org/10.1027/1864-9335/a000181\" target=\"_blank\" rel=\"noopener noreferrer\">Revisiting the Romeo and Juliet Effect.</a> <em>Social Psychology.</em> <span class=\"reference-note\">追踪研究；未复现“干预增强爱情”，也不能判定某次反对是否合理。</span>"
+      },
+      {
+        "id": "ref-16",
+        "html": "Yang, Y., et al. (2024). <a href=\"https://doi.org/10.1016/j.neuropsychologia.2024.109003\" target=\"_blank\" rel=\"noopener noreferrer\">Joyful growth vs. compulsive hedonism: A meta-analysis of brain activation on romantic love and addictive disorders.</a> <em>Neuropsychologia.</em> <span class=\"reference-note\">脑活动元分析；脑区重叠不等于恋爱属于成瘾。</span>"
+      }
+    ]
+  },
+  "sectionOrder": [
+    "panels",
+    "extra",
+    "references",
+    "disclaimer"
+  ],
+  "customCss": "/* 页面主题层：仅保留仍生效的旧样式；统一皮肤见 analysis-common.css（在其后加载并覆盖同名规则）。 */\n    * {\n      margin: 0;\n      padding: 0;\n      box-sizing: border-box;\n    }\n\n    .spectrum-note {\n      margin-top: 10px;\n      font-size: 0.8rem;\n      padding: 6px 14px;\n      border-radius: 20px;\n      font-weight: 500;\n    }\n\n    .row-body {\n      background: linear-gradient(135deg, #fff7ed, #fff3e6);\n      border-left: 3px solid #ea580c;\n    }\n\n    .row-emotion {\n      background: linear-gradient(135deg, #eff6ff, #e8f0fe);\n      border-left: 3px solid #1d4ed8;\n    }\n\n    .row-cognitive {\n      background: linear-gradient(135deg, #f0fdf4, #eafaf1);\n      border-left: 3px solid #15803d;\n    }\n\n    .tag-sex {\n      background: #fce4ec;\n      color: #9d174d;\n      border-color: #f8bbd0;\n      font-weight: 600;\n    }\n\n    .tag-rom {\n      background: #ede7f6;\n      color: #5b21b6;\n      border-color: #d1c4e9;\n      font-weight: 600;\n    }\n\n    .tag-none {\n      background: #e8f5e9;\n      color: #2e7d32;\n      border-color: #c8e6c9;\n      font-weight: 600;\n    }\n\n    .tag-may {\n      background: #fff9c4;\n      color: #7a6000;\n      border-color: #fff176;\n      font-weight: 600;\n    }\n\n    .highlight-text {\n      margin-top: 8px;\n      font-size: 0.79rem;\n      padding: 6px 8px;\n      border-radius: 12px;\n      font-style: italic;\n    }\n\n    .lv-body .badge-dot {\n      background: #ea580c;\n    }\n\n    .lv-emotion .badge-dot {\n      background: #1d4ed8;\n    }\n\n    .lv-cognitive .badge-dot {\n      background: #15803d;\n    }\n\n    .extra-section {\n      padding: 24px 20px;\n      margin: 28px 0 24px;\n      border: 1px solid #e2e8f0;\n    }\n\n    .extra-section h3 {\n      font-family: var(--font-reading);\n      font-size: 1.2rem;\n      margin-bottom: 6px;\n    }\n\n    .extra-section>p {\n      font-size: 0.76rem;\n      color: #64748b;\n      margin-bottom: 16px;\n    }\n\n    .extra-grid {\n      display: grid;\n      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));\n      gap: 12px;\n    }\n\n    .extra-card {\n      border-radius: 18px;\n      padding: 16px 18px;\n      border: 1px solid #f1f5f9;\n      border-left: 4px solid #94a3b8;\n    }\n\n    .extra-card h4 {\n      font-size: 0.85rem;\n      margin: 0 0 5px;\n      font-weight: 700;\n    }\n\n    .extra-card p {\n      font-size: 0.75rem;\n      line-height: 1.5;\n      margin: 0;\n    }\n\n    .disclaimer-box {\n      border: 1px solid #fed7aa;\n      border-radius: 16px;\n      padding: 14px 18px;\n      margin: 18px 0;\n      font-size: 0.8rem;\n      line-height: 1.5;\n    }\n\n    .disclaimer-box strong {\n      color: #c2410c;\n    }\n\n    @media (max-width: 780px) {\n      body {\n        padding: 12px;\n      }\n\n      h1 {\n        font-size: 1.5rem;\n      }\n\n      tr {\n        margin-bottom: 24px;\n        border-radius: 24px;\n        background: white;\n        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);\n        padding: 16px 18px;\n        border-left: 5px solid;\n      }\n\n      .row-body {\n        background: #fff7ed;\n        border-left-color: #ea580c;\n      }\n\n      .row-emotion {\n        background: #eff6ff;\n        border-left-color: #1d4ed8;\n      }\n\n      .row-cognitive {\n        background: #f0fdf4;\n        border-left-color: #15803d;\n      }\n\n      td {\n        flex-wrap: wrap;\n      }\n\n      td::before {\n        width: 90px;\n        flex-shrink: 0;\n      }\n\n      td:first-child {\n        padding-bottom: 12px;\n      }\n\n      .concept-cell {\n        width: 100%;\n        flex-direction: row !important;\n        align-items: center !important;\n        justify-content: space-between !important;\n        gap: 10px !important;\n      }\n\n      .concept-pill {\n        flex-direction: row !important;\n        align-items: center !important;\n        gap: 8px !important;\n        flex-wrap: wrap !important;\n      }\n\n      .concept-name {\n        font-size: 1.02rem !important;\n      }\n\n      .concept-en {\n        font-size: 0.76rem !important;\n        padding: 2px 8px !important;\n        margin-top: 0 !important;\n      }\n\n      .detail-btn {\n        margin-top: 0 !important;\n        margin-left: auto !important;\n        flex-shrink: 0 !important;\n        font-size: 0.78rem !important;\n        padding: 3px 9px !important;\n      }\n\n      .tag-list,\n      .highlight-text,\n      .badge {\n        width: auto;\n        flex: auto;\n      }\n\n      .modal-box {\n        width: 95%;\n        padding: 24px 20px;\n        max-height: 85vh;\n      }\n\n      .modal-title {\n        font-size: 1.4rem;\n      }\n\n      .panels {\n        grid-template-columns: 1fr 1fr;\n      }\n\n      .extra-grid {\n        grid-template-columns: 1fr 1fr;\n      }\n\n    }\n\n    @media (max-width: 480px) {\n      .panels {\n        grid-template-columns: 1fr;\n      }\n\n      .extra-grid {\n        grid-template-columns: 1fr;\n      }\n\n      .concept-cell {\n        gap: 6px !important;\n      }\n\n      .concept-pill {\n        gap: 6px !important;\n      }\n\n      .concept-name {\n        font-size: 0.95rem !important;\n      }\n\n      .concept-en {\n        font-size: 0.75rem !important;\n        padding: 2px 6px !important;\n      }\n\n      .detail-btn {\n        font-size: 0.76rem !important;\n        padding: 2px 7px !important;\n      }\n\n    }\n\n    :root[data-theme=\"dark\"] .spectrum-note {\n      background: #2a2412;\n      border-color: #5c4a1e;\n      color: #f0d68a;\n    }\n\n    :root[data-theme=\"dark\"] .row-body {\n      background: linear-gradient(135deg, #2a1c12, #241910);\n    }\n\n    :root[data-theme=\"dark\"] .row-emotion {\n      background: linear-gradient(135deg, #121d2e, #101826);\n    }\n\n    :root[data-theme=\"dark\"] .row-cognitive {\n      background: linear-gradient(135deg, #0f2417, #0d2014);\n    }\n\n    :root[data-theme=\"dark\"] .tag-sex {\n      background: rgba(244, 114, 182, 0.16);\n      color: #f9a8d4;\n      border-color: rgba(244, 114, 182, 0.3);\n    }\n\n    :root[data-theme=\"dark\"] .tag-rom {\n      background: rgba(167, 139, 250, 0.16);\n      color: #c4b5fd;\n      border-color: rgba(167, 139, 250, 0.3);\n    }\n\n    :root[data-theme=\"dark\"] .tag-none {\n      background: rgba(74, 222, 128, 0.14);\n      color: #86efac;\n      border-color: rgba(74, 222, 128, 0.3);\n    }\n\n    :root[data-theme=\"dark\"] .tag-may {\n      background: rgba(250, 204, 21, 0.14);\n      color: #fde047;\n      border-color: rgba(250, 204, 21, 0.3);\n    }\n\n    :root[data-theme=\"dark\"] .extra-section {\n      background: #11161f;\n      border-color: #2a3543;\n    }\n\n    :root[data-theme=\"dark\"] .extra-section h3 {\n      color: #e6edf5;\n    }\n\n    :root[data-theme=\"dark\"] .extra-section>p {\n      color: #9aa7b8;\n    }\n\n    :root[data-theme=\"dark\"] .extra-card {\n      background: #161d27;\n      border-color: #2a3543;\n      border-left-color: #5b6573;\n    }\n\n    :root[data-theme=\"dark\"] .extra-card h4 {\n      color: #e6edf5;\n    }\n\n    :root[data-theme=\"dark\"] .extra-card p {\n      color: #c6d2e0;\n    }\n\n    :root[data-theme=\"dark\"] .disclaimer-box {\n      background: #2a1d12;\n      border-color: #5c3a1e;\n      color: #f0c79a;\n    }\n\n    :root[data-theme=\"dark\"] .disclaimer-box strong {\n      color: #fdba74;\n    }"
+}

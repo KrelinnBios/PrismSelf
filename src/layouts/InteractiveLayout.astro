@@ -1,0 +1,46 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import BackHomeButton from '@/components/shared/BackHomeButton.astro';
+import type { Locale } from '@/i18n/types';
+
+interface Props {
+  locale: Locale;
+  path: string;
+  title: string;
+  description: string;
+  themeColor?: string;
+  headline?: string;
+  bodyClass?: string;
+  htmlClass?: string;
+  pageCss?: string;
+}
+
+const {
+  locale,
+  path,
+  title,
+  description,
+  themeColor,
+  headline,
+  bodyClass = '',
+  htmlClass = '',
+  pageCss,
+} = Astro.props;
+---
+
+<BaseLayout
+  locale={locale}
+  path={path}
+  title={title}
+  description={description}
+  themeColor={themeColor}
+  structuredDataType="WebApplication"
+  headline={headline}
+  bodyClass={bodyClass}
+  htmlClass={htmlClass}
+  pageCss={pageCss}
+>
+  <slot name="head" slot="head" />
+  <BackHomeButton locale={locale} />
+  <slot />
+</BaseLayout>

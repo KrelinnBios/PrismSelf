@@ -1,0 +1,39 @@
+---
+import { render, type CollectionEntry } from 'astro:content';
+import '@/styles/categories/topics.css';
+import ContentLayout from '@/layouts/ContentLayout.astro';
+import SupportCta from '@/components/shared/SupportCta.astro';
+import TraditionalWrapper from '@/components/shared/TraditionalWrapper.astro';
+import type { Locale } from '@/i18n/types';
+
+interface Props {
+  entry: CollectionEntry<'topics'>;
+  locale: Locale;
+}
+
+const { entry, locale } = Astro.props;
+const { data } = entry;
+const { Content } = await render(entry);
+---
+
+<ContentLayout
+  locale={locale}
+  path={data.originalPath}
+  title={data.title}
+  description={data.description}
+  themeColor={data.themeColor}
+  structuredDataType="Article"
+  headline={data.title}
+  bodyClass="typora-export"
+  showSupport={false}
+  pageCss={data.customCss}
+>
+  <div class="typora-export-content">
+    <div id="write">
+      <TraditionalWrapper locale={locale}>
+        <Content />
+      </TraditionalWrapper>
+      <SupportCta locale={locale} variant="embedded" />
+    </div>
+  </div>
+</ContentLayout>

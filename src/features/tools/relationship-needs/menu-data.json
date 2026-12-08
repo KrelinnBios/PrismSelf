@@ -1,0 +1,349 @@
+{
+  "statuses": [
+    {
+      "id": "need",
+      "label": "核心需求"
+    },
+    {
+      "id": "prefer",
+      "label": "偏好期待"
+    },
+    {
+      "id": "discuss",
+      "label": "可以商量"
+    },
+    {
+      "id": "limit",
+      "label": "目前不接受"
+    }
+  ],
+  "categories": [
+    {
+      "id": "relationship",
+      "icon": "定",
+      "title": "关系定义与未来",
+      "subtitle": "承诺方式 · 长期方向 · 关系命名",
+      "items": [
+        {
+          "id": "relationship-label",
+          "title": "用明确的称呼定义彼此的关系",
+          "desc": "例如伴侣、恋人、搭档、QPR 伙伴或其他自定义称呼"
+        },
+        {
+          "id": "relationship-public",
+          "title": "向重要的人公开或确认这段关系"
+        },
+        {
+          "id": "relationship-exclusivity",
+          "title": "约定关系是否排他，以及排他的具体范围",
+          "desc": "可分别讨论浪漫、性、情感和生活层面的边界"
+        },
+        {
+          "id": "relationship-priority",
+          "title": "在重大决定中优先考虑彼此"
+        },
+        {
+          "id": "relationship-cohabit",
+          "title": "未来共同居住或长期共享生活空间"
+        },
+        {
+          "id": "relationship-marriage",
+          "title": "结婚、登记或建立其他法律关系"
+        },
+        {
+          "id": "relationship-parenting",
+          "title": "共同养育孩子，或承担稳定的照护角色"
+        },
+        {
+          "id": "relationship-future",
+          "title": "定期讨论关系方向与长期计划"
+        }
+      ]
+    },
+    {
+      "id": "emotion",
+      "icon": "心",
+      "title": "情感亲密与支持",
+      "subtitle": "表达爱意 · 脆弱分享 · 情绪照护",
+      "items": [
+        {
+          "id": "emotion-affection",
+          "title": "经常用语言或行动表达在乎与欣赏"
+        },
+        {
+          "id": "emotion-love",
+          "title": "使用“爱你”等直接的情感表达"
+        },
+        {
+          "id": "emotion-vulnerability",
+          "title": "分享脆弱、害怕、羞耻或不确定的感受"
+        },
+        {
+          "id": "emotion-hard-times",
+          "title": "在压力、疾病或低谷时提供稳定支持"
+        },
+        {
+          "id": "emotion-past",
+          "title": "谈论彼此的成长经历和过去的感情"
+        },
+        {
+          "id": "emotion-hopes",
+          "title": "分享个人目标、愿望和对未来的想象"
+        },
+        {
+          "id": "emotion-mental-health",
+          "title": "讨论心理健康状态与可提供的支持范围"
+        },
+        {
+          "id": "emotion-repair",
+          "title": "冲突后主动安抚、修复，重新走近彼此"
+        }
+      ]
+    },
+    {
+      "id": "communication",
+      "icon": "沟",
+      "title": "沟通与冲突",
+      "subtitle": "联系频率 · 分歧表达 · 修复机制",
+      "items": [
+        {
+          "id": "communication-checkin",
+          "title": "每天或定期互相问候、同步近况"
+        },
+        {
+          "id": "communication-text",
+          "title": "通过文字消息保持日常联系"
+        },
+        {
+          "id": "communication-call",
+          "title": "通过电话或视频进行较长交流"
+        },
+        {
+          "id": "communication-decisions",
+          "title": "重要决定前先告知或共同讨论"
+        },
+        {
+          "id": "communication-disagreement",
+          "title": "可以直接表达不满、拒绝和不同意见"
+        },
+        {
+          "id": "communication-timeout",
+          "title": "情绪过载时允许暂停，并约定回来继续谈"
+        },
+        {
+          "id": "communication-honesty",
+          "title": "主动说明可能影响关系的重要信息"
+        },
+        {
+          "id": "communication-checkup",
+          "title": "定期做一次关系状态检查"
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "icon": "伴",
+      "title": "相处时间与日常",
+      "subtitle": "陪伴节奏 · 共同活动 · 生活参与",
+      "items": [
+        {
+          "id": "time-scheduled",
+          "title": "安排固定或可预期的见面时间"
+        },
+        {
+          "id": "time-date",
+          "title": "有意识地安排约会或特别的相处时刻"
+        },
+        {
+          "id": "time-hobbies",
+          "title": "发展共同爱好、项目或固定活动"
+        },
+        {
+          "id": "time-ordinary",
+          "title": "一起打理日常生活，例如吃饭、采购或做家务"
+        },
+        {
+          "id": "time-overnight",
+          "title": "一起过夜，或长时间共享私人空间"
+        },
+        {
+          "id": "time-travel",
+          "title": "共同旅行、度假，或去外地参加活动"
+        },
+        {
+          "id": "time-initiative",
+          "title": "见面和计划都由双方主动发起"
+        },
+        {
+          "id": "time-presence",
+          "title": "相处时留出不受手机或工作打扰的专注时间"
+        }
+      ]
+    },
+    {
+      "id": "social",
+      "icon": "社",
+      "title": "社交融入与可见度",
+      "subtitle": "朋友家人 · 公开程度 · 社交参与",
+      "items": [
+        {
+          "id": "social-friends",
+          "title": "认识并融入彼此的重要朋友圈"
+        },
+        {
+          "id": "social-family",
+          "title": "认识彼此的家人或重要照护者"
+        },
+        {
+          "id": "social-events",
+          "title": "以彼此的重要关系身份参加社交活动"
+        },
+        {
+          "id": "social-defend",
+          "title": "在外界误解、轻视或冒犯这段关系时，愿意适度维护彼此",
+          "desc": "例如纠正不当称呼、回应冒犯玩笑，或避免让一方独自承担公开压力"
+        },
+        {
+          "id": "social-work",
+          "title": "在工作或专业场合中适度公开关系"
+        },
+        {
+          "id": "social-celebrations",
+          "title": "一起度过节日、生日或重要纪念日"
+        },
+        {
+          "id": "social-online",
+          "title": "可以接受拍照、合照，也可以出现在彼此的公开记录中",
+          "desc": "例如朋友圈、相册、活动记录或共同纪念内容"
+        },
+        {
+          "id": "social-other-relations",
+          "title": "认识彼此的其他重要关系或伴侣",
+          "desc": "适用于多重伴侣、非单偶或拥有多种核心关系的情境"
+        }
+      ]
+    },
+    {
+      "id": "autonomy",
+      "icon": "界",
+      "title": "自主、隐私与边界",
+      "subtitle": "独处空间 · 独立关系 · 权力平衡",
+      "items": [
+        {
+          "id": "autonomy-alone",
+          "title": "保留不需要解释用途的独处时间"
+        },
+        {
+          "id": "autonomy-friends",
+          "title": "维持各自独立的朋友和社交生活"
+        },
+        {
+          "id": "autonomy-interests",
+          "title": "支持彼此发展独立兴趣、目标与身份"
+        },
+        {
+          "id": "autonomy-privacy",
+          "title": "保留手机、账号、日记和通信隐私"
+        },
+        {
+          "id": "autonomy-decisions",
+          "title": "个人身体、职业与生活选择由本人最终决定"
+        },
+        {
+          "id": "autonomy-other-intimacy",
+          "title": "允许发展其他亲密、浪漫或性关系",
+          "desc": "可进一步拆分，分别讨论关系类型、知情方式与安全边界"
+        },
+        {
+          "id": "autonomy-space",
+          "title": "在共同生活中拥有自己的空间和物品边界"
+        },
+        {
+          "id": "autonomy-power",
+          "title": "重要规则由双方平等协商，不由一方单方面决定"
+        }
+      ]
+    },
+    {
+      "id": "practical",
+      "icon": "务",
+      "title": "金钱与生活责任",
+      "subtitle": "费用安排 · 家务照护 · 风险分担",
+      "items": [
+        {
+          "id": "practical-costs",
+          "title": "明确日常约会与共同活动的费用分担方式"
+        },
+        {
+          "id": "practical-budget",
+          "title": "为旅行、居住或共同计划设立预算"
+        },
+        {
+          "id": "practical-support",
+          "title": "在能力范围内为彼此提供经济支持"
+        },
+        {
+          "id": "practical-assets",
+          "title": "共同储蓄、持有资产或承担长期财务责任"
+        },
+        {
+          "id": "practical-transparency",
+          "title": "对可能影响共同生活的收入、债务和风险保持透明"
+        },
+        {
+          "id": "practical-chores",
+          "title": "公平分配家务、采购和行政事务"
+        },
+        {
+          "id": "practical-care",
+          "title": "生病或遇到紧急情况时承担照护与联络责任"
+        },
+        {
+          "id": "practical-emergency",
+          "title": "把对方列为紧急联系人或重要事务授权人"
+        }
+      ]
+    },
+    {
+      "id": "intimacy",
+      "icon": "密",
+      "sensitive": true,
+      "title": "身体与性亲密",
+      "subtitle": "身体接触 · 性同意 · 健康与安全",
+      "items": [
+        {
+          "id": "intimacy-affection",
+          "title": "拥抱、依偎、牵手等不带性意味的身体接触"
+        },
+        {
+          "id": "intimacy-kissing",
+          "title": "接吻或其他带有浪漫意味的身体接触"
+        },
+        {
+          "id": "intimacy-sexual-touch",
+          "title": "进行带有性意味的触碰或互动"
+        },
+        {
+          "id": "intimacy-sex",
+          "title": "发生双方明确同意的性行为"
+        },
+        {
+          "id": "intimacy-safer-sex",
+          "title": "共同遵守避孕、屏障防护和性健康检测的约定"
+        },
+        {
+          "id": "intimacy-consent",
+          "title": "每次互动都确认同意，并允许随时改变主意"
+        },
+        {
+          "id": "intimacy-stop",
+          "title": "事先约定暂停、停止和事后照护方式"
+        },
+        {
+          "id": "intimacy-no-pressure",
+          "title": "不把身体或性亲密当作爱、承诺或关系价值的证明"
+        }
+      ]
+    }
+  ]
+}

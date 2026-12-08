@@ -1,0 +1,123 @@
+---
+import { render, type CollectionEntry } from 'astro:content';
+import '@/styles/categories/guides.css';
+import ContentLayout from '@/layouts/ContentLayout.astro';
+import FloatingToc from '@/components/navigation/FloatingToc.astro';
+import TraditionalWrapper from '@/components/shared/TraditionalWrapper.astro';
+import { localizeText } from '@/i18n/opencc';
+import type { Locale } from '@/i18n/types';
+
+interface Props {
+  entry: CollectionEntry<'guides'>;
+  locale: Locale;
+}
+
+const { entry, locale } = Astro.props;
+const { data } = entry;
+const { Content } = await render(entry);
+
+const htmlClass =
+  data.linkPalette === 'purple'
+    ? 'guide-links-purple'
+    : data.linkPalette === 'green'
+      ? 'guide-links-green'
+      : '';
+
+const headerTitle = localizeText(data.headerTitleHtml, locale);
+const introHtml = localizeText(data.introHtml, locale);
+const NUMBERED_TOC_PREFIX = /^\d{2}\s*·/;
+const tocSections = data.toc.map((item, idx) => {
+  const localizedLabel = localizeText(item.label, locale);
+  return {
+    id: item.id,
+    label: item.label,
+    displayLabel: NUMBERED_TOC_PREFIX.test(item.label)
+      ? localizedLabel
+      : `${String(idx + 1).padStart(2, '0')} · ${localizedLabel}`,
+    title: item.title,
+    description: item.description,
+    highlight: Boolean(item.highlight),
+  };
+});
+const quickNavLabel = localizeText('快速目录 · Quick Navigation', locale);
+---
+
+<ContentLayout
+  locale={locale}
+  path={data.originalPath}
+  title={data.title}
+  description={data.description}
+  themeColor={data.themeColor}
+  structuredDataType="Article"
+  headline={data.title}
+  bodyClass="typora-export guide-ready"
+  htmlClass={htmlClass}
+  supportVariant="guide"
+  showSupport={false}
+  pageCss={data.customCss}
+>
+  <div class="typora-export-content">
+    <div id="write">
+      <header>
+        <div class="header-label">{localizeText(data.headerLabel, locale)}</div>
+        <h1 set:html={headerTitle} />
+        {data.headerSub && <div class="header-sub">{localizeText(data.headerSub, locale)}</div>}
+        <div class="header-ornament"></div>
+      </header>
+
+      <section class="intro-section">
+        <Fragment set:html={introHtml} />
+        <div class="divider"></div>
+        <div class="category-title">{quickNavLabel}</div>
+        <div class="terms-grid toc-grid">
+          {
+            tocSections.map((item) => (
+              <a
+                class={item.highlight ? 'term-card toc-card highlight' : 'term-card toc-card'}
+                href={item.id ? `#${item.id}` : '#'}
+              >
+                <div class="term-corner"></div>
+                <span class="term-en">{item.displayLabel}</span>
+                <span class="term-zh">{localizeText(item.title, locale)}</span>
+                <div class="term-desc">{localizeText(item.description, locale)}</div>
+              </a>
+            ))
+          }
+        </div>
+      </section>
+
+      <div class="main-content">
+        <TraditionalWrapper locale={locale}>
+          <Content />
+        </TraditionalWrapper>
+        <aside class="prism-support-cta prism-support-cta--guide" aria-label={localizeText('支持本站', locale)}>
+          <span class="prism-support-heart" aria-hidden="true">♡</span>
+          <div class="prism-support-content">
+            <strong>{localizeText('支持本站', locale)}</strong>
+            <p>
+              {
+                localizeText(
+                  'PrismSelf 免费开放，由个人持续维护。如果这里对你有帮助，可以自愿支持项目。',
+                  locale,
+                )
+              }
+            </p>
+          </div>
+          <button
+            class="prism-support-button"
+            type="button"
+            data-prism-support-open
+            aria-controls="prismSupportDialog"
+          >
+            {localizeText('支持项目', locale)}
+          </button>
+        </aside>
+      </div>
+
+      <FloatingToc
+        sections={tocSections.map((s) => ({ id: s.id, title: s.title }))}
+        locale={locale}
+      />
+    </div>
+  </div>
+</ContentLayout>
