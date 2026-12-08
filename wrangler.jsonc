@@ -1,6 +1,9 @@
 {
   "name": "prismself",
   "compatibility_date": "2026-11-30",
+  "build": {
+    "command": "npm run build"
+  },
   "workers_dev": true,
   "observability": {
     "enabled": true,

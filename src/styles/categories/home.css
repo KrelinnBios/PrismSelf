@@ -225,7 +225,8 @@
 
     #cardSearch {
       height: 50px;
-      padding: 14px 16px 14px 44px !important;
+      padding: 0 16px 1px 44px !important;
+      line-height: normal !important;
     }
 
     .search-input:focus {
@@ -1440,8 +1441,10 @@
       }
 
       #cardSearch {
-        padding: 15px 16px 15px 44px !important;
+        height: 50px;
+        padding: 0 16px 1px 44px !important;
         font-size: 15px !important;
+        line-height: normal !important;
       }
 
       .search-icon {
