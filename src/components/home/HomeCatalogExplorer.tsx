@@ -106,6 +106,7 @@ export default function HomeCatalogExplorer({
   useEffect(() => {
     const searchEl = document.getElementById('cardSearch') as HTMLInputElement | null;
     if (!searchEl) return;
+    const clearBtn = document.getElementById('cardSearchClear') as HTMLButtonElement | null;
 
     // Sync any pre-hydration typing
     if (searchEl.value) {
@@ -126,13 +127,28 @@ export default function HomeCatalogExplorer({
       }
     };
 
+    const onClear = () => {
+      searchEl.value = '';
+      setQuery('');
+      searchEl.focus();
+    };
+
     searchEl.addEventListener('input', onInput);
     searchEl.addEventListener('keydown', onKeyDown);
+    clearBtn?.addEventListener('click', onClear);
     return () => {
       searchEl.removeEventListener('input', onInput);
       searchEl.removeEventListener('keydown', onKeyDown);
+      clearBtn?.removeEventListener('click', onClear);
     };
   }, []);
+
+  useEffect(() => {
+    const clearBtn = document.getElementById('cardSearchClear') as HTMLButtonElement | null;
+    if (clearBtn) {
+      clearBtn.hidden = query.length === 0;
+    }
+  }, [query]);
 
   // Scroll-spy for sidebar active state
   useEffect(() => {

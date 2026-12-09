@@ -224,8 +224,9 @@
     }
 
     #cardSearch {
-      height: 50px;
-      padding: 0 16px 1px 44px !important;
+      height: 48px;
+      padding: 0 46px 1px 46px !important;
+      font-size: 16px !important;
       line-height: normal !important;
     }
 
@@ -243,10 +244,14 @@
       left: 16px;
       top: 50%;
       transform: translateY(-50%);
-      width: 18px;
-      height: 18px;
+      width: 20px;
+      height: 20px;
       fill: var(--search-icon);
       pointer-events: none;
+    }
+
+    .search-wrap .search-clear-btn {
+      right: 9px;
     }
 
     .section.is-hidden,
@@ -1441,16 +1446,20 @@
       }
 
       #cardSearch {
-        height: 50px;
-        padding: 0 16px 1px 44px !important;
-        font-size: 15px !important;
+        height: 48px;
+        padding: 0 46px 1px 46px !important;
+        font-size: 16px !important;
         line-height: normal !important;
       }
 
       .search-icon {
-        left: 17px;
-        width: 17px;
-        height: 17px;
+        left: 16px;
+        width: 20px;
+        height: 20px;
+      }
+
+      .search-wrap .search-clear-btn {
+        right: 11px;
       }
 
       .layout {

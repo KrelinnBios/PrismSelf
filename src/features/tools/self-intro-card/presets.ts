@@ -43,6 +43,7 @@ export interface SelfIntroBundle {
   fontCnDefaultLabel: string;
   fontEnDefaultLabel: string;
   fontSearchPlaceholder: string;
+  fontSearchClearAria: string;
   fontSearchCnAria: string;
   fontSearchEnAria: string;
   fontHintDefault: string;
@@ -251,6 +252,7 @@ export function getLocalizedSelfIntroBundle(locale: Locale): SelfIntroBundle {
     fontCnDefaultLabel: t('系统默认'),
     fontEnDefaultLabel: t('跟随中文字体'),
     fontSearchPlaceholder: t('搜索字体名称（中文或英文）'),
+    fontSearchClearAria: t('清空字体搜索'),
     fontSearchCnAria: t('搜索中文字体'),
     fontSearchEnAria: t('搜索英文字体'),
     fontHintDefault: t(

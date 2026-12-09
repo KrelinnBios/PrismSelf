@@ -671,28 +671,53 @@ body:not(.home-page) :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):is(:h
   box-shadow: 0 0 0 3px var(--search-focus-ring, var(--prism-input-focus-ring, rgba(180, 193, 206, 0.14))) !important;
 }
 
-:root body input[type="search"]::-webkit-search-cancel-button {
+:root body input[type="search"]::-webkit-search-cancel-button,
+:root body input[type="search"]::-webkit-search-decoration {
   -webkit-appearance: none;
   appearance: none;
-  width: 14px;
-  height: 14px;
-  margin: 0;
-  background-color: #737373;
-  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m4 4 8 8m0-8-8 8' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
-  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m4 4 8 8m0-8-8 8' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
+  display: none;
+}
+
+.search-clear-btn {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--prism-input-icon, var(--search-icon, #7a8ca0));
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
+  transition: color 0.16s ease, background-color 0.16s ease;
 }
 
-:root body input[type="search"]::-webkit-search-cancel-button:hover {
-  background-color: #525252;
+.search-clear-btn[hidden] {
+  display: none;
 }
 
-:root[data-theme="dark"] body input[type="search"]::-webkit-search-cancel-button {
-  background-color: #a3a3a3;
+.search-clear-btn svg {
+  width: 17px;
+  height: 17px;
+  display: block;
 }
 
-:root[data-theme="dark"] body input[type="search"]::-webkit-search-cancel-button:hover {
-  background-color: #d4d4d4;
+.search-clear-btn:hover,
+.search-clear-btn:focus-visible {
+  color: var(--prism-link-hover);
+  background: color-mix(in srgb, var(--prism-accent-solid) 13%, transparent);
+  outline: none;
+}
+
+:root[data-theme="dark"] .search-clear-btn:hover,
+:root[data-theme="dark"] .search-clear-btn:focus-visible {
+  color: var(--prism-link-hover);
+  background: color-mix(in srgb, var(--prism-accent-solid) 18%, transparent);
 }
 
 @media (max-width: 640px) {

@@ -605,8 +605,8 @@ h1 em {
   left: 12px;
   top: 50%;
   transform: translateY(-50%);
-  width: 16px;
-  height: 16px;
+  width: 17px;
+  height: 17px;
   fill: var(--prism-input-icon);
   pointer-events: none;
 }
@@ -614,6 +614,7 @@ h1 em {
 /* 搜索框外观与其他输入框共用上方规则，这里只调整图标内边距并去掉浏览器自带的搜索框样式。 */
 #introForm .intro-font-search {
   padding-left: 36px !important;
+  padding-right: 40px !important;
   -webkit-appearance: none;
   appearance: none;
 }

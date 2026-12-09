@@ -23,6 +23,7 @@ const copy = {
   siteDescLine2: localizeText('用于概念学习与自我探索', locale),
   searchPlaceholder: localizeText('搜索内容（标题、标签或类型）', locale),
   searchAria: localizeText('搜索内容', locale),
+  clearSearchAria: localizeText('清空搜索内容', locale),
 };
 ---
 
@@ -104,5 +105,16 @@ const copy = {
       aria-label={copy.searchAria}
       autocomplete="off"
     />
+    <button
+      id="cardSearchClear"
+      type="button"
+      class="search-clear-btn"
+      aria-label={copy.clearSearchAria}
+      hidden
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+        <path d="M6 6l12 12M18 6L6 18" />
+      </svg>
+    </button>
   </div>
 </header>
