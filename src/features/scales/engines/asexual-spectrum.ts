@@ -1,5 +1,5 @@
 import type { ScaleComputedResult } from '../types';
-import { createResultDimensionHeaderHtml, renderReflectionActionsHtml, renderResultSummaryHtml } from './shared';
+import { createResultDimensionHeaderHtml, renderReflectionActionsHtml, renderResultSummaryHtml, enhanceResultTablesHtml } from './shared';
 
 interface IdentifiedType {
   name: string;
@@ -786,11 +786,12 @@ export function computeAsexualResult(
     })
     .join('');
 
-  const sectionScoresHtml = `<h3>各部分得分详情</h3><table class="result-score-table">
+  const tableHeaders = ['维度', '均分', '当前位置', '当前解读'];
+  const sectionScoresHtml = enhanceResultTablesHtml(`<h3>各部分得分详情</h3><table class="result-score-table">
     <colgroup><col><col><col><col></colgroup>
-    <thead><tr><th>维度</th><th>均分</th><th>当前位置</th><th>当前解读</th></tr></thead>
+    <thead><tr>${tableHeaders.map((label) => `<th>${label}</th>`).join('')}</tr></thead>
     <tbody>${sectionRows}</tbody>
-  </table>`;
+  </table>`, tableHeaders);
 
   const asexualPattern =
     sexualCore > 2.5

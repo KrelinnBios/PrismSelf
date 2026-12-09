@@ -52,7 +52,7 @@ PrismSelf 是围绕性别理论、心理概念与人际关系的中文知识库�
 
 ### 本地开发与构建
 
-需要 Node.js >= 22：
+需要 Node.js 24（最低版本为 22.23.4）：
 
 ```powershell
 npm install

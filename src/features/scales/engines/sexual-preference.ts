@@ -1,5 +1,5 @@
 import type { ScaleComputedResult } from '../types';
-import { createResultDimensionHeaderHtml, renderReflectionActionsHtml, renderResultSummaryHtml } from './shared';
+import { createResultDimensionHeaderHtml, renderReflectionActionsHtml, renderResultSummaryHtml, enhanceResultTablesHtml } from './shared';
 
 export interface SexualPreferenceDimension {
   id: string;
@@ -295,7 +295,7 @@ export function computeSexualPreferenceResult(
     )
     .join('')}`;
 
-  const sectionScoresHtml = `
+  const sectionScoresHtml = enhanceResultTablesHtml(`
     <h3 class="result-section-heading">${ui.tableHeading}</h3>
     <table class="preference-score-table"><thead><tr>${ui.tableHeaders.map((h) => `<th>${h}</th>`).join('')}</tr></thead>
     <tbody>${dimensions
@@ -303,7 +303,7 @@ export function computeSexualPreferenceResult(
         (item) =>
           `<tr><td><strong>${item.title}</strong></td><td>${scores[item.id].toFixed(1)} / 5</td><td>${scoreLevel(scores[item.id], ui).label}</td><td>${item.description}</td></tr>`,
       )
-      .join('')}</tbody></table>`;
+      .join('')}</tbody></table>`, ui.tableHeaders);
 
   const suggestionsHtml = renderReflectionActionsHtml(
     [

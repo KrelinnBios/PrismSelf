@@ -49,7 +49,6 @@ import {
   type SexualPreferenceConfig,
   type SexualPreferenceUiStrings,
 } from './sexual-preference';
-import { enhanceResultTablesHtml } from './shared';
 
 export type ScaleEnginePayloads = {
   'Aromantic-Spectrum-Scale': Record<string, never>;
@@ -111,9 +110,8 @@ function finalizeResult(
   result: ScaleComputedResult,
   phraseMap?: Record<string, string>,
 ): ScaleComputedResult {
-  const enhancedSections = enhanceResultTablesHtml(result.sectionScoresHtml);
   if (!phraseMap || Object.keys(phraseMap).length === 0) {
-    return { ...result, sectionScoresHtml: enhancedSections };
+    return result;
   }
   const sortedKeys = Object.keys(phraseMap).sort((a, b) => b.length - a.length);
   const trHtml = (val?: string) => (val ? applyPhraseMapToHtml(val, phraseMap) : val);
@@ -125,7 +123,7 @@ function finalizeResult(
     currentProfileHtml: trHtml(result.currentProfileHtml),
     mainInterpretationHtml: trHtml(result.mainInterpretationHtml) || '',
     detailedAnalysisHtml: trHtml(result.detailedAnalysisHtml),
-    sectionScoresHtml: applyPhraseMapToHtml(enhancedSections, phraseMap),
+    sectionScoresHtml: applyPhraseMapToHtml(result.sectionScoresHtml, phraseMap),
     suggestionsHtml: trHtml(result.suggestionsHtml) || '',
     radar: result.radar
       ? {

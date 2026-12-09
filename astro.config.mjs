@@ -27,6 +27,7 @@ function zhHantIndexDirIntegration() {
 export default defineConfig({
   site: 'https://prismself.vip',
   output: 'static',
+  compressHTML: true,
   trailingSlash: 'ignore',
   build: {
     format: 'file',
