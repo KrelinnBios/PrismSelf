@@ -52,15 +52,7 @@
     "wrangler": "^4.172.1"
   },
   "overrides": {
-    "astro": {
-      "esbuild": "^0.28.2",
-      "vite": {
-        "esbuild": "^0.25.12"
-      }
-    },
-    "vite@^7.0.0": {
-      "esbuild": "^0.28.2"
-    },
+    "esbuild@^0.27.3": "^0.28.2",
     "sharp": "^0.35.6",
     "tinypool": "^2.2.0"
   }
