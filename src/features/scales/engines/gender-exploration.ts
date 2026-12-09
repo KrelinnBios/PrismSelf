@@ -1,5 +1,5 @@
 import type { ScaleComputedResult } from '../types';
-import { createResultDimensionHeaderHtml, escapeHtml, renderReflectionActionsHtml, renderResultSummaryHtml } from './shared';
+import { createResultDimensionHeaderHtml, escapeHtml, renderReflectionActionsHtml, renderResultSummaryHtml, enhanceResultTablesHtml } from './shared';
 
 export interface GenderDimension {
   id: string;
@@ -221,7 +221,7 @@ export function computeGenderExplorationResult(
       return `<tr><td><strong>${escapeHtml(dimension.title)}</strong></td><td>${scoreStr}</td><td>${result.answered}/${result.total}</td><td>${escapeHtml(dimensionInterpretation(dimension, result, ui))}</td></tr>`;
     })
     .join('');
-  const sectionScoresHtml = `<h3>${ui.tableHeading}</h3><p class="result-data-note">${ui.tableNote}</p><table class="result-score-table"><thead><tr>${ui.tableHeaders.map((h) => `<th>${h}</th>`).join('')}</tr></thead><tbody>${tableRows}</tbody></table>`;
+  const sectionScoresHtml = enhanceResultTablesHtml(`<h3>${ui.tableHeading}</h3><p class="result-data-note">${ui.tableNote}</p><table class="result-score-table"><thead><tr>${ui.tableHeaders.map((h) => `<th>${h}</th>`).join('')}</tr></thead><tbody>${tableRows}</tbody></table>`, ui.tableHeaders);
 
   const distress = results.find((item) => item.dimension.id === 'genderIncongruence');
   const social = results.find((item) => item.dimension.id === 'socialGenderExperience');

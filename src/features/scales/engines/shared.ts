@@ -148,21 +148,11 @@ export function renderReflectionActionsHtml(
 }
 
 /**
- * 为结果页表格补齐响应式包装和 data-label 属性（兼容 SSR/React 字符串输出，在客户端不再依赖 DOM MutationObserver）。
+ * 为应用生成的结果表格添加响应式属性；仅从原始文本表头取标签，不反解析 HTML。
  */
-export function enhanceResultTablesHtml(html: string): string {
+export function enhanceResultTablesHtml(html: string, labels: readonly string[]): string {
   if (!html || !html.includes('<table')) return html;
   return html.replace(/<table([^>]*)>([\s\S]*?)<\/table>/gi, (_full, attrs: string, inner: string) => {
-    const theadMatch = inner.match(/<thead[\s\S]*?>([\s\S]*?)<\/thead>/i);
-    const labels: string[] = [];
-    if (theadMatch) {
-      const trMatches = [...theadMatch[1].matchAll(/<tr[\s\S]*?>([\s\S]*?)<\/tr>/gi)];
-      const lastRow = trMatches[trMatches.length - 1]?.[1] || '';
-      for (const th of lastRow.matchAll(/<t[hd][^>]*>([\s\S]*?)<\/t[hd]>/gi)) {
-        labels.push(th[1].replace(/<[^>]+>/g, '').trim());
-      }
-    }
-
     const updatedInner = labels.length
       ? inner.replace(/<tbody([\s\S]*?)>([\s\S]*?)<\/tbody>/gi, (_tb, tbAttrs: string, tbBody: string) => {
           const newBody = tbBody.replace(/<tr([^>]*)>([\s\S]*?)<\/tr>/gi, (_tr, trAttrs: string, rowHtml: string) => {

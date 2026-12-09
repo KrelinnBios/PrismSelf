@@ -1,4 +1,5 @@
-import { defineCollection, z } from 'astro:content';
+import { defineCollection } from 'astro:content';
+import { z } from 'astro/zod';
 import { glob } from 'astro/loaders';
 
 const baseMeta = {
@@ -39,6 +40,7 @@ const analyses = defineCollection({
       }),
     ),
     details: z.record(
+      z.string(),
       z.object({
         title: z.string(),
         en: z.string().optional(),

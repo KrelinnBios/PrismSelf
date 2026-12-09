@@ -1,5 +1,5 @@
 import type { ScaleComputedResult } from '../types';
-import { createResultDimensionHeaderHtml, renderReflectionActionsHtml, renderResultSummaryHtml } from './shared';
+import { createResultDimensionHeaderHtml, renderReflectionActionsHtml, renderResultSummaryHtml, enhanceResultTablesHtml } from './shared';
 import type { LeaningsQuestion } from './feminist-leanings';
 
 export interface PhilosophicalConfig {
@@ -378,7 +378,7 @@ export function computePhilosophicalResult(
         `<tr><td>${idx + 1}</td><td><strong>${item.name}</strong></td><td>${item.score}%</td><td>${percentageLevel(item.score, percentageLevels)}</td><td style="font-size:0.9em; line-height:1.5;">${item.desc}</td></tr>`,
     )
     .join('');
-  const sectionScoresHtml = `<h3>${labels.tableHeading}</h3><table><thead><tr>${labels.tableHeaders.map((h) => `<th>${h}</th>`).join('')}</tr></thead><tbody>${tableRows}</tbody></table>`;
+  const sectionScoresHtml = enhanceResultTablesHtml(`<h3>${labels.tableHeading}</h3><table><thead><tr>${labels.tableHeaders.map((h) => `<th>${h}</th>`).join('')}</tr></thead><tbody>${tableRows}</tbody></table>`, labels.tableHeaders);
 
   const reflectQ = questions
     .filter((q) => q.category === top.key && answers[q.id] !== undefined)

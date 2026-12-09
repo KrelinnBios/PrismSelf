@@ -1,5 +1,5 @@
 import type { ScaleComputedResult } from '../types';
-import { createResultDimensionHeaderHtml, renderReflectionActionsHtml, renderResultSummaryHtml } from './shared';
+import { createResultDimensionHeaderHtml, renderReflectionActionsHtml, renderResultSummaryHtml, enhanceResultTablesHtml } from './shared';
 
 export interface SexualOrientationUiStrings {
   levels: {
@@ -457,10 +457,11 @@ export function computeSexualOrientationResult(
       <td>${checkpoint}</td>
     </tr>`;
 
-  const sectionScoresHtml = `<h3 class="result-section-heading">四、九项观察数据</h3>
+  const tableHeaders = ['观察维度', '分数与位置', '当前线索', '建议核对'];
+  const sectionScoresHtml = enhanceResultTablesHtml(`<h3 class="result-section-heading">四、九项观察数据</h3>
     <table class="observation-table">
       <colgroup><col><col><col><col></colgroup>
-      <thead><tr><th>观察维度</th><th>分数与位置</th><th>当前线索</th><th>建议核对</th></tr></thead>
+      <thead><tr>${tableHeaders.map((label) => `<th>${label}</th>`).join('')}</tr></thead>
       <tbody>
         ${obsRow('方向线索', '女性/女性气质相关性吸引', avgWomen, avgWomen >= 3.2 ? '女性相关题组的回答符合程度较高；题目混合性别与气质线索，不能据此确定吸引对象的性别或吸引的稳定性。' : avgWomen >= 2 ? '女性相关题组的回答符合程度处于本站中间分段，具体对应哪些体验需逐题核对。' : '女性相关题组的回答符合程度较低，不能据此排除吸引或判断其稳定性。', '对照自发幻想、想发生性接触的冲动与具体身体/气质线索，避免只凭审美欣赏判断。')}
         ${obsRow('方向线索', '男性/男性气质相关性吸引', avgMen, avgMen >= 3.2 ? '男性相关题组的回答符合程度较高；题目混合性别与气质线索，不能据此确定吸引对象的性别或吸引的稳定性。' : avgMen >= 2 ? '男性相关题组的回答符合程度处于本站中间分段，具体对应哪些体验需逐题核对。' : '男性相关题组的回答符合程度较低，不能据此排除吸引或判断其稳定性。', '比较主动幻想、真实靠近冲动和身体反应，并留意社会期待是否造成高估或压低。')}
@@ -473,7 +474,7 @@ export function computeSexualOrientationResult(
         ${obsRow('叙述方式', '标签弹性与叙述偏好', labelFlexibility, labelFlexibility >= 3.6 ? '比例、条件和开放标签可能比单一固定标签更贴合您的体验。' : labelFlexibility >= 2.4 ? '您可以使用一个主标签，同时保留例外、比例与变化空间。' : '您目前更偏好稳定明确的标签或结论。', '尝试写一句不依赖身份名词的描述，例如“我主要被……吸引，但在……条件下也可能……”。')}
       </tbody>
     </table>
-    <p class="result-data-note">方向、触发、清晰度和压力并不是同一种指标；表格用于并列观察，不用于相加得出“总取向分”。</p>`;
+    <p class="result-data-note">方向、触发、清晰度和压力并不是同一种指标；表格用于并列观察，不用于相加得出“总取向分”。</p>`, tableHeaders);
 
   const attractionNote =
     overallSexualAttraction < 1.8 || aceSpectrumSignal >= 3.6

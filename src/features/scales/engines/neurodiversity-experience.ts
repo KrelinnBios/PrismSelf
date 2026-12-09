@@ -1,5 +1,5 @@
 import type { ScaleComputedResult } from '../types';
-import { createResultDimensionHeaderHtml, renderReflectionActionsHtml, renderResultSummaryHtml } from './shared';
+import { createResultDimensionHeaderHtml, renderReflectionActionsHtml, renderResultSummaryHtml, enhanceResultTablesHtml } from './shared';
 
 export interface NeurodiversityDimension {
   id: string;
@@ -327,13 +327,13 @@ export function computeNeurodiversityResult(
       </tr>`;
     })
     .join('');
-  const sectionScoresHtml = `
+  const sectionScoresHtml = enhanceResultTablesHtml(`
     <h3 class="result-section-heading">${ui.tableHeading}</h3>
     <table class="result-score-table">
       <colgroup><col><col><col><col></colgroup>
       <thead><tr>${ui.tableHeaders.map((h) => `<th>${h}</th>`).join('')}</tr></thead>
       <tbody>${rows}</tbody>
-    </table>`;
+    </table>`, ui.tableHeaders);
 
   const suggestionsHtml = renderReflectionActionsHtml(
     [
