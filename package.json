@@ -22,10 +22,10 @@
     "verify:all": "npm run typecheck && npm run lint && npm run test:unit && npm run build && npm run verify:content"
   },
   "dependencies": {
-    "@astrojs/mdx": "^4.3.13",
+    "@astrojs/mdx": "^4.3.14",
     "@astrojs/react": "^4.4.2",
     "@tailwindcss/vite": "^4.1.18",
-    "astro": "^5.17.1",
+    "astro": "^5.18.2",
     "chart.js": "^4.5.1",
     "clsx": "^2.1.1",
     "html2canvas": "^1.4.1",
@@ -38,17 +38,30 @@
     "zod": "^3.25.76"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.6",
+    "@astrojs/check": "^0.9.12",
     "@playwright/test": "^1.58.2",
     "@types/node": "^22.19.19",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^4.7.0",
     "jsdom": "^26.1.0",
-    "oxfmt": "^0.61.0",
-    "oxlint": "^1.76.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "typescript": "^5.9.3",
     "vitest": "^3.2.4",
-    "wrangler": "^4.125.0"
+    "wrangler": "^4.172.1"
+  },
+  "overrides": {
+    "astro": {
+      "esbuild": "^0.28.2",
+      "vite": {
+        "esbuild": "^0.25.12"
+      }
+    },
+    "vite@^7.0.0": {
+      "esbuild": "^0.28.2"
+    },
+    "sharp": "^0.35.6",
+    "tinypool": "^2.2.0"
   }
 }
