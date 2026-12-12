@@ -73,9 +73,9 @@ test.describe('Core Site, Navigation, i18n, Theme, and Static Content Pages', ()
     await dismissMobileDeviceTipIfOpen(page);
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
 
-    // Language switch navigates to /zh-hant/ and renders Traditional Chinese
+    // Language switch navigates to /zh-hant and renders Traditional Chinese
     await page.locator('#languageToggle').click();
-    await expect(page).toHaveURL(/\/zh-hant\/?$/);
+    await expect(page).toHaveURL(/\/zh-hant$/);
     await dismissMobileDeviceTipIfOpen(page);
     await expect(page.locator('html')).toHaveAttribute('lang', 'zh-Hant');
     await expectNoHorizontalOverflow(page);

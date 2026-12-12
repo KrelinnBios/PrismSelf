@@ -24,7 +24,7 @@
 PrismSelf 是围绕性别理论、心理概念与人际关系的中文知识库，提供概念分析、专题指南、术语索引、社群记录、共鸣刻度、自评量表和关系沟通工具。
 
 - 项目基于 Astro 静态生成（`output: 'static'`，构建目录 `./dist`），仅在交互区域按需使用 React Islands，纯内容页（Guides、Topics）零客户端框架水合。
-- 构建阶段通过 `opencc-js`（`cn -> t` + 人工覆盖表）直接产出 `/`（简体）与 `/zh-hant/`（繁体）两套完整静态页面；浏览器端**绝不**引入 `opencc-js`。
+- 构建阶段通过 `opencc-js`（`cn -> t` + 人工覆盖表）直接产出首页分别位于 `/` 与 `/zh-hant` 的简繁两套静态页面；浏览器端**绝不**引入 `opencc-js`。
 - 部署目标为 Cloudflare Workers Static Assets（`wrangler.jsonc` 指向 `./dist`）。
 - 页面内容用于学习、自我探索和个人理解辅助，不构成医疗、心理、法律或其他专业建议。
 - 代码与工程文件采用 MIT License；有权许可的原创文档和网站预设内容采用 CC BY-NC-SA 4.0。
@@ -46,7 +46,7 @@ PrismSelf 是围绕性别理论、心理概念与人际关系的中文知识库�
 | `public/` | 静态透传资源（`icon/`、`og-image/`、`assets/`、`robots.txt`、`_headers`、`_redirects`） |
 | `scripts/` | 工程校验与品牌资源脚本（`verify-content-parity.mjs`、`render-brand-assets.ps1`） |
 | `tests/` | Vitest 单元测试（`unit/`）、Playwright E2E（`e2e/`）与基线夹具（`fixtures/`） |
-| `astro.config.mjs`、`wrangler.jsonc` | Astro 构建（含 `zh-hant.html -> zh-hant/index.html` 整理）与 Cloudflare 静态部署配置 |
+| `astro.config.mjs`、`wrangler.jsonc` | Astro 构建与 Cloudflare 静态部署配置 |
 
 ## 开始任务前
 

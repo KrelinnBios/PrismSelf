@@ -4,7 +4,7 @@
 
 ## 页面与路由组织
 
-站点所有公开 URL 在构建时同时生成简体（`/` 根路径）与繁体（`/zh-hant/` 前缀）两套静态 HTML，入口位于 `src/pages/` 与 `src/pages/zh-hant/`：
+站点所有公开 URL 在构建时同时生成两套静态 HTML。简体首页为 `/`，繁体首页为 `/zh-hant`，繁体子页面使用 `/zh-hant/` 前缀。页面入口位于 `src/pages/` 与 `src/pages/zh-hant/`。
 
 - 首页与 404：`index.astro`、`404.astro`
 - 内容集合页：`Analyses/[slug].astro`、`Guides/[slug].astro`、`Glossaries/[slug].astro`、`Topics/[slug].astro`
@@ -27,4 +27,4 @@
 ## URL 与重定向兼容
 
 - 公开访问路径保留原有目录大小写与无 `.html` 后缀规范（`build.format = 'file'` + Cloudflare `html_handling = 'auto-trailing-slash'`）。
-- 繁体首页由 `astro.config.mjs` 的 `prismself-zh-hant-index-dir` 构建钩子从 `dist/zh-hant.html` 整理为 `dist/zh-hant/index.html`，配合 `public/_redirects`（`/zh-hant /zh-hant/ 308`）确保 `/zh-hant` 与 `/zh-hant/` 均正常访问。
+- 繁体首页构建为 `dist/zh-hant.html`，规范地址为 `/zh-hant`。`public/_redirects` 将旧地址 `/zh-hant/` 以 `308` 重定向到 `/zh-hant`。

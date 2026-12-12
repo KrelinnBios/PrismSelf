@@ -13,7 +13,7 @@ function cleanText(str) {
 function resolveDistHtmlPath(routePath, locale) {
   if (routePath === '/') {
     return locale === 'zh-Hant'
-      ? path.join(DIST_DIR, 'zh-hant', 'index.html')
+      ? path.join(DIST_DIR, 'zh-hant.html')
       : path.join(DIST_DIR, 'index.html');
   }
   const trimmed = routePath.replace(/^\/+/, '');
@@ -30,14 +30,9 @@ function main() {
   const baseline = JSON.parse(fs.readFileSync(BASELINE_PATH, 'utf8'));
   const failures = [];
 
-  // 1. Verify zh-hant directory index handling
-  const tradIndexFile = path.join(DIST_DIR, 'zh-hant', 'index.html');
-  const strayTradHtml = path.join(DIST_DIR, 'zh-hant.html');
-  if (!fs.existsSync(tradIndexFile)) {
-    failures.push('Missing dist/zh-hant/index.html');
-  }
-  if (fs.existsSync(strayTradHtml)) {
-    failures.push('Unexpected dist/zh-hant.html remains instead of dist/zh-hant/index.html');
+  // 1. Reject a directory index that could serve the old Traditional homepage URL.
+  if (fs.existsSync(path.join(DIST_DIR, 'zh-hant', 'index.html'))) {
+    failures.push('Unexpected dist/zh-hant/index.html alongside the flat homepage route');
   }
 
   // 2. Verify sitemap.xml and robots.txt
@@ -136,9 +131,7 @@ function main() {
       if (routePath !== '/404') {
         const expectedLoc =
           locale === 'zh-Hant'
-            ? routePath === '/'
-              ? 'https://prismself.vip/zh-hant/'
-              : `https://prismself.vip/zh-hant${routePath}`
+            ? `https://prismself.vip/zh-hant${routePath === '/' ? '' : routePath}`
             : `https://prismself.vip${routePath}`;
         if (!sitemapXml.includes(`<loc>${expectedLoc}</loc>`)) {
           failures.push(`sitemap.xml missing <loc>${expectedLoc}</loc>`);

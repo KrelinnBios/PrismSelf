@@ -1,6 +1,7 @@
 ---
 import '@/styles/global.css';
 import SupportDialog from '@/components/shared/SupportDialog.astro';
+import { localizePath } from '@/i18n/paths';
 import type { Locale } from '@/i18n/types';
 import { resolvePageSeo, type StructuredDataType } from '@/lib/seo/metadata';
 
@@ -79,7 +80,7 @@ const fontHref = includeSerifFont
     </script>
     {
       isHome && (
-        <script is:inline>
+        <script define:vars={{ traditionalHomePath: localizePath('/', 'zh-Hant') }}>
           (() => {
             const key = 'prismself-locale';
             const simplified = 'zh-Hans';
@@ -114,7 +115,7 @@ const fontHref = includeSerifFont
               const chinese = languages.find((lang) => /^zh(?:-|$)/i.test(lang || ''));
               preference = /^zh-(?:hant|tw|hk|mo)(?:-|$)/i.test(chinese || '') ? traditional : simplified;
             }
-            if (preference === traditional) location.replace('/zh-hant/' + location.search + location.hash);
+            if (preference === traditional) location.replace(traditionalHomePath + location.search + location.hash);
           })();
         </script>
       )

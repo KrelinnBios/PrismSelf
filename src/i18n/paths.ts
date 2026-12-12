@@ -26,7 +26,7 @@ export function normalizeSitePath(rawPath: string): string {
 export function localizePath(rawPath: string, locale: Locale): string {
   const clean = normalizeSitePath(rawPath);
   if (locale === 'zh-Hans') return clean;
-  return clean === '/' ? `${TRADITIONAL_PREFIX}/` : `${TRADITIONAL_PREFIX}${clean}`;
+  return clean === '/' ? TRADITIONAL_PREFIX : `${TRADITIONAL_PREFIX}${clean}`;
 }
 
 /**

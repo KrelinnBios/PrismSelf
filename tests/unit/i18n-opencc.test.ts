@@ -56,7 +56,7 @@ describe('i18n & OpenCC localization', () => {
   });
 
   it('localizes path prefixes cleanly without double-prefixing', () => {
-    expect(localizePath('/', 'zh-Hant')).toBe('/zh-hant/');
+    expect(localizePath('/', 'zh-Hant')).toBe('/zh-hant');
     expect(localizePath('/Scales/Big-Five-Personality-Scale', 'zh-Hant')).toBe(
       '/zh-hant/Scales/Big-Five-Personality-Scale',
     );
