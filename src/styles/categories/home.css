@@ -956,6 +956,19 @@
       width: min(88vw, 500px);
     }
 
+    /* Keep both full-size codes on one row only when the frame can hold them. */
+    @media (min-width: 675px) {
+      .qr-dialog.wide.prism-qr-scroll-dialog {
+        width: min(88vw, 590px);
+      }
+    }
+
+    @media (max-width: 674px) {
+      .prism-qr-scroll-dialog .qr-dialog-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
     #resourceDialog,
     #contactDialog,
     #friendDialog {
@@ -1208,6 +1221,10 @@
       .qr-dialog.wide {
         width: min(80vw, 340px);
         border-radius: 18px;
+      }
+
+      .qr-dialog.prism-qr-scroll-dialog {
+        width: min(340px, max(80vw, calc(var(--prism-qr-size) + 48px)));
       }
 
       .qr-dialog-inner {
