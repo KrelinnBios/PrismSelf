@@ -15,10 +15,27 @@ const copyFailedText = t('复制失败');
 ---
 
 <dialog
-  class="qr-dialog wide qr-dialog--codes"
+  class="qr-dialog wide prism-qr-scroll-dialog"
   id="aceCommunityDialog"
   aria-labelledby="aceCommunityDialogTitle"
 >
+  <button
+    class="qr-dialog-close"
+    type="button"
+    data-dialog-close
+    aria-label={t('关闭无性恋社群弹窗')}
+  >
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2.2"
+      stroke-linecap="round"
+      aria-hidden="true"
+    >
+      <path d="M6 6l12 12M18 6L6 18" />
+    </svg>
+  </button>
   <div class="qr-dialog-inner">
     <div class="qr-dialog-header">
       <div class="qr-dialog-copy">
@@ -29,23 +46,6 @@ const copyFailedText = t('复制失败');
           {t('若想加入更为严格的社群，请扫描第二张二维码。')}
         </p>
       </div>
-      <button
-        class="qr-dialog-close"
-        type="button"
-        data-dialog-close
-        aria-label={t('关闭无性恋社群弹窗')}
-      >
-        <svg
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2.2"
-          stroke-linecap="round"
-          aria-hidden="true"
-        >
-          <path d="M6 6l12 12M18 6L6 18" />
-        </svg>
-      </button>
     </div>
     <div class="qr-dialog-grid">
       <div class="qr-platform">
@@ -70,30 +70,30 @@ const copyFailedText = t('复制失败');
   </div>
 </dialog>
 
-<dialog class="qr-dialog qr-dialog--codes" id="friendDialog" aria-labelledby="friendDialogTitle">
+<dialog class="qr-dialog prism-qr-scroll-dialog" id="friendDialog" aria-labelledby="friendDialogTitle">
+  <button
+    class="qr-dialog-close"
+    type="button"
+    data-dialog-close
+    aria-label={t('关闭友情链接弹窗')}
+  >
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2.2"
+      stroke-linecap="round"
+      aria-hidden="true"
+    >
+      <path d="M6 6l12 12M18 6L6 18" />
+    </svg>
+  </button>
   <div class="qr-dialog-inner">
     <div class="qr-dialog-header">
       <div class="qr-dialog-copy">
         <h3 class="qr-dialog-title" id="friendDialogTitle">黑桃 Spade A</h3>
         <p class="qr-dialog-desc">{t('微信扫码关注，阅览无性恋相关专题内容。')}</p>
       </div>
-      <button
-        class="qr-dialog-close"
-        type="button"
-        data-dialog-close
-        aria-label={t('关闭友情链接弹窗')}
-      >
-        <svg
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2.2"
-          stroke-linecap="round"
-          aria-hidden="true"
-        >
-          <path d="M6 6l12 12M18 6L6 18" />
-        </svg>
-      </button>
     </div>
     <QrImage
       class="qr-dialog-image"
@@ -104,10 +104,27 @@ const copyFailedText = t('复制失败');
 </dialog>
 
 <dialog
-  class="qr-dialog wide qr-dialog--codes"
+  class="qr-dialog wide prism-qr-scroll-dialog"
   id="guyuliangDialog"
   aria-labelledby="guyuliangDialogTitle"
 >
+  <button
+    class="qr-dialog-close"
+    type="button"
+    data-dialog-close
+    aria-label={t('关闭谷语粱二维码弹窗')}
+  >
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2.2"
+      stroke-linecap="round"
+      aria-hidden="true"
+    >
+      <path d="M6 6l12 12M18 6L6 18" />
+    </svg>
+  </button>
   <div class="qr-dialog-inner">
     <div class="qr-dialog-header">
       <div class="qr-dialog-copy">
@@ -116,23 +133,6 @@ const copyFailedText = t('复制失败');
           {t('哔哩哔哩、小红书扫码关注，了解福瑞与美国兽展相关内容。')}
         </p>
       </div>
-      <button
-        class="qr-dialog-close"
-        type="button"
-        data-dialog-close
-        aria-label={t('关闭谷语粱二维码弹窗')}
-      >
-        <svg
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2.2"
-          stroke-linecap="round"
-          aria-hidden="true"
-        >
-          <path d="M6 6l12 12M18 6L6 18" />
-        </svg>
-      </button>
     </div>
     <div class="qr-dialog-grid">
       <div class="qr-platform">
