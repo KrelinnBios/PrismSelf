@@ -46,12 +46,28 @@ const ui = getUiCopy(locale);
         target="_blank"
         rel="noopener noreferrer"
       >
-        <strong>{ui.supportAfdian}</strong>
+        <span class="support-method-label">
+          <span class="support-method-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <path d="m13.5 2.5-9 11H11l-.5 8 9-11H13l.5-8Z"></path>
+            </svg>
+          </span>
+          <strong>{ui.supportAfdian}</strong>
+        </span>
         <span class="support-method-chevron" aria-hidden="true">›</span>
       </a>
       <details class="support-method-detail">
         <summary class="support-method">
-          <strong>{ui.supportWeChat}</strong>
+          <span class="support-method-label">
+            <span class="support-method-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M14 9a6 6 0 0 0-12 0 5.6 5.6 0 0 0 1.4 3.6L3 16l3.3-1.7a6.5 6.5 0 0 0 2.2.4"></path>
+                <path d="M15.4 9.6c3.7 0 6.6 2.3 6.6 5.2a4.8 4.8 0 0 1-1.1 3l.4 2.6-2.8-1.4a8 8 0 0 1-3.1.7c-3.6 0-6.5-2.2-6.5-4.9 0-2.9 2.9-5.2 6.5-5.2Z"></path>
+                <path d="M13.4 14.1h.1m3.6 0h.1"></path>
+              </svg>
+            </span>
+            <strong>{ui.supportWeChat}</strong>
+          </span>
           <span class="support-method-chevron" aria-hidden="true">›</span>
         </summary>
         <div class="support-method-qr">
@@ -111,6 +127,28 @@ const ui = getUiCopy(locale);
   .support-method:focus-visible {
     outline: 2px solid var(--prism-support-primary);
     outline-offset: 2px;
+  }
+
+  .support-method-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .support-method-icon {
+    display: grid;
+    flex: 0 0 32px;
+    width: 32px;
+    height: 32px;
+    place-items: center;
+    border-radius: 9px;
+    background: color-mix(in srgb, var(--prism-support-primary) 13%, transparent);
+    color: var(--prism-support-primary);
+  }
+
+  .support-method-icon svg {
+    width: 19px;
+    height: 19px;
   }
 
   .support-method-chevron {
