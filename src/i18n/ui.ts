@@ -54,7 +54,7 @@ const BASE_UI: UiCopy = {
   supportQrAlt: 'PrismSelf 微信赞赏码',
   supportAfdian: '爱发电',
   supportWeChat: '微信赞赏',
-  supportNote: '自愿赞赏，与后续功能更新无关。',
+  supportNote: '自愿赞赏，内容更新不以赞赏为前提。',
   deviceTipTitle: '电脑端体验更佳',
   deviceTipText: 'PrismSelf 在电脑端阅读与操作体验更佳，手机端也可正常使用，但部分页面的显示与交互可能受限。',
   deviceTipConfirm: '我知道了',
