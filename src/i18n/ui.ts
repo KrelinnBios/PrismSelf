@@ -18,9 +18,9 @@ export interface UiCopy {
   supportButton: string;
   supportDialogDesc: string;
   supportCloseAria: string;
-  supportQrAria: string;
+  supportQrDownloadAria: string;
+  supportQrInstruction: string;
   supportQrAlt: string;
-  supportInstruction: string;
   supportAfdian: string;
   supportWeChat: string;
   supportNote: string;
@@ -53,10 +53,9 @@ const BASE_UI: UiCopy = {
   supportButton: '支持项目',
   supportDialogDesc: 'PrismSelf 免费开放，由个人维护。你的支持将用于分担域名、服务与持续维护成本。',
   supportCloseAria: '关闭支持项目弹窗',
-  supportQrAria: '打开微信赞赏码大图',
+  supportQrDownloadAria: '下载微信赞赏二维码',
+  supportQrInstruction: '长按保存二维码',
   supportQrAlt: 'PrismSelf 微信赞赏码',
-  supportInstruction:
-    '点击图片可查看大图。电脑访问时可直接用微信扫码；手机访问时可先保存大图，再在微信扫一扫中识别。',
   supportAfdian: '爱发电',
   supportWeChat: '微信赞赏',
   supportNote: '自愿支持，无任何内容或功能以赞赏为前提。',
@@ -90,9 +89,9 @@ export function getUiCopy(locale: Locale): UiCopy {
     supportButton: localizeText(BASE_UI.supportButton, locale),
     supportDialogDesc: localizeText(BASE_UI.supportDialogDesc, locale),
     supportCloseAria: localizeText(BASE_UI.supportCloseAria, locale),
-    supportQrAria: localizeText(BASE_UI.supportQrAria, locale),
+    supportQrDownloadAria: localizeText(BASE_UI.supportQrDownloadAria, locale),
+    supportQrInstruction: localizeText(BASE_UI.supportQrInstruction, locale),
     supportQrAlt: localizeText(BASE_UI.supportQrAlt, locale),
-    supportInstruction: localizeText(BASE_UI.supportInstruction, locale),
     supportAfdian: localizeText(BASE_UI.supportAfdian, locale),
     supportWeChat: localizeText(BASE_UI.supportWeChat, locale),
     supportNote: localizeText(BASE_UI.supportNote, locale),
