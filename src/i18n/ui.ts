@@ -22,6 +22,9 @@ export interface UiCopy {
   supportQrAlt: string;
   supportInstruction: string;
   supportAfdian: string;
+  supportAfdianSummary: string;
+  supportWeChat: string;
+  supportWeChatSummary: string;
   supportNote: string;
   deviceTipTitle: string;
   deviceTipText: string;
@@ -56,7 +59,10 @@ const BASE_UI: UiCopy = {
   supportQrAlt: 'PrismSelf 微信赞赏码',
   supportInstruction:
     '点击图片可查看大图。电脑访问时可直接用微信扫码；手机访问时可先保存大图，再在微信扫一扫中识别。',
-  supportAfdian: '通过爱发电赞赏',
+  supportAfdian: '爱发电',
+  supportAfdianSummary: '金额自选',
+  supportWeChat: '微信赞赏',
+  supportWeChatSummary: '展开二维码，用微信扫一扫',
   supportNote: '自愿支持，无任何内容或功能以赞赏为前提。',
   deviceTipTitle: '电脑端体验更佳',
   deviceTipText: 'PrismSelf 在电脑端阅读与操作体验更佳，手机端也可正常使用，但部分页面的显示与交互可能受限。',
@@ -92,6 +98,9 @@ export function getUiCopy(locale: Locale): UiCopy {
     supportQrAlt: localizeText(BASE_UI.supportQrAlt, locale),
     supportInstruction: localizeText(BASE_UI.supportInstruction, locale),
     supportAfdian: localizeText(BASE_UI.supportAfdian, locale),
+    supportAfdianSummary: localizeText(BASE_UI.supportAfdianSummary, locale),
+    supportWeChat: localizeText(BASE_UI.supportWeChat, locale),
+    supportWeChatSummary: localizeText(BASE_UI.supportWeChatSummary, locale),
     supportNote: localizeText(BASE_UI.supportNote, locale),
     deviceTipTitle: localizeText(BASE_UI.deviceTipTitle, locale),
     deviceTipText: localizeText(BASE_UI.deviceTipText, locale),
