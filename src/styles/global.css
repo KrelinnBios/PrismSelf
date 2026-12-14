@@ -502,7 +502,7 @@ body:not(.home-page) :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):is(:h
 }
 
 .prism-qr-scroll-dialog[open] {
-  --prism-qr-size: min(216px, calc(80vw - 48px));
+  --prism-qr-size: min(260px, calc(100vw - 92px));
   display: grid;
   grid-template-rows: minmax(0, 1fr);
   max-height: min(90vh, 720px);
@@ -532,6 +532,49 @@ body:not(.home-page) :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):is(:h
   width: 100%;
   height: 100%;
   object-fit: contain;
+}
+
+/* Let pairs keep their full code size on wide screens, and stack on smaller ones. */
+@media (min-width: 675px) {
+  .qr-dialog.wide.prism-qr-scroll-dialog {
+    width: min(88vw, 590px);
+  }
+}
+
+@media (max-width: 674px) {
+  .prism-qr-scroll-dialog .qr-dialog-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .qr-dialog.prism-qr-scroll-dialog[open] {
+    width: min(340px, max(80vw, calc(var(--prism-qr-size) + 54px)));
+  }
+}
+
+/* Use a drawn chevron instead of the font glyph, whose baseline sits low. */
+#prismSupportDialog .support-method-label > strong {
+  line-height: 1.35;
+}
+
+#prismSupportDialog .support-method-chevron {
+  display: grid;
+  place-items: center;
+  flex: 0 0 16px;
+  width: 16px;
+  height: 16px;
+  font-size: 0;
+}
+
+#prismSupportDialog .support-method-chevron::before {
+  --chevron-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m6 4 4 4-4 4' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  content: "";
+  width: 16px;
+  height: 16px;
+  background: currentColor;
+  -webkit-mask: var(--chevron-mask) center / contain no-repeat;
+  mask: var(--chevron-mask) center / contain no-repeat;
 }
 
 .prism-support-dialog::backdrop {
