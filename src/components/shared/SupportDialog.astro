@@ -84,6 +84,10 @@ const ui = getUiCopy(locale);
 </dialog>
 
 <style>
+  .prism-support-dialog {
+    --support-qr-gap: 12px;
+  }
+
   .support-methods {
     display: grid;
     gap: 8px;
@@ -152,6 +156,14 @@ const ui = getUiCopy(locale);
   }
 
   .support-method-qr {
-    padding-top: 12px;
+    padding-top: var(--support-qr-gap);
+  }
+
+  .support-method-qr :global(.prism-support-code) {
+    margin-bottom: 0;
+  }
+
+  .support-methods:has(.support-method-detail[open]) + .prism-support-note {
+    padding-top: var(--support-qr-gap);
   }
 </style>
