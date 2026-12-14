@@ -952,11 +952,6 @@
       box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
     }
 
-    .qr-dialog--codes {
-      overflow-y: auto;
-      scrollbar-gutter: stable both-edges;
-    }
-
     .qr-dialog.wide {
       width: min(88vw, 500px);
     }
