@@ -501,6 +501,20 @@ body:not(.home-page) :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):is(:h
   line-height: 1.6 !important;
 }
 
+.prism-qr-scroll-dialog[open] {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+  max-height: min(90vh, 720px);
+  max-height: min(90dvh, 720px);
+  overflow: hidden;
+}
+
+.prism-qr-scroll-dialog > :is(.qr-dialog-inner, .prism-support-dialog-inner) {
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-gutter: stable both-edges;
+}
+
 .prism-support-dialog::backdrop {
   background: rgba(15, 20, 26, 0.58);
   backdrop-filter: blur(4px);
