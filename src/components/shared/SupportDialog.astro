@@ -39,45 +39,106 @@ const ui = getUiCopy(locale);
         </svg>
       </button>
     </div>
-    <a
-      class="prism-support-code"
-      href="/assets/appreciation-code.webp"
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label={ui.supportQrAria}
-    >
-      <img
-        src="/assets/appreciation-code.webp"
-        alt={ui.supportQrAlt}
-        loading="lazy"
-        decoding="async"
-      />
-    </a>
-    <p class="prism-support-instruction">{ui.supportInstruction}</p>
-    <p class="prism-support-instruction">
+    <div class="support-methods">
       <a
-        class="prism-support-afdian"
+        class="support-method"
         href="https://ifdian.net/a/krelinnbios"
         target="_blank"
         rel="noopener noreferrer"
-      >{ui.supportAfdian}</a>
-    </p>
+      >
+        <span class="support-method-copy">
+          <strong>{ui.supportAfdian}</strong>
+          <span>{ui.supportAfdianSummary}</span>
+        </span>
+        <span class="support-method-chevron" aria-hidden="true">›</span>
+      </a>
+      <details class="support-method-detail">
+        <summary class="support-method">
+          <span class="support-method-copy">
+            <strong>{ui.supportWeChat}</strong>
+            <span>{ui.supportWeChatSummary}</span>
+          </span>
+          <span class="support-method-chevron" aria-hidden="true">›</span>
+        </summary>
+        <div class="support-method-qr">
+          <a
+            class="prism-support-code"
+            href="/assets/appreciation-code.webp"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={ui.supportQrAria}
+          >
+            <img
+              src="/assets/appreciation-code.webp"
+              alt={ui.supportQrAlt}
+              loading="lazy"
+              decoding="async"
+            />
+          </a>
+          <p class="prism-support-instruction">{ui.supportInstruction}</p>
+        </div>
+      </details>
+    </div>
     <p class="prism-support-note">{ui.supportNote}</p>
   </div>
 </dialog>
 
 <style>
-  .prism-support-afdian {
-    display: inline-flex;
-    min-height: 44px;
-    align-items: center;
-    color: var(--prism-support-primary);
-    text-decoration: underline;
-    text-underline-offset: 0.2em;
+  .support-methods {
+    display: grid;
+    gap: 8px;
   }
 
-  .prism-support-afdian:focus-visible {
-    outline: 2px solid currentColor;
-    outline-offset: 3px;
+  .support-method {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    box-sizing: border-box;
+    min-height: 54px;
+    padding: 8px 12px;
+    border: 1px solid var(--prism-support-dialog-note-border);
+    border-radius: 12px;
+    background: color-mix(in srgb, currentColor 5%, transparent);
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+    list-style: none;
+  }
+
+  summary.support-method::-webkit-details-marker {
+    display: none;
+  }
+
+  .support-method:hover {
+    border-color: var(--prism-support-primary);
+  }
+
+  .support-method:focus-visible {
+    outline: 2px solid var(--prism-support-primary);
+    outline-offset: 2px;
+  }
+
+  .support-method-copy {
+    display: grid;
+  }
+
+  .support-method-copy > span {
+    color: var(--prism-support-dialog-muted);
+    font-size: 13px;
+  }
+
+  .support-method-chevron {
+    color: var(--prism-support-primary);
+    font-size: 22px;
+    line-height: 1;
+  }
+
+  .support-method-detail[open] .support-method-chevron {
+    transform: rotate(90deg);
+  }
+
+  .support-method-qr {
+    padding-top: 12px;
   }
 </style>
