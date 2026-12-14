@@ -556,6 +556,12 @@ body:not(.home-page) :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):is(:h
 /* Use a drawn chevron instead of the font glyph, whose baseline sits low. */
 #prismSupportDialog .support-method-label > strong {
   line-height: 1.35;
+  transform: translateY(-0.5px);
+}
+
+/* Center the visible artwork, not just the square SVG viewport. */
+#prismSupportDialog .support-method-detail .support-method-icon svg {
+  transform: translateY(1.25px);
 }
 
 #prismSupportDialog .support-method-chevron {
