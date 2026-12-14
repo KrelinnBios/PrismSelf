@@ -24,7 +24,7 @@
 2. **共鸣刻度 / 自评量表 / 工具**：分别更新 `src/features/bingos/definitions/`、`src/features/scales/{definitions,texts,engines}/`、`src/features/tools/` 与对应 `registry.ts`。
 3. 如涉及新的专业术语简繁专名或容易误转词条，将映射补充到 `src/i18n/overrides.ts` 的 `PROTECTED_PHRASES` 或 `TRADITIONAL_OVERRIDES`。
 
-## URL 与重定向兼容
+## URL 规范
 
 - 公开访问路径保留原有目录大小写与无 `.html` 后缀规范（`build.format = 'file'` + Cloudflare `html_handling = 'auto-trailing-slash'`）。
-- 繁体首页构建为 `dist/zh-hant.html`，规范地址为 `/zh-hant`。`public/_redirects` 将旧地址 `/zh-hant/` 以 `308` 重定向到 `/zh-hant`。
+- 繁体首页构建为 `dist/zh-hant.html`，规范地址为 `/zh-hant`。

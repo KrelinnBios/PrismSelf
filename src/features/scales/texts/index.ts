@@ -25,7 +25,6 @@ import {
   type SexualPreferenceConfig,
 } from '../engines';
 import { convertHtmlToTraditional, deepLocalize, localizeText, toTraditional } from '@/i18n/opencc';
-import { localizePath } from '@/i18n/paths';
 import type { Locale } from '@/i18n/types';
 import { getUiCopy } from '@/i18n/ui';
 import type { ScaleDefinition, ScaleRunnerCopy } from '../types';
@@ -38,18 +37,6 @@ import philConfig from './philosophical-config.json';
 import sexPrefConfig from './sexual-preference-config.json';
 
 const DEF_DIR = path.join(process.cwd(), 'src', 'features', 'scales', 'definitions');
-
-function rewriteIntroLinks(html: string, locale: Locale): string {
-  return html.replace(/href="([^"]+)"/g, (_full, href: string) => {
-    if (/^\.\/([A-Za-z0-9-]+)\.html(?:#.*)?$/.test(href)) {
-      const m = href.match(/^\.\/([A-Za-z0-9-]+)\.html(#.*)?$/);
-      if (m) {
-        return `href="${localizePath(`/Scales/${m[1]}`, locale)}${m[2] || ''}"`;
-      }
-    }
-    return `href="${href}"`;
-  });
-}
 
 function getBasePayload<S extends ScaleSlug>(slug: S): ScaleEnginePayloads[S] {
   const map: ScaleEnginePayloads = {
@@ -174,8 +161,7 @@ export function getLocalizedScaleBundle<S extends ScaleSlug>(
 
   const ui = getUiCopy(locale);
   const t = (text: string) => localizeText(text, locale);
-  const tHtml = (html: string) =>
-    locale === 'zh-Hant' ? convertHtmlToTraditional(rewriteIntroLinks(html, locale)) : rewriteIntroLinks(html, locale);
+  const tHtml = (html: string) => (locale === 'zh-Hant' ? convertHtmlToTraditional(html) : html);
 
   const definition: ScaleDefinition = {
     ...rawDef,

@@ -43,7 +43,7 @@ PrismSelf 是围绕性别理论、心理概念与人际关系的中文知识库�
 | `src/lib/` | 客户端 localStorage / sessionStorage 封装、Canvas 导出工具、SEO 结构化数据、排版工具 |
 | `src/styles/` | 全局设计令牌（`tokens.css`）、全局基础样式（`global.css`）及分类样式（`categories/*.css`） |
 | `src/scripts/` | 公共 Chrome 客户端脚本（`site-chrome.ts`：主题切换、语言持久化、支持弹窗、移动端提示、滚动条与隐私受控访问统计） |
-| `public/` | 静态透传资源（`icon/`、`og-image/`、`assets/`、`robots.txt`、`_headers`、`_redirects`） |
+| `public/` | 静态透传资源（`icon/`、`og-image/`、`assets/`、`robots.txt`、`_headers`） |
 | `scripts/` | 工程校验与品牌资源脚本（`verify-content-parity.mjs`、`render-brand-assets.ps1`） |
 | `tests/` | Vitest 单元测试（`unit/`）、Playwright E2E（`e2e/`）与基线夹具（`fixtures/`） |
 | `astro.config.mjs`、`wrangler.jsonc` | Astro 构建与 Cloudflare 静态部署配置 |

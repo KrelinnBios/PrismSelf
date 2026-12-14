@@ -4,14 +4,13 @@ import type { Locale } from './types';
 const TRADITIONAL_PREFIX = '/zh-hant';
 
 /**
- * 规范化站内路径（去除尾部多余 .html 与冗余斜杠，首页保持 /）。
+ * 规范化站内路径（去除冗余斜杠与 /zh-hant 语言前缀，首页保持 /）。
  */
 export function normalizeSitePath(rawPath: string): string {
   let path = String(rawPath || '/').trim();
   if (!path.startsWith('/')) path = `/${path}`;
   path = path.replace(/^\.?\//, '/');
-  if (path === '/index.html' || path === '/') return '/';
-  path = path.replace(/\.html$/i, '');
+  if (path === '/') return '/';
   if (path.startsWith(`${TRADITIONAL_PREFIX}/`)) {
     const inner = path.slice(TRADITIONAL_PREFIX.length);
     return inner === '/' ? '/' : inner;

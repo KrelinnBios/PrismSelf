@@ -211,7 +211,7 @@ function isContentPath(value: string): boolean {
   const first = pathPart.split('/').filter(Boolean)[0] || '';
   if (!first) return true;
   if (CONTENT_ROOTS.has(first)) return true;
-  return /^[a-z0-9-]+(?:\.html)?$/.test(first) && !first.endsWith('.css') && !first.endsWith('.js');
+  return /^[a-z0-9-]+$/.test(first);
 }
 
 function localizeHtmlHref(value: string): string {

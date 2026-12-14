@@ -45,4 +45,4 @@ npm run preview:cf
    - 0 `console.error` 与 0 `pageerror`；
    - 0 横向滚动溢出；
    - 浅/深色主题、简繁切换、搜索筛选、弹窗与工具/量表/共鸣刻度主流程正常。
-5. 若修改 `wrangler.jsonc`、`public/_headers` 或 `public/_redirects`，通过 `npx wrangler dev` 实机验证 `/`, `/zh-hant/`, `/zh-hant`, `.html` 规范化重定向、404 与 `/_astro/*` 响应头。
+5. 若修改 `wrangler.jsonc` 或 `public/_headers`，通过 `npx wrangler dev` 实机验证 `/`、`/zh-hant`、404 与 `/_astro/*` 响应头。

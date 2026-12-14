@@ -6,7 +6,7 @@
 
 - **全局令牌与基础样式**：`src/styles/tokens.css`（字体变量 `--font-*`、浅/深色配色、圆角、阴影与移动端排版变量）与 `src/styles/global.css`。
 - **分类共享样式**：`src/styles/categories/{home,analyses,guides,glossaries,topics,bingos,scales,tools}.css`，由各分类对应的布局或页面包装组件显式导入，确保按页按需打包。
-- **透传静态资源**：`public/icon/`、`public/og-image/`、`public/assets/*.webp`、`public/robots.txt`、`public/_headers`、`public/_redirects`，构建时原样复制进 `dist/` 根目录。
+- **透传静态资源**：`public/icon/`、`public/og-image/`、`public/assets/*.webp`、`public/robots.txt`、`public/_headers`，构建时原样复制进 `dist/` 根目录。
 
 ## 自动化版本哈希与缓存策略
 

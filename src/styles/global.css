@@ -222,58 +222,42 @@ body:not(.home-page) :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):is(:h
   color: var(--scale-ink, var(--ink, #e7edf3)) !important;
 }
 
-:root.guide-links-purple #write .term-desc a,
-:root:has(meta[property="og:url"][content*="Asexual-Comprehensive-Guide.html"]) #write .term-desc a,
-:root:has(meta[property="og:url"][content*="Greysexual-Comprehensive-Guide.html"]) #write .term-desc a,
-:root:has(meta[property="og:url"][content*="Demisexual-Comprehensive-Guide.html"]) #write .term-desc a {
+:root.guide-links-purple #write .term-desc a {
   color: #5b4de3 !important;
   text-decoration-color: rgba(91, 77, 227, 0.38) !important;
 }
 
-:root.guide-links-purple #write .term-desc a:hover,
-:root:has(meta[property="og:url"][content*="Asexual-Comprehensive-Guide.html"]) #write .term-desc a:hover,
-:root:has(meta[property="og:url"][content*="Greysexual-Comprehensive-Guide.html"]) #write .term-desc a:hover,
-:root:has(meta[property="og:url"][content*="Demisexual-Comprehensive-Guide.html"]) #write .term-desc a:hover {
+:root.guide-links-purple #write .term-desc a:hover {
   color: #4338ca !important;
   text-decoration-color: currentColor !important;
 }
 
-:root[data-theme="dark"].guide-links-purple #write .term-desc a,
-:root[data-theme="dark"]:has(meta[property="og:url"][content*="Asexual-Comprehensive-Guide.html"]) #write .term-desc a,
-:root[data-theme="dark"]:has(meta[property="og:url"][content*="Greysexual-Comprehensive-Guide.html"]) #write .term-desc a,
-:root[data-theme="dark"]:has(meta[property="og:url"][content*="Demisexual-Comprehensive-Guide.html"]) #write .term-desc a {
+:root[data-theme="dark"].guide-links-purple #write .term-desc a {
   color: #a99bff !important;
   text-decoration-color: rgba(169, 155, 255, 0.48) !important;
 }
 
-:root[data-theme="dark"].guide-links-purple #write .term-desc a:hover,
-:root[data-theme="dark"]:has(meta[property="og:url"][content*="Asexual-Comprehensive-Guide.html"]) #write .term-desc a:hover,
-:root[data-theme="dark"]:has(meta[property="og:url"][content*="Greysexual-Comprehensive-Guide.html"]) #write .term-desc a:hover,
-:root[data-theme="dark"]:has(meta[property="og:url"][content*="Demisexual-Comprehensive-Guide.html"]) #write .term-desc a:hover {
+:root[data-theme="dark"].guide-links-purple #write .term-desc a:hover {
   color: #c4b8ff !important;
   text-decoration-color: currentColor !important;
 }
 
-:root.guide-links-green #write .term-desc a,
-:root:has(meta[property="og:url"][content*="Aromantic-Comprehensive-Guide.html"]) #write .term-desc a {
+:root.guide-links-green #write .term-desc a {
   color: rgba(34, 139, 79, 0.95) !important;
   text-decoration-color: rgba(34, 139, 79, 0.38) !important;
 }
 
-:root.guide-links-green #write .term-desc a:hover,
-:root:has(meta[property="og:url"][content*="Aromantic-Comprehensive-Guide.html"]) #write .term-desc a:hover {
+:root.guide-links-green #write .term-desc a:hover {
   color: rgba(22, 101, 52, 0.98) !important;
   text-decoration-color: currentColor !important;
 }
 
-:root[data-theme="dark"].guide-links-green #write .term-desc a,
-:root[data-theme="dark"]:has(meta[property="og:url"][content*="Aromantic-Comprehensive-Guide.html"]) #write .term-desc a {
+:root[data-theme="dark"].guide-links-green #write .term-desc a {
   color: rgba(143, 214, 148, 0.96) !important;
   text-decoration-color: rgba(143, 214, 148, 0.48) !important;
 }
 
-:root[data-theme="dark"].guide-links-green #write .term-desc a:hover,
-:root[data-theme="dark"]:has(meta[property="og:url"][content*="Aromantic-Comprehensive-Guide.html"]) #write .term-desc a:hover {
+:root[data-theme="dark"].guide-links-green #write .term-desc a:hover {
   color: rgba(196, 241, 201, 0.98) !important;
   text-decoration-color: currentColor !important;
 }
