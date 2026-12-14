@@ -54,6 +54,30 @@ const ui = getUiCopy(locale);
       />
     </a>
     <p class="prism-support-instruction">{ui.supportInstruction}</p>
+    <p class="prism-support-instruction">
+      <a
+        class="prism-support-afdian"
+        href="https://ifdian.net/a/krelinnbios"
+        target="_blank"
+        rel="noopener noreferrer"
+      >{ui.supportAfdian}</a>
+    </p>
     <p class="prism-support-note">{ui.supportNote}</p>
   </div>
 </dialog>
+
+<style>
+  .prism-support-afdian {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+    color: var(--prism-support-primary);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  .prism-support-afdian:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+</style>
