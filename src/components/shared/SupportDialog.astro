@@ -46,17 +46,12 @@ const ui = getUiCopy(locale);
         target="_blank"
         rel="noopener noreferrer"
       >
-        <span class="support-method-copy">
-          <strong>{ui.supportAfdian}</strong>
-          <span>{ui.supportAfdianSummary}</span>
-        </span>
+        <strong>{ui.supportAfdian}</strong>
         <span class="support-method-chevron" aria-hidden="true">›</span>
       </a>
       <details class="support-method-detail">
         <summary class="support-method">
-          <span class="support-method-copy">
-            <strong>{ui.supportWeChat}</strong>
-          </span>
+          <strong>{ui.supportWeChat}</strong>
           <span class="support-method-chevron" aria-hidden="true">›</span>
         </summary>
         <div class="support-method-qr">
@@ -116,15 +111,6 @@ const ui = getUiCopy(locale);
   .support-method:focus-visible {
     outline: 2px solid var(--prism-support-primary);
     outline-offset: 2px;
-  }
-
-  .support-method-copy {
-    display: grid;
-  }
-
-  .support-method-copy > span {
-    color: var(--prism-support-dialog-muted);
-    font-size: 13px;
   }
 
   .support-method-chevron {
