@@ -20,7 +20,6 @@ export interface UiCopy {
   supportCloseAria: string;
   supportQrAria: string;
   supportQrAlt: string;
-  supportInstruction: string;
   supportAfdian: string;
   supportWeChat: string;
   supportNote: string;
@@ -55,8 +54,6 @@ const BASE_UI: UiCopy = {
   supportCloseAria: '关闭支持项目弹窗',
   supportQrAria: '打开微信赞赏码大图',
   supportQrAlt: 'PrismSelf 微信赞赏码',
-  supportInstruction:
-    '点击图片可查看大图。电脑访问时可直接用微信扫码；手机访问时可先保存大图，再在微信扫一扫中识别。',
   supportAfdian: '爱发电',
   supportWeChat: '微信赞赏',
   supportNote: '自愿支持，无任何内容或功能以赞赏为前提。',
@@ -92,7 +89,6 @@ export function getUiCopy(locale: Locale): UiCopy {
     supportCloseAria: localizeText(BASE_UI.supportCloseAria, locale),
     supportQrAria: localizeText(BASE_UI.supportQrAria, locale),
     supportQrAlt: localizeText(BASE_UI.supportQrAlt, locale),
-    supportInstruction: localizeText(BASE_UI.supportInstruction, locale),
     supportAfdian: localizeText(BASE_UI.supportAfdian, locale),
     supportWeChat: localizeText(BASE_UI.supportWeChat, locale),
     supportNote: localizeText(BASE_UI.supportNote, locale),
