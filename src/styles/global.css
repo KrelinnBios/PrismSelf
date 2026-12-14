@@ -588,7 +588,6 @@ body:not(.home-page) :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):is(:h
 
 .prism-support-note {
   padding-top: 10px;
-  border-top: 1px solid var(--prism-support-dialog-note-border);
 }
 
 :root {
