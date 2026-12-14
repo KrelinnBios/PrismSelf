@@ -528,7 +528,6 @@ body:not(.home-page) :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):is(:h
 }
 
 .prism-support-dialog-header p,
-.prism-support-instruction,
 .prism-support-note {
   margin: 0 !important;
   color: var(--prism-support-dialog-muted) !important;
@@ -587,13 +586,8 @@ body:not(.home-page) :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):is(:h
   border-radius: 14px;
 }
 
-.prism-support-instruction {
-  margin-bottom: 10px !important;
-}
-
 .prism-support-note {
   padding-top: 10px;
-  border-top: 1px solid var(--prism-support-dialog-note-border);
 }
 
 :root {

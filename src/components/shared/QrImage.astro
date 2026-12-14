@@ -1,0 +1,21 @@
+---
+interface Props {
+  src: string;
+  alt: string;
+  class: string;
+  destination?: string;
+  label?: string;
+}
+
+const { src, alt, class: imageClass, destination, label } = Astro.props;
+---
+
+{destination ? (
+  <a class={imageClass} href={destination} target="_blank" rel="noopener noreferrer" aria-label={label}>
+    <img src={src} alt={alt} loading="lazy" decoding="async" />
+  </a>
+) : (
+  <div class={imageClass}>
+    <img src={src} alt={alt} loading="lazy" decoding="async" />
+  </div>
+)}
