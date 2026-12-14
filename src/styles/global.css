@@ -502,7 +502,7 @@ body:not(.home-page) :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):is(:h
 }
 
 .prism-qr-scroll-dialog[open] {
-  --prism-qr-size: min(216px, calc(80vw - 48px));
+  --prism-qr-size: min(260px, calc(100vw - 82px));
   display: grid;
   grid-template-rows: minmax(0, 1fr);
   max-height: min(90vh, 720px);
