@@ -128,6 +128,7 @@ function initSupportDialog(): void {
       const dialog = getDialog();
       if (!dialog || dialog.open) return;
       lastTrigger = openTrigger;
+      dialog.querySelector('[data-prism-support-qr]')?.removeAttribute('open');
       if (typeof dialog.showModal === 'function') dialog.showModal();
       else dialog.setAttribute('open', '');
       return;
