@@ -1,7 +1,7 @@
 ---
 import type { Locale } from '@/i18n/types';
 import { getUiCopy } from '@/i18n/ui';
-import DownloadableQr from './DownloadableQr.astro';
+import QrImage from './QrImage.astro';
 
 interface Props {
   locale: Locale;
@@ -71,15 +71,11 @@ const ui = getUiCopy(locale);
           <span class="support-method-chevron" aria-hidden="true">›</span>
         </summary>
         <div class="support-method-qr">
-          <DownloadableQr
+          <QrImage
             class="prism-support-code"
             src="/assets/appreciation-code.webp"
             alt={ui.supportQrAlt}
-            label={ui.supportQrDownloadAria}
-            describedBy="prismSupportQrInstruction"
-            filename="PrismSelf-wechat.webp"
           />
-          <p id="prismSupportQrInstruction" class="prism-support-instruction support-qr-instruction">{ui.supportQrInstruction}</p>
         </div>
       </details>
     </div>
@@ -157,13 +153,5 @@ const ui = getUiCopy(locale);
 
   .support-method-qr {
     padding-top: 12px;
-  }
-
-  .support-method-qr :global(.prism-support-code) {
-    margin-bottom: 6px;
-  }
-
-  .support-qr-instruction {
-    text-align: center;
   }
 </style>
