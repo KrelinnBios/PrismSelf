@@ -6,6 +6,32 @@ import {
 } from './helpers';
 
 test.describe('Core Site, Navigation, i18n, Theme, and Static Content Pages', () => {
+  test('support dialog starts with the WeChat QR collapsed each time', async ({ page }) => {
+    await page.goto('/');
+    await dismissMobileDeviceTipIfOpen(page);
+
+    const trigger = page.locator('[data-prism-support-open]').first();
+    const dialog = page.locator('#prismSupportDialog');
+    const qr = dialog.locator('[data-prism-support-qr]');
+    const image = qr.locator('img');
+
+    await trigger.click();
+    await expect(dialog).toBeVisible();
+    await expect(image).toBeHidden();
+
+    await qr.locator('summary').click();
+    await expect(image).toBeVisible();
+    await dialog.locator('[data-prism-support-close]').click();
+    await expect(dialog).toBeHidden();
+
+    await trigger.click();
+    await expect(dialog).toBeVisible();
+    await expect(image).toBeHidden();
+
+    await qr.locator('summary').click();
+    await expect(image).toBeVisible();
+  });
+
   test('homepage supports bilingual search, category filter, theme persistence, and locale switch', async ({
     page,
   }) => {
