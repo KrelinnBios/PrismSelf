@@ -153,11 +153,17 @@ export default function HomeCatalogExplorer({
   // Scroll-spy for sidebar active state
   useEffect(() => {
     const updateSpy = () => {
-      if (clickLockRef.current) return;
-      if (normalizedQuery.length > 0) return;
-
       const isMobileBar = window.matchMedia('(max-width: 640px)').matches;
-      const stickyH = isMobileBar && sidebarRef.current ? sidebarRef.current.offsetHeight : 0;
+      const sidebar = sidebarRef.current;
+      // The mobile bar sticks at top: 0. Measure that position independently
+      // of the active category, including while searching or click-scrolling.
+      sidebar?.toggleAttribute(
+        'data-stuck',
+        isMobileBar && Math.abs(sidebar.getBoundingClientRect().top) < 0.5,
+      );
+      if (clickLockRef.current || normalizedQuery.length > 0) return;
+
+      const stickyH = isMobileBar && sidebar ? sidebar.offsetHeight : 0;
       const triggerY = Math.min((window.innerHeight * 2) / 5, 220) + stickyH + 12;
 
       let best: CategoryId | null = null;
@@ -185,20 +191,22 @@ export default function HomeCatalogExplorer({
       }
     };
 
-    let ticking = false;
-    const onScroll = () => {
-      if (ticking) return;
-      ticking = true;
-      requestAnimationFrame(() => {
+    let frame: number | null = null;
+    const scheduleUpdate = () => {
+      if (frame !== null) return;
+      frame = requestAnimationFrame(() => {
+        frame = null;
         updateSpy();
-        ticking = false;
       });
     };
 
-    document.addEventListener('scroll', onScroll, { passive: true });
+    document.addEventListener('scroll', scheduleUpdate, { passive: true });
+    window.addEventListener('resize', scheduleUpdate, { passive: true });
     updateSpy();
     return () => {
-      document.removeEventListener('scroll', onScroll);
+      document.removeEventListener('scroll', scheduleUpdate);
+      window.removeEventListener('resize', scheduleUpdate);
+      if (frame !== null) cancelAnimationFrame(frame);
     };
   }, [sections, normalizedQuery]);
 
