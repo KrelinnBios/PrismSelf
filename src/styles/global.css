@@ -76,10 +76,9 @@
   display: block !important;
 }
 
-/* 共用同一条箭头路径。箭尖一侧笔画较密，路径略向箭尾偏移以平衡视觉重心。
-   圆形按钮的遮罩铺满内框，避免缩放时图标和圆形分别取整。 */
+/* 箭头首尾的中点与画布中心 (13, 13) 重合，旋转时保持四边对称留白。 */
 :where(.card-arrow, .resource-link-arrow, .prism-back-home, .detail-btn, .collapse-label)::after {
-  --arrow-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6.75 13h10m-4.25-4.25L16.75 13l-4.25 4.25'/></svg>");
+  --arrow-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path d='M8.5 13h9m-4.25-4.25L17.5 13l-4.25 4.25'/></svg>");
   content: "";
   display: block;
   width: 100%;
