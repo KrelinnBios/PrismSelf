@@ -13,6 +13,7 @@
   --guide-control-border-strong: rgba(91, 77, 227, 0.95);
   --guide-control-ring: rgba(91, 77, 227, 0.18);
   --guide-reading-size: 0.9rem;
+  --guide-toc-entry-size: calc(var(--guide-reading-size) - 0.0625rem);
   --guide-toc-hover-bg: rgba(91, 77, 227, 0.12);
   --guide-toc-hover-border: rgba(91, 77, 227, 0.55);
   --guide-toc-highlight-hover-bg: #1b2450;
@@ -623,7 +624,7 @@ header h1 {
 
 .toc-panel-header {
   font-family: var(--font-ui);
-  font-size: calc(var(--guide-reading-size) + 0.125rem);
+  font-size: calc(var(--guide-toc-entry-size) + 0.125rem);
   font-weight: 700;
   letter-spacing: 0.2em;
   color: var(--accent);
@@ -650,7 +651,7 @@ header h1 {
   align-items: baseline;
   gap: 0.6rem;
   font-family: var(--font-reading);
-  font-size: var(--guide-reading-size);
+  font-size: var(--guide-toc-entry-size);
   color: var(--ink);
   text-decoration: none;
   padding: 0.55rem 0.65rem;
