@@ -50,7 +50,7 @@
       "category": "identity",
       "rowClass": "row-identity",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"lgbt_population\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">LGBTQ+ 群体</span><span class=\"concept-en\">LGBTQ+\n                  Population</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"lgbt_population\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"lgbt_population\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">LGBTQ+ 群体</span><span class=\"concept-en\">LGBTQ+\n                  Population</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"lgbt_population\">解析</button>\n            </td>",
         "<td data-label=\"含义与辨析\">LGBTQ+ 是涵盖多种性取向与性别经验的统称：L、G、B 通常指女同性恋、男同性恋和双性恋，T 指跨性别，Q 可指酷儿或仍在探索身份的人，+ 包含其他相关身份。<strong>性取向、性别认同、性别表达和性征是不同维度</strong>，不能相互推定。<a href=\"#ref-1\" aria-label=\"参考文献 1\">[1]</a></td>",
         "<td data-label=\"核心属性\">\n              <div class=\"tag-list\"><span class=\"tag\">多维概念</span><span class=\"tag\">自我命名</span><span class=\"tag\">内部多样</span><span class=\"tag\">非单一实体</span></div>\n            </td>",
         "<td data-label=\"典型表现\">不同维度可以有多种组合，是否使用某个标签由当事人决定。<span class=\"highlight-text\">例：一位跨性别女性可以是异性恋、女同性恋、双性恋或无性恋；仅凭她的性别认同，无法判断她会被谁吸引。</span></td>",
@@ -63,7 +63,7 @@
       "category": "identity",
       "rowClass": "row-identity",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"coming_out\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">出柜 / 自我认同</span><span class=\"concept-en\">Coming Out &amp;\n                  Identity</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"coming_out\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"coming_out\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">出柜 / 自我认同</span><span class=\"concept-en\">Coming Out &amp;\n                  Identity</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"coming_out\">解析</button>\n            </td>",
         "<td data-label=\"含义与辨析\">“出柜”通常指向他人披露性取向或性别认同；<strong>认识自身身份、自我接纳和对外披露是相关但不同的过程</strong>。一个人可以清楚且接纳自己的身份，同时只向少数人披露。披露的对象、时机和范围可能随情境变化。<a href=\"#ref-3\" aria-label=\"参考文献 3\">[3]</a></td>",
         "<td data-label=\"核心属性\">\n              <div class=\"tag-list\"><span class=\"tag\">个人抉择</span><span class=\"tag\">情境依赖</span><span class=\"tag\">持续过程</span><span class=\"tag\">隐私自主</span></div>\n            </td>",
         "<td data-label=\"典型表现\">对朋友谈及伴侣，却暂不向家人或同事披露；也有人选择公开分享经历。<span class=\"highlight-text\">例：一位双性恋者在朋友面前已出柜，在工作中只谈与任务有关的事。这种隐私边界不能用来衡量其身份是否“真实”。</span></td>",
@@ -76,7 +76,7 @@
       "category": "identity",
       "rowClass": "row-identity",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"minority_stress\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">污名 / 少数群体压力</span><span class=\"concept-en\">Stigma &amp;\n                  Minority Stress</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"minority_stress\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"minority_stress\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">污名 / 少数群体压力</span><span class=\"concept-en\">Stigma &amp;\n                  Minority Stress</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"minority_stress\">解析</button>\n            </td>",
         "<td data-label=\"含义与辨析\">“少数群体压力”指一个人因所属群体受到污名化，而在日常压力之外额外承受的持续压力；<strong>压力来自社会环境，而不是身份本身</strong>。它既包括歧视、拒绝与暴力等外部事件，也包括预期被拒绝、隐藏身份和把负面看法内化等过程。<a href=\"#ref-10\" aria-label=\"参考文献 10\">[10]</a><a href=\"#ref-11\" aria-label=\"参考文献 11\">[11]</a></td>",
         "<td data-label=\"核心属性\">\n              <div class=\"tag-list\"><span class=\"tag\">社会来源</span><span class=\"tag\">外部与内化</span><span class=\"tag\">长期累积</span><span class=\"tag\">可被缓冲</span></div>\n            </td>",
         "<td data-label=\"典型表现\">到新环境时反复斟酌是否暴露身份，长期面对玩笑式贬损，或不自觉地用社会偏见评判自己。<span class=\"highlight-text\">例：一位跨性别者每次就医都要预先准备如何解释证件与外表不一致；这份额外的准备本身就是压力来源。</span></td>",
@@ -89,7 +89,7 @@
       "category": "movement",
       "rowClass": "row-movement",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"lgbt_movement\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">LGBTQ+ 权利运动</span><span class=\"concept-en\">LGBTQ+\n                  Rights Movement</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"lgbt_movement\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"lgbt_movement\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">LGBTQ+ 权利运动</span><span class=\"concept-en\">LGBTQ+\n                  Rights Movement</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"lgbt_movement\">解析</button>\n            </td>",
         "<td data-label=\"含义与辨析\">\n              围绕性取向、性别认同、性别表达及性征相关的不平等待遇展开的<strong>集体行动与社会网络</strong>，议题包括免受暴力、反歧视、关系与身份的法律承认，以及医疗可及性。参与者、组织及策略会随地区和历史条件变化。<a href=\"#ref-7\" aria-label=\"参考文献 7\">[7]</a>\n            </td>",
         "<td data-label=\"核心属性\">\n              <div class=\"tag-list\"><span class=\"tag\">权利导向</span><span class=\"tag\">历史进程</span><span class=\"tag\">策略多元</span><span class=\"tag\">非单一组织</span></div>\n            </td>",
         "<td data-label=\"典型表现\">法律倡导、公共教育、社区互助和集会抗议都可能成为运动的一部分。<span class=\"highlight-text\">例：围绕就业歧视，有人推动规则修改，有人提供法律援助，也有人记录当事人的经历；采取这些行动的人可以合作，也可能对优先事项有分歧。</span></td>",
@@ -102,7 +102,7 @@
       "category": "movement",
       "rowClass": "row-movement",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"pride\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">骄傲游行 / 可见度</span><span class=\"concept-en\">Pride &amp;\n                  Visibility</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"pride\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"pride\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">骄傲游行 / 可见度</span><span class=\"concept-en\">Pride &amp;\n                  Visibility</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"pride\">解析</button>\n            </td>",
         "<td data-label=\"含义与辨析\">骄傲活动（Pride）结合纪念、抗议、庆祝与社群联结；“骄傲”回应的是身份被污名化的历史。<strong>可见度</strong>则更广，指相关的人与生活经验进入公共视野的程度，并不只由游行体现。<a href=\"#ref-7\" aria-label=\"参考文献 7\">[7]</a></td>",
         "<td data-label=\"核心属性\">\n              <div class=\"tag-list\"><span class=\"tag\">文化实践</span><span class=\"tag\">可见度策略</span><span class=\"tag\">自愿参与</span><span class=\"tag\">多元形式</span></div>\n            </td>",
         "<td data-label=\"典型表现\">游行、电影展、纪念活动，以及媒体中对日常生活的呈现。活动日期与形式因地区而异，并非都在六月。<span class=\"highlight-text\">例：有人参与游行，有人更愿意参加小型聚会，还有人不参加公开活动。仅凭参与方式，无法判断其自我接纳或权利立场。</span></td>",
@@ -115,7 +115,7 @@
       "category": "movement",
       "rowClass": "row-movement",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"legal_recognition\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">法律承认</span><span class=\"concept-en\">Legal\n                  Recognition</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"legal_recognition\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"legal_recognition\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">法律承认</span><span class=\"concept-en\">Legal\n                  Recognition</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"legal_recognition\">解析</button>\n            </td>",
         "<td data-label=\"含义与辨析\">指法律是否承认、以何种方式承认相关的身份与关系，常见议题包括<strong>同性伴侣关系的登记或婚姻</strong>、法律性别变更、反歧视保护，以及是否将同性性行为入罪。各司法辖区差异很大，相关法律既可能推进，也可能倒退。<a href=\"#ref-14\" aria-label=\"参考文献 14\">[14]</a></td>",
         "<td data-label=\"核心属性\">\n              <div class=\"tag-list\"><span class=\"tag\">制度层面</span><span class=\"tag\">地区差异</span><span class=\"tag\">可进可退</span><span class=\"tag\">分项评估</span></div>\n            </td>",
         "<td data-label=\"典型表现\">伴侣能否共同监护子女、就医时能否以家属身份签字；证件上的性别能否变更，又需满足哪些条件。<span class=\"highlight-text\">例：一个地区可能承认同性伴侣登记，却没有就业反歧视保护；“是否友好”无法用一个开关概括。</span></td>",
@@ -128,7 +128,7 @@
       "category": "org",
       "rowClass": "row-org",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"lgbt_org\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">LGBTQ+ 组织</span><span class=\"concept-en\">LGBTQ+\n                  Organizations</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"lgbt_org\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"lgbt_org\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">LGBTQ+ 组织</span><span class=\"concept-en\">LGBTQ+\n                  Organizations</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"lgbt_org\">解析</button>\n            </td>",
         "<td data-label=\"含义与辨析\">\n              为 LGBTQ+ 人群开展互助、服务、研究、教育或政策倡导的具体组织，包括正式机构和非正式社群团体。组织有自身的职责、资源与决策方式；“服务某类人群”和“获授权代表某些成员”是不同关系。\n            </td>",
         "<td data-label=\"核心属性\">\n              <div class=\"tag-list\"><span class=\"tag\">具体行动主体</span><span class=\"tag\">治理与资源</span><span class=\"tag\">特定职责</span><span class=\"tag\">有限代表性</span></div>\n            </td>",
         "<td data-label=\"典型表现\">法律援助组织、社区中心、同伴互助小组和政策倡导机构。<span class=\"highlight-text\">例：某组织受成员委托提交政策意见，可以在这次授权的范围内代表成员；其服务对象或其他 LGBTQ+ 人士仍可能持不同意见。</span>\n            </td>",
@@ -141,7 +141,7 @@
       "category": "org",
       "rowClass": "row-org",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"ally\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">盟友 / 支持者</span><span class=\"concept-en\">Ally &amp;\n                  Support</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"ally\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"ally\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">盟友 / 支持者</span><span class=\"concept-en\">Ally &amp;\n                  Support</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"ally\">解析</button>\n            </td>",
         "<td data-label=\"含义与辨析\">“盟友”通常指在某项不平等关系中，支持受影响群体的人及其实践。它常用于非 LGBTQ+ 支持者，也可描述<strong>社群内部跨身份的支持</strong>，如顺性别同性恋者支持跨性别者。它既可作为自我称谓，也需要由实际行动体现。</td>",
         "<td data-label=\"核心属性\">\n              <div class=\"tag-list\"><span class=\"tag\">关系与实践</span><span class=\"tag\">具体支持</span><span class=\"tag\">尊重自主</span><span class=\"tag\">持续调整</span></div>\n            </td>",
         "<td data-label=\"典型表现\">维护保密边界、回应歧视、协助获得资源，并让当事人参与与自己有关的决定。<span class=\"highlight-text\">例：朋友向你出柜后，你先确认哪些信息可以对谁说，再商量需要什么支持；支持无需以公开替对方发声为前提。</span></td>",
@@ -154,7 +154,7 @@
       "category": "org",
       "rowClass": "row-org",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"affirming_care\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">肯定性支持 / 扭转治疗</span><span class=\"concept-en\">Affirming\n                  Care &amp; Conversion Practices</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"affirming_care\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"affirming_care\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">肯定性支持 / 扭转治疗</span><span class=\"concept-en\">Affirming\n                  Care &amp; Conversion Practices</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"affirming_care\">解析</button>\n            </td>",
         "<td data-label=\"含义与辨析\"><strong>肯定性支持</strong>把多元的性取向与性别认同视为人类的正常差异，目标是协助当事人应对其自身提出的困扰与处境；“扭转治疗”（又称转化治疗）则泛指以改变或压抑性取向、性别认同为目标的做法，实施者可能是医疗、宗教或家庭等不同主体。<a href=\"#ref-15\" aria-label=\"参考文献 15\">[15]</a><a href=\"#ref-17\" aria-label=\"参考文献 17\">[17]</a></td>",
         "<td data-label=\"核心属性\">\n              <div class=\"tag-list\"><span class=\"tag\">服务取向</span><span class=\"tag\">当事人主导</span><span class=\"tag\">目标之别</span><span class=\"tag\">专业共识</span></div>\n            </td>",
         "<td data-label=\"典型表现\">肯定性的咨询围绕当事人关心的议题展开，如家庭关系、焦虑或身份探索，不预设结局；扭转做法则可能以“矫正”为名，借助说教、羞辱、隔离或强制手段。<span class=\"highlight-text\">例：同样是“聊聊你的困惑”，一种是陪对方弄清自己想要什么，另一种是事先决定了“正确答案”。</span></td>",
@@ -167,7 +167,7 @@
       "category": "norm",
       "rowClass": "row-norm",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"political_correctness\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">政治正确</span><span class=\"concept-en\">Political\n                  Correctness</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"political_correctness\">解析\n                →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"political_correctness\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">政治正确</span><span class=\"concept-en\">Political\n                  Correctness</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"political_correctness\">解析</button>\n            </td>",
         "<td data-label=\"含义与辨析\">“政治正确”是含义随语境变化、常带褒贬的<strong>公共话语标签</strong>：有人用它指减少污名的表达规范，有人用它批评感受到的言论约束。使用这个词时，需要说明具体指称的是礼貌惯例、机构规则，还是法律要求。<a href=\"#ref-19\" aria-label=\"参考文献 19\">[19]</a></td>",
         "<td data-label=\"核心属性\">\n              <div class=\"tag-list\"><span class=\"tag\">争议标签</span><span class=\"tag\">语境依赖</span><span class=\"tag\">规范来源不同</span><span class=\"tag\">需具体界定</span></div>\n            </td>",
         "<td data-label=\"典型表现\">称谓争议、机构语言指引和对表达边界的讨论，都可能被冠以这一标签。<span class=\"highlight-text\">例：私下商量如何称呼，与单位处理持续的针对性贬损，是不同层次的问题；把两者都称作“政治正确”会遗漏关键差别。</span>\n            </td>",
@@ -180,7 +180,7 @@
       "category": "norm",
       "rowClass": "row-norm",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"cancel_culture\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">取消文化 / 问责</span><span class=\"concept-en\">Cancel\n                  Culture &amp; Accountability</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"cancel_culture\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"cancel_culture\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">取消文化 / 问责</span><span class=\"concept-en\">Cancel\n                  Culture &amp; Accountability</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"cancel_culture\">解析</button>\n            </td>",
         "<td data-label=\"含义与辨析\">\n              “取消文化”是对公开谴责、抵制、撤邀或终止合作等现象的争议性统称，不同研究与讨论采用的定义并不一致。“问责”强调说明行为、承担责任并处理后果，可以包括纠正与修复，两者范围并不重合。<a href=\"#ref-8\" aria-label=\"参考文献 8\">[8]</a><a href=\"#ref-9\" aria-label=\"参考文献 9\">[9]</a>\n            </td>",
         "<td data-label=\"核心属性\">\n              <div class=\"tag-list\"><span class=\"tag\">定义有争议</span><span class=\"tag\">非 LGBTQ+ 专属</span><span class=\"tag\">行动须区分</span><span class=\"tag\">程序与后果</span></div>\n            </td>",
         "<td data-label=\"典型表现\">公众批评、消费者抵制、平台限制账号、雇主处分，涉及不同主体和权力。<span class=\"highlight-text\">例：要求澄清事实、撤回一次邀请和组织持续骚扰，在手段与后果上差异很大；不能仅凭“取消”或“问责”的说法认定其性质。</span>\n            </td>",
@@ -193,7 +193,7 @@
       "category": "norm",
       "rowClass": "row-norm",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"sexual_prejudice\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">恐同 / 恐跨</span><span class=\"concept-en\">Homophobia,\n                  Transphobia &amp; Sexual Prejudice</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"sexual_prejudice\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"sexual_prejudice\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">恐同 / 恐跨</span><span class=\"concept-en\">Homophobia,\n                  Transphobia &amp; Sexual Prejudice</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"sexual_prejudice\">解析</button>\n            </td>",
         "<td data-label=\"含义与辨析\">“恐同”“恐跨”是日常及部分研究中对同性恋者、跨性别者的敌意、贬低与歧视的概括性说法。研究术语需区分对象与层次：“性偏见”（sexual prejudice）通常指基于性取向的负面态度；针对跨性别者的偏见与歧视，可用“反跨性别偏见／污名”（anti-trans prejudice/stigma）等概念描述。制度与文化层面的不平等，还需区分异性恋主义、顺性别主义或结构性污名，不能全部归为个人态度。<a href=\"#ref-12\" aria-label=\"参考文献 12\">[12]</a><a href=\"#ref-20\" aria-label=\"参考文献 20\">[20]</a></td>",
         "<td data-label=\"核心属性\">\n              <div class=\"tag-list\"><span class=\"tag\">态度与制度</span><span class=\"tag\">不止恐惧</span><span class=\"tag\">程度有别</span><span class=\"tag\">可以改变</span></div>\n            </td>",
         "<td data-label=\"典型表现\">贬损性玩笑、拒绝提供服务、家庭排斥和针对他们的暴力，也包括默认人人都是异性恋或顺性别的制度安排。<span class=\"highlight-text\">例：表格只提供“丈夫 / 妻子”选项，不一定出于敌意，却同样会把一部分家庭排除在外。</span></td>",

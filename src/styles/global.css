@@ -76,6 +76,31 @@
   display: block !important;
 }
 
+/* 共用同一条箭头路径。箭尖一侧笔画较密，路径略向箭尾偏移以平衡视觉重心。
+   圆形按钮的遮罩铺满内框，避免缩放时图标和圆形分别取整。 */
+:where(.card-arrow, .resource-link-arrow, .prism-back-home, .detail-btn, .collapse-label)::after {
+  --arrow-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6.75 13h10m-4.25-4.25L16.75 13l-4.25 4.25'/></svg>");
+  content: "";
+  display: block;
+  width: 100%;
+  height: 100%;
+  background-color: currentColor;
+  -webkit-mask: var(--arrow-icon) center / var(--arrow-size, 100%) no-repeat;
+  mask: var(--arrow-icon) center / var(--arrow-size, 100%) no-repeat;
+  forced-color-adjust: preserve-parent-color;
+}
+
+:is(.card-arrow, .resource-link-arrow).diagonal::after {
+  transform: rotate(-45deg);
+}
+
+:is(.detail-btn, .collapse-label)::after {
+  --arrow-size: 160%;
+  width: 1.2em;
+  height: 1.2em;
+  flex-shrink: 0;
+}
+
 /* Shared round homepage navigation on all content pages. */
 .prism-back-home {
   position: fixed !important;
@@ -111,10 +136,9 @@
   display: none !important;
 }
 
-.prism-back-home svg {
-  display: block !important;
-  width: 22px !important;
-  height: 22px !important;
+.prism-back-home::after {
+  --arrow-size: 80%;
+  transform: rotate(180deg);
 }
 
 .prism-back-home:hover {
@@ -604,7 +628,6 @@ body:not(.home-page) :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):is(:h
   border: 1px solid var(--resource-card-border, var(--border));
   background: var(--resource-card-bg, var(--bg));
   color: var(--resource-card-muted, var(--ink-soft));
-  font-size: 13px;
   transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
   flex-shrink: 0;
 }

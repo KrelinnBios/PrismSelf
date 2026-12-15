@@ -48,7 +48,7 @@
       "category": "process",
       "rowClass": "row-process-blue",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"competition\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">竞争</span><span class=\"concept-en\">Competition</span>\n              </div><button class=\"detail-btn\" data-detail-key=\"competition\">解析\n                →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"competition\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">竞争</span><span class=\"concept-en\">Competition</span>\n              </div><button class=\"detail-btn\" data-detail-key=\"competition\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">两个或多个行动者追求难以兼得的资源、位置或结果的互动。竞争不等于敌意，也不必然是零和；评价其后果要看目标是否真的稀缺、规则是否透明、双方是否有合作依赖，以及输赢代价如何分配。</td>",
         "<td data-label=\"核心动机\">\n              <div class=\"tag-list\"><span class=\"tag\">资源追求</span><span class=\"tag\">社会比较</span><span class=\"tag\">激励结构</span></div>\n            </td>",
         "<td data-label=\"典型表现\">学术竞赛、职场绩效评比、体育赛事或市场竞争。<div class=\"example-text\">例：团队成员在公开规则下争取季度销售目标，同时仍需共享完成项目所需的信息。</div>\n            </td>",
@@ -63,7 +63,7 @@
       "category": "process",
       "rowClass": "row-process-blue",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"opposition\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">反对</span><span class=\"concept-en\">Opposition</span>\n              </div><button class=\"detail-btn\" data-detail-key=\"opposition\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"opposition\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">反对</span><span class=\"concept-en\">Opposition</span>\n              </div><button class=\"detail-btn\" data-detail-key=\"opposition\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">针对观点、决定或行为提出不同判断、保留意见或拒绝。反对本身不说明表达方式是否恰当；应分别观察论据、权力关系、是否允许回应，以及异议者是否会因发言受到报复。</td>",
         "<td data-label=\"核心动机\">\n              <div class=\"tag-list\"><span class=\"tag\">异议表达</span><span class=\"tag\">风险提示</span><span class=\"tag\">原则冲突</span></div>\n            </td>",
         "<td data-label=\"典型表现\">提出异议、政策质询、同行评审或建设性反馈。<div class=\"example-text\">例：会议中用数据质疑方案假设，并说明需要补充哪些信息才能作决定。</div>\n            </td>",
@@ -78,7 +78,7 @@
       "category": "process",
       "rowClass": "row-process-blue",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"involution\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">内卷</span><span class=\"concept-en\">Involution</span>\n              </div><button class=\"detail-btn\" data-detail-key=\"involution\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"involution\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">内卷</span><span class=\"concept-en\">Involution</span>\n              </div><button class=\"detail-btn\" data-detail-key=\"involution\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">中文网络语境中的“内卷”通常指：在机会受限、评价单一或相对排名主导的环境中，行动者不断增加投入，却难以获得相称的新增收益。它沿用了 involution 的译名，但不是边界统一的心理学构念，也不能直接用于个体诊断，也不等同于 Geertz 的历史人类学分析。</td>",
         "<td data-label=\"核心动机\">\n              <div class=\"tag-list\"><span class=\"tag\">相对排名</span><span class=\"tag\">协调困境</span><span class=\"tag\">退出成本</span></div>\n            </td>",
         "<td data-label=\"典型表现\">超时工作、军备竞赛式学习、形式主义内容生产。<div class=\"example-text\">例：为了维持排名而持续加班，所有人投入增加，但评价位置和实际产出几乎没有改善。</div>\n            </td>",
@@ -93,7 +93,7 @@
       "category": "process",
       "rowClass": "row-process-blue",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"debate\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">争论</span><span class=\"concept-en\">Debate /\n                  Argument</span></div><button class=\"detail-btn\" data-detail-key=\"debate\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"debate\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">争论</span><span class=\"concept-en\">Debate /\n                  Argument</span></div><button class=\"detail-btn\" data-detail-key=\"debate\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">围绕问题交换理由、证据、解释和反驳的互动形式。争论可以是正式辩论，也可以是日常讨论；“有不同意见”不等于已经发生高强度冲突，质量要结合议题、关系和程序判断。</td>",
         "<td data-label=\"核心动机\">\n              <div class=\"tag-list\"><span class=\"tag\">理由交换</span><span class=\"tag\">共同探究</span><span class=\"tag\">立场协商</span></div>\n            </td>",
         "<td data-label=\"典型表现\">学术辩论、政策研讨或团队方案讨论。<div class=\"example-text\">例：研发团队比较两条技术路线，分别说明成本、风险和待验证的假设。</div>\n            </td>",
@@ -108,7 +108,7 @@
       "category": "relation",
       "rowClass": "row-relation-violet",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"quarrel\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">争吵</span><span class=\"concept-en\">Quarrel</span>\n              </div><button class=\"detail-btn\" data-detail-key=\"quarrel\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"quarrel\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">争吵</span><span class=\"concept-en\">Quarrel</span>\n              </div><button class=\"detail-btn\" data-detail-key=\"quarrel\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">互动中情绪明显升高，出现打断、反复指责或防御，双方暂时难以继续有效交换信息的状态。争吵描述的是互动过程，而非人格类型，也不自动等于虐待；需要观察是否存在恐吓、控制、羞辱或反复模式。</td>",
         "<td data-label=\"核心动机\">\n              <div class=\"tag-list\"><span class=\"tag\">高唤醒</span><span class=\"tag\">威胁评估</span><span class=\"tag\">互动升级</span></div>\n            </td>",
         "<td data-label=\"典型表现\">伴侣、家庭或同事间的激烈争执。<div class=\"example-text\">例：一次小摩擦触发长期积压的分歧，双方开始打断和扩大指责范围。</div>\n            </td>",
@@ -123,7 +123,7 @@
       "category": "relation",
       "rowClass": "row-relation-violet",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"aversion\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">反感</span><span class=\"concept-en\">Aversion / Dislike</span></div><button class=\"detail-btn\" data-detail-key=\"aversion\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"aversion\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">反感</span><span class=\"concept-en\">Aversion / Dislike</span></div><button class=\"detail-btn\" data-detail-key=\"aversion\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">对某个人、行为或观念产生不喜欢、排斥或回避倾向。它可能源于价值不合、边界被侵犯、负面经验或当下状态；“反感”“厌恶”“不信任”和“危险判断”并非同一概念，不能只凭感受确定事实。</td>",
         "<td data-label=\"核心动机\">\n              <div class=\"tag-list\"><span class=\"tag\">评价与回避</span><span class=\"tag\">边界线索</span><span class=\"tag\">经验学习</span></div>\n            </td>",
         "<td data-label=\"典型表现\">减少接触、负面评价、合作抵触或保持距离。<div class=\"example-text\">例：同事反复推卸责任后，一个人不再愿意单独承担共同任务，并要求把分工写清。</div>\n            </td>",
@@ -138,7 +138,7 @@
       "category": "relation",
       "rowClass": "row-relation-violet",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"stonewalling\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">冷战</span><span class=\"concept-en\">Stonewalling / Silent Treatment</span></div><button class=\"detail-btn\" data-detail-key=\"stonewalling\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"stonewalling\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">冷战</span><span class=\"concept-en\">Stonewalling / Silent Treatment</span></div><button class=\"detail-btn\" data-detail-key=\"stonewalling\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">冲突中的沉默可能是短暂的情绪调节、难以回应的沟通封闭（stonewalling），也可能是以忽视对方来表达不满或施压的冷处理（silent treatment）。<strong>不能单凭不说话判定动机</strong>；还需考虑持续时间、是否能说明需要、是否愿意恢复交流，以及沉默造成的影响。</td>",
         "<td data-label=\"核心动机\">\n              <div class=\"tag-list\"><span class=\"tag\">回避交流</span><span class=\"tag\">可能的施压</span><span class=\"tag\">追问与退缩</span></div>\n            </td>",
         "<td data-label=\"典型表现\">一方追问、另一方越来越沉默，双方陷入循环。<div class=\"example-text\">例：一方反复要求把事情谈清楚，另一方每次都离开房间、几天不说话，双方都认为对方才是问题所在。</div>\n            </td>",
@@ -153,7 +153,7 @@
       "category": "relation",
       "rowClass": "row-relation-violet",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"forgiveness\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">道歉与宽恕</span><span class=\"concept-en\">Apology &amp; Forgiveness</span></div><button class=\"detail-btn\" data-detail-key=\"forgiveness\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"forgiveness\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">道歉与宽恕</span><span class=\"concept-en\">Apology &amp; Forgiveness</span></div><button class=\"detail-btn\" data-detail-key=\"forgiveness\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">冲突或伤害之后的修复过程：道歉指承认行为、承担责任并表示愿意改正；宽恕指受伤一方逐渐放下报复或怨恨的倾向。<strong>宽恕不等于和好，也不是必须履行的义务</strong>；是否恢复关系由当事人决定。</td>",
         "<td data-label=\"核心动机\">\n              <div class=\"tag-list\"><span class=\"tag\">承担责任</span><span class=\"tag\">放下怨恨</span><span class=\"tag\">不等于和好</span></div>\n            </td>",
         "<td data-label=\"典型表现\">具体的道歉会说明做了什么、造成什么影响、之后怎么改。<div class=\"example-text\">例：“上次开会我打断你、否定你的方案，让你很难堪，以后我会等你说完再提意见。”这比一句“对不起，你别多想”更容易被接受。</div>\n            </td>",
@@ -168,7 +168,7 @@
       "category": "harmful",
       "rowClass": "row-harmful-red",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"prejudice\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">偏见</span><span class=\"concept-en\">Prejudice</span>\n              </div><button class=\"detail-btn\" data-detail-key=\"prejudice\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"prejudice\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">偏见</span><span class=\"concept-en\">Prejudice</span>\n              </div><button class=\"detail-btn\" data-detail-key=\"prejudice\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">针对某个社会群体的概括性评价、情感反应或预期，并不依赖对具体个体的充分信息。刻板印象主要是信念，偏见主要是评价与情感，歧视则涉及基于群体特征的不公平对待或制度性障碍；三者相关但不能互相替代。</td>",
         "<td data-label=\"核心动机\">\n              <div class=\"tag-list\"><span class=\"tag\">群体分类</span><span class=\"tag\">社会规范</span><span class=\"tag\">威胁与身份</span></div>\n            </td>",
         "<td data-label=\"典型表现\">把群体刻板印象用于评价、预测或分配信任。<div class=\"example-text\">例：在招聘中因应聘者的籍贯或性别预先降低评价，即使还没有查看与岗位相关的证据。</div>\n            </td>",
@@ -183,7 +183,7 @@
       "category": "harmful",
       "rowClass": "row-harmful-red",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"hostility\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">敌意</span><span class=\"concept-en\">Hostility</span>\n              </div><button class=\"detail-btn\" data-detail-key=\"hostility\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"hostility\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">敌意</span><span class=\"concept-en\">Hostility</span>\n              </div><button class=\"detail-btn\" data-detail-key=\"hostility\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">对特定对象或群体持续抱持不信任、愤恨、轻蔑或恶意归因的负性取向。敌意可以是状态，也可以在一段时间内表现为较稳定的倾向；它不等于已经实施攻击，更不能仅凭一次不友善推断人格。</td>",
         "<td data-label=\"核心动机\">\n              <div class=\"tag-list\"><span class=\"tag\">恶意归因</span><span class=\"tag\">反刍</span><span class=\"tag\">关系升级</span></div>\n            </td>",
         "<td data-label=\"典型表现\">反复用恶意解释对方行为、报复性阻挠或以排斥回应分歧。<div class=\"example-text\">例：把同事每次延迟都解释为针对自己，并在没有核实的情况下动员他人排斥对方。</div>\n            </td>",
@@ -198,7 +198,7 @@
       "category": "harmful",
       "rowClass": "row-harmful-red",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"attack\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">攻击</span><span class=\"concept-en\">Aggression</span>\n              </div><button class=\"detail-btn\" data-detail-key=\"attack\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"attack\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">攻击</span><span class=\"concept-en\">Aggression</span>\n              </div><button class=\"detail-btn\" data-detail-key=\"attack\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">以造成身体、心理或社会伤害为目的，或以胁迫、支配为目的的行为；研究定义会区分敌意性与工具性攻击，也会分别测量身体、言语、关系和网络形式。意图并不总能直接观察，不能把“对方感到不舒服”单独当作完整定义。</td>",
         "<td data-label=\"核心动机\">\n              <div class=\"tag-list\"><span class=\"tag\">伤害行为</span><span class=\"tag\">敌意或工具性</span><span class=\"tag\">权力与情境</span></div>\n            </td>",
         "<td data-label=\"典型表现\">威胁、侮辱、故意损坏、肢体伤害、关系排斥或网络骚扰。<div class=\"example-text\">例：反复公开羞辱同事并利用职位阻止其获得正常工作资源。</div>\n            </td>",
@@ -213,7 +213,7 @@
       "category": "harmful",
       "rowClass": "row-harmful-red",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"discrimination\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">歧视</span><span class=\"concept-en\">Discrimination</span></div><button class=\"detail-btn\" data-detail-key=\"discrimination\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"discrimination\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">歧视</span><span class=\"concept-en\">Discrimination</span></div><button class=\"detail-btn\" data-detail-key=\"discrimination\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">因群体归属、身份或相关特征而产生不利的差别对待、机会限制或制度性障碍。歧视可以是直接的，也可以由看似中性的规则、惯例或资源分配造成；认定通常需要结合比较对象、程序、结果与适用法律，不能只凭动机猜测。</td>",
         "<td data-label=\"核心动机\">\n              <div class=\"tag-list\"><span class=\"tag\">机会分配</span><span class=\"tag\">制度惯例</span><span class=\"tag\">权力不对称</span></div>\n            </td>",
         "<td data-label=\"典型表现\">招聘、晋升、住房、教育、医疗或公共服务中的不利对待与障碍。<div class=\"example-text\">例：同等条件的申请者因群体标记被系统性降低进入下一轮的机会，需要比较流程与结果，而不是只问决策者是否自称有偏见。</div>\n            </td>",

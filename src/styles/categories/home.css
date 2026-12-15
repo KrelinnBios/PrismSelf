@@ -879,7 +879,6 @@
     }
 
     .card-arrow {
-      --card-arrow-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'><path d='M5 12h14m-6-6 6 6-6 6'/></svg>");
       margin-left: auto;
       width: 28px;
       height: 28px;
@@ -892,19 +891,6 @@
       color: var(--ink-soft);
       transition: background 0.2s ease, color 0.2s ease;
       flex-shrink: 0;
-    }
-
-    .card-arrow.diagonal {
-      --card-arrow-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'><path d='M6 18 18 6m-9 0h9v9'/></svg>");
-    }
-
-    .card-arrow::before {
-      content: "";
-      width: 14px;
-      height: 14px;
-      background-color: currentColor;
-      -webkit-mask: var(--card-arrow-icon) center / contain no-repeat;
-      mask: var(--card-arrow-icon) center / contain no-repeat;
     }
 
     @media (forced-colors: active) {

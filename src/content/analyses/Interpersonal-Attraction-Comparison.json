@@ -48,7 +48,7 @@
       "category": "body",
       "rowClass": "row-body",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"sexual\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">性吸引</span><span class=\"concept-en\">Sexual\n                  Attraction</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"sexual\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"sexual\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">性吸引</span><span class=\"concept-en\">Sexual\n                  Attraction</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"sexual\">解析</button>\n            </td>",
         "<td data-label=\"含义与边界\">对特定对象产生性意味的兴趣或接近愿望。它可伴随幻想、欲望或身体反应，但不等同于决定行动，也不保证想建立关系。</td>",
         "<td data-label=\"体验重点\">这个人对我有性意味的吸引力；与一般性欲、身体唤起分别理解。</td>",
         "<td data-label=\"研究依据与局限\">性取向共识报告区分吸引、行为与身份；Diamond 的经典模型讨论爱与欲望的区别，但不是八类吸引的验证。<a href=\"#ref-2\" aria-label=\"参考文献 2\">[2]</a><a href=\"#ref-3\" aria-label=\"参考文献 3\">[3]</a></td>",
@@ -63,7 +63,7 @@
       "category": "body",
       "rowClass": "row-body",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"aesthetic\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">审美吸引</span><span class=\"concept-en\">Aesthetic\n                  Attraction</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"aesthetic\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"aesthetic\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">审美吸引</span><span class=\"concept-en\">Aesthetic\n                  Attraction</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"aesthetic\">解析</button>\n            </td>",
         "<td data-label=\"含义与边界\">对某个人的外貌、仪态或整体美感产生欣赏与注意。社群用语多侧重外表，也有人将声音等感官美感包括在内；未必伴随触碰、恋爱或性愿望。</td>",
         "<td data-label=\"体验重点\">我欣赏对方呈现出的美感；欣赏本身就可以是完整体验。</td>",
         "<td data-label=\"研究依据与局限\">面孔吸引力研究讨论美感评价与初始浪漫兴趣的关联，不能直接验证或否定社群所说的独立审美体验。<a href=\"#ref-1\" aria-label=\"参考文献 1\">[1]</a><a href=\"#ref-5\" aria-label=\"参考文献 5\">[5]</a></td>",
@@ -78,7 +78,7 @@
       "category": "body",
       "rowClass": "row-body",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"sensual\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">感官吸引</span><span class=\"concept-en\">Sensual\n                  Attraction</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"sensual\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"sensual\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">感官吸引</span><span class=\"concept-en\">Sensual\n                  Attraction</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"sensual\">解析</button>\n            </td>",
         "<td data-label=\"含义与边界\">在本表采用的社群用法中，指想与特定对象发生非性的身体接近或触碰，如拥抱、牵手、依偎。英语 sensual 在其他语境中也可带有性意味。</td>",
         "<td data-label=\"体验重点\">我想与对方有某种身体接近；是否舒适、触碰如何被理解，需要本人说明。</td>",
         "<td data-label=\"研究依据与局限\">2024 年元分析发现触摸干预对部分身心健康指标有益，但研究的是干预效果，未证明一种独立吸引类型，更不能推广到不受欢迎的触碰。<a href=\"#ref-6\" aria-label=\"参考文献 6\">[6]</a></td>",
@@ -93,7 +93,7 @@
       "category": "emotion",
       "rowClass": "row-emotion",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"romantic\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">浪漫吸引</span><span class=\"concept-en\">Romantic\n                  Attraction</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"romantic\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"romantic\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">浪漫吸引</span><span class=\"concept-en\">Romantic\n                  Attraction</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"romantic\">解析</button>\n            </td>",
         "<td data-label=\"含义与边界\">对特定对象产生被本人理解为浪漫的好感，或希望有浪漫互动、建立恋爱关系。什么被理解为浪漫，受个人经验与文化影响。</td>",
         "<td data-label=\"体验重点\">我以浪漫的方式喜欢这个人；可能想约会，也可能因处境选择不建立关系。</td>",
         "<td data-label=\"研究依据与局限\">恋爱生物机制研究的样本及报告方式限制了结论的推广；2024 年无浪漫倾向者调查也呈现多样经验，不能预设人人都需要浪漫吸引。<a href=\"#ref-7\" aria-label=\"参考文献 7\">[7]</a><a href=\"#ref-8\" aria-label=\"参考文献 8\">[8]</a></td>",
@@ -108,7 +108,7 @@
       "category": "emotion",
       "rowClass": "row-emotion",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"emotional\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">情感吸引</span><span class=\"concept-en\">Emotional\n                  Attraction</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"emotional\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"emotional\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">情感吸引</span><span class=\"concept-en\">Emotional\n                  Attraction</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"emotional\">解析</button>\n            </td>",
         "<td data-label=\"含义与边界\">用于描述想了解对方的感受、分享内心体验并建立信任的愿望。它可以出现在友谊、伴侣或其他关系中，与其他吸引的边界并不固定。</td>",
         "<td data-label=\"体验重点\">我想与这个人在情感上靠近，希望被理解，也愿意理解对方。</td>",
         "<td data-label=\"研究依据与局限\">日记研究支持自我披露、感到被对方理解、感到被关心与亲密感之间的联系；它测量的是互动中的亲密，并未划定独立的“情感吸引”类别。<a href=\"#ref-9\" aria-label=\"参考文献 9\">[9]</a></td>",
@@ -123,7 +123,7 @@
       "category": "emotion",
       "rowClass": "row-emotion",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"platonic\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">柏拉图式吸引</span><span class=\"concept-en\">Platonic\n                  Attraction</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"platonic\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"platonic\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">柏拉图式吸引</span><span class=\"concept-en\">Platonic\n                  Attraction</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"platonic\">解析</button>\n            </td>",
         "<td data-label=\"含义与边界\">社群语境中常指想与特定对象成为朋友，或建立本人视为非浪漫的亲密关系。它可以包含陪伴、交心、照顾和重要承诺，不限于轻松相处。</td>",
         "<td data-label=\"体验重点\">我想与这个人建立或加深友谊；希望的亲密程度与相处方式因人而异。</td>",
         "<td data-label=\"研究依据与局限\">2023 年成人友谊综述显示，友谊质量和支持等与福祉相关；这不是“柏拉图式吸引”的诊断或独立机制证据。<a href=\"#ref-1\" aria-label=\"参考文献 1\">[1]</a><a href=\"#ref-10\" aria-label=\"参考文献 10\">[10]</a></td>",
@@ -138,7 +138,7 @@
       "category": "emotion",
       "rowClass": "row-emotion",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"alterous\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">它向吸引</span><span class=\"concept-en\">Alterous\n                  Attraction</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"alterous\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"alterous\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">它向吸引</span><span class=\"concept-en\">Alterous\n                  Attraction</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"alterous\">解析</button>\n            </td>",
         "<td data-label=\"含义与边界\">社群用语，指想与特定对象在情感上亲近，但这份愿望<strong>不一定被本人归为浪漫或柏拉图式</strong>。它常用来描述难以放进“恋爱／友谊”二分的感受。</td>",
         "<td data-label=\"体验重点\">我想和这个人很亲近，却说不清这算友情还是恋爱，也不想被迫二选一。</td>",
         "<td data-label=\"研究依据与局限\">术语来自无浪漫倾向社群的整理，尚无专门的实证研究；亲密过程研究与无性恋、无浪漫倾向者的质性研究，只说明亲密经验可以超出常见的关系脚本。<a href=\"#ref-1\" aria-label=\"参考文献 1\">[1]</a><a href=\"#ref-11\" aria-label=\"参考文献 11\">[11]</a></td>",
@@ -153,7 +153,7 @@
       "category": "cognitive",
       "rowClass": "row-cognitive",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"intellectual\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">智识吸引</span><span class=\"concept-en\">Intellectual\n                  Attraction</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"intellectual\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"intellectual\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">智识吸引</span><span class=\"concept-en\">Intellectual\n                  Attraction</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"intellectual\">解析</button>\n            </td>",
         "<td data-label=\"含义与边界\">描述被某人的思考方式、问题意识、见解或交流方式吸引，希望继续与其讨论。它可以是合作或友谊兴趣，也可与性或浪漫吸引并存。</td>",
         "<td data-label=\"体验重点\">与这个人交流让我好奇、获得启发，或愿意重新思考原有观点。</td>",
         "<td data-label=\"研究依据与局限\">SAM 的社群扩展中包含这一说法；相似性研究考察相似程度与吸引的关联，并未验证“智识吸引”是独立机制。相似也不是交流有吸引力的必要条件。<a href=\"#ref-1\" aria-label=\"参考文献 1\">[1]</a><a href=\"#ref-12\" aria-label=\"参考文献 12\">[12]</a></td>",
@@ -168,7 +168,7 @@
       "category": "cognitive",
       "rowClass": "row-cognitive",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"spiritual\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">精神吸引</span><span class=\"concept-en\">Spiritual\n                  Attraction</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"spiritual\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"spiritual\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">精神吸引</span><span class=\"concept-en\">Spiritual\n                  Attraction</span></div>\n              <button class=\"detail-btn\" data-detail-key=\"spiritual\">解析</button>\n            </td>",
         "<td data-label=\"含义与边界\">本表用来描述因生命信念、价值取向或对意义的理解而产生的亲近感。有人赋予它宗教或灵性含义，也有人只是指价值共鸣；用词需结合语境。</td>",
         "<td data-label=\"体验重点\">对方理解或重视的某些事，对我也很重要；希望继续了解这种共鸣。</td>",
         "<td data-label=\"研究依据与局限\">相似性研究区分实际相似与感觉相似；2026 年质性研究也呈现多种亲密经验。这些资料都不能验证灵魂契合或独立的“精神吸引”系统。<a href=\"#ref-11\" aria-label=\"参考文献 11\">[11]</a><a href=\"#ref-12\" aria-label=\"参考文献 12\">[12]</a></td>",

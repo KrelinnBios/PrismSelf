@@ -818,8 +818,19 @@ details.topic-card:not([open]) summary.topic-head {
 }
 
 .collapse-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
   font-size: 12px;
   opacity: 0.86;
+}
+
+.collapse-label::after {
+  transform: rotate(90deg);
+}
+
+.topic-card[open] .collapse-label::after {
+  transform: rotate(-90deg);
 }
 
 .topic-list {

@@ -55,11 +55,7 @@ const ui = getUiCopy(locale);
           </span>
           <strong>{ui.supportAfdian}</strong>
         </span>
-        <span class="resource-link-arrow support-method-arrow" aria-hidden="true">
-          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M4.5 11.5l7-7m-6 0h6v6"></path>
-          </svg>
-        </span>
+        <span class="resource-link-arrow diagonal" aria-hidden="true"></span>
       </a>
       <details class="support-method-detail" data-prism-support-qr>
         <summary class="resource-link support-method support-method--wechat">
@@ -73,11 +69,7 @@ const ui = getUiCopy(locale);
             </span>
             <strong>{ui.supportWeChat}</strong>
           </span>
-          <span class="resource-link-arrow support-method-arrow" aria-hidden="true">
-            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M6.25 4.5 9.75 8l-3.5 3.5"></path>
-            </svg>
-          </span>
+          <span class="resource-link-arrow" aria-hidden="true"></span>
         </summary>
         <div class="support-method-qr">
           <QrImage
@@ -182,17 +174,11 @@ const ui = getUiCopy(locale);
     transform: translateY(1px);
   }
 
-  .support-method-arrow svg {
-    display: block;
-    width: 16px;
-    height: 16px;
-  }
-
   .support-method-detail[open] > .support-method {
     border-color: rgba(var(--resource-link-rgb), 0.32);
   }
 
-  .support-method-detail[open] .support-method-arrow svg {
+  .support-method-detail[open] .resource-link-arrow::after {
     transform: rotate(90deg);
   }
 

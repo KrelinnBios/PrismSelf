@@ -48,7 +48,7 @@
       "category": "genuine",
       "rowClass": "row-group-evidence",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-key=\"analytic\" data-label=\"类型\" data-detail-key=\"analytic\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">分析型中立</span><span class=\"concept-en\">Analytical\n                  Neutrality</span></div><button class=\"detail-btn\" data-key=\"analytic\" data-detail-key=\"analytic\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-key=\"analytic\" data-label=\"类型\" data-detail-key=\"analytic\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">分析型中立</span><span class=\"concept-en\">Analytical\n                  Neutrality</span></div><button class=\"detail-btn\" data-key=\"analytic\" data-detail-key=\"analytic\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">一种编辑部归纳的观察角度：把已知事实、未知信息、因果解释与责任判断分开核查，并允许结论因证据强弱而不对称。它不是心理学已验证的“中立人格”，采用它也不等于已经客观。</td>",
         "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">证据整理</span><span class=\"tag\">延迟承诺</span><span class=\"tag\">可修正判断</span></div>\n            </td>",
         "<td data-label=\"典型话术 / 表现\">说明证据来源、缺口与替代解释；在证据不对称时不机械追求“五五开”。<div class=\"example-text\">例：分析劳资纠纷时分别记录合同、排班、申诉过程和实际影响，再讨论个人行为与组织规则的责任。</div>\n            </td>",
@@ -63,7 +63,7 @@
       "category": "genuine",
       "rowClass": "row-group-evidence",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-key=\"info\" data-label=\"类型\" data-detail-key=\"info\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">信息不足型中立</span><span class=\"concept-en\">Epistemic\n                  Suspension</span></div><button class=\"detail-btn\" data-key=\"info\" data-detail-key=\"info\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-key=\"info\" data-label=\"类型\" data-detail-key=\"info\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">信息不足型中立</span><span class=\"concept-en\">Epistemic\n                  Suspension</span></div><button class=\"detail-btn\" data-key=\"info\" data-detail-key=\"info\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">明确说明当前证据不足以支持可靠结论，暂缓评价，同时说明需要哪些信息、何时复核，以及在不确定期间采取什么安全措施。</td>",
         "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">认识论谨慎</span><span class=\"tag\">不确定性校准</span><span class=\"tag\">避免过早结论</span></div>\n            </td>",
         "<td data-label=\"典型话术 / 表现\">“目前的信息还不足以得出结论”“我需要核对来源和时间线”。<div class=\"example-text\">例：突发事件尚在核实期，不转发未经证实的指控，同时说明会关注哪些官方记录或独立证据。</div>\n            </td>",
@@ -78,7 +78,7 @@
       "category": "genuine",
       "rowClass": "row-group-context",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-key=\"selfprotect\" data-label=\"类型\" data-detail-key=\"selfprotect\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">自我保护型中立</span><span class=\"concept-en\">Protective\n                  Silence</span></div><button class=\"detail-btn\" data-key=\"selfprotect\" data-detail-key=\"selfprotect\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-key=\"selfprotect\" data-label=\"类型\" data-detail-key=\"selfprotect\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">自我保护型中立</span><span class=\"concept-en\">Protective\n                  Silence</span></div><button class=\"detail-btn\" data-key=\"selfprotect\" data-detail-key=\"selfprotect\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">行动者因可预见的报复、隐私暴露、职业或关系成本而限制公开表达。沉默可以是风险管理，不足以证明认同、反对或缺乏判断。</td>",
         "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">安全风险</span><span class=\"tag\">报复预期</span><span class=\"tag\">权力不对称</span></div>\n            </td>",
         "<td data-label=\"典型话术 / 表现\">公开沉默、缩小受众或说“我不方便说”。<div class=\"example-text\">例：员工担心影响排班或续约，只通过保密渠道反映问题，不能据此判断其是否支持现状。</div>\n            </td>",
@@ -93,7 +93,7 @@
       "category": "ambiguous",
       "rowClass": "row-group-context",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-key=\"procedural\" data-label=\"类型\" data-detail-key=\"procedural\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">程序型中立</span><span class=\"concept-en\">Procedural\n                  Neutrality</span></div><button class=\"detail-btn\" data-key=\"procedural\" data-detail-key=\"procedural\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-key=\"procedural\" data-label=\"类型\" data-detail-key=\"procedural\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">程序型中立</span><span class=\"concept-en\">Procedural\n                  Neutrality</span></div><button class=\"detail-btn\" data-key=\"procedural\" data-detail-key=\"procedural\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">把公开、可预测、一致、可申诉的程序作为公平的重要条件，但不把程序合规自动等同于结果公正。</td>",
         "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">可预测性</span><span class=\"tag\">一致适用</span><span class=\"tag\">申诉救济</span></div>\n            </td>",
         "<td data-label=\"典型话术 / 表现\">“按同一程序处理”“如果有异议可以申诉”。<div class=\"example-text\">例：平台按统一规则处理投诉，但需要继续检查谁能取得证据、谁能有效申诉，以及规则是否造成系统性障碍。</div>\n            </td>",
@@ -108,7 +108,7 @@
       "category": "ambiguous",
       "rowClass": "row-group-contingent",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-key=\"avoidance\" data-label=\"类型\" data-detail-key=\"avoidance\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">回避型中立</span><span class=\"concept-en\">Conflict\n                  Avoidance</span></div><button class=\"detail-btn\" data-key=\"avoidance\" data-detail-key=\"avoidance\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-key=\"avoidance\" data-label=\"类型\" data-detail-key=\"avoidance\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">回避型中立</span><span class=\"concept-en\">Conflict\n                  Avoidance</span></div><button class=\"detail-btn\" data-key=\"avoidance\" data-detail-key=\"avoidance\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">通过暂不回应、退出、延后或转移议题来减少冲突卷入。它描述的是应对行为，不是“回避型人格”，其效果取决于风险、时限和后续是否返回处理。<a href=\"#ref-11\" aria-label=\"参考文献 11\">[11]</a></td>",
         "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">短期降压</span><span class=\"tag\">风险评估</span><span class=\"tag\">资源有限</span></div>\n            </td>",
         "<td data-label=\"典型话术 / 表现\">“我们改天再谈”“我现在不参与这场争论”。<div class=\"example-text\">例：争执升高时先暂停，并约定在安全且可执行的时间恢复讨论，而不是以暂停永久搁置问题。</div>\n            </td>",
@@ -123,7 +123,7 @@
       "category": "ambiguous",
       "rowClass": "row-group-contingent",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-key=\"civility\" data-label=\"类型\" data-detail-key=\"civility\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">礼仪型中立</span><span class=\"concept-en\">Civility\n                  Neutrality</span></div><button class=\"detail-btn\" data-key=\"civility\" data-detail-key=\"civility\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-key=\"civility\" data-label=\"类型\" data-detail-key=\"civility\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">礼仪型中立</span><span class=\"concept-en\">Civility\n                  Neutrality</span></div><button class=\"detail-btn\" data-key=\"civility\" data-detail-key=\"civility\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">在争议中强调礼貌、轮次、非威胁表达或场合规范。若这些规范替代了对事实的回应，或只约束权力较弱的一方，才构成需要警惕的语气规训。</td>",
         "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">交流安全</span><span class=\"tag\">规范协调</span><span class=\"tag\">地位信号</span></div>\n            </td>",
         "<td data-label=\"典型话术 / 表现\">“请不要威胁或人身攻击”“能否回到具体问题”。<div class=\"example-text\">例：主持人同时要求所有参与者不打断，并继续记录弱势方提出的事实与伤害证据，而不是只要求其语气平静。</div>\n            </td>",
@@ -138,7 +138,7 @@
       "category": "ambiguous",
       "rowClass": "row-group-contingent",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-key=\"interest\" data-label=\"类型\" data-detail-key=\"interest\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">利益型中立</span><span class=\"concept-en\">Strategic\n                  Neutrality</span></div><button class=\"detail-btn\" data-key=\"interest\" data-detail-key=\"interest\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-key=\"interest\" data-label=\"类型\" data-detail-key=\"interest\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">利益型中立</span><span class=\"concept-en\">Strategic\n                  Neutrality</span></div><button class=\"detail-btn\" data-key=\"interest\" data-detail-key=\"interest\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">一种立场管理方式：把公开表态或不表态与安全、关系、资源、商业或组织目标相联系。战略性只能描述可能的约束，不能凭结果反推动机。</td>",
         "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">利益披露</span><span class=\"tag\">关系维护</span><span class=\"tag\">风险管理</span></div>\n            </td>",
         "<td data-label=\"典型话术 / 表现\">“需要综合各方风险”“作为机构我们暂不表态”。<div class=\"example-text\">例：机构面对合作方争议暂缓公开判断，同时披露资助、合同和权限关系，并说明会依据什么标准复核。</div>\n            </td>",
@@ -153,7 +153,7 @@
       "category": "ambiguous",
       "rowClass": "row-group-structural-risk",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-key=\"order\" data-label=\"类型\" data-detail-key=\"order\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">维护秩序型中立</span><span class=\"concept-en\">Order-Preserving Neutrality</span></div><button class=\"detail-btn\" data-key=\"order\" data-detail-key=\"order\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-key=\"order\" data-label=\"类型\" data-detail-key=\"order\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">维护秩序型中立</span><span class=\"concept-en\">Order-Preserving Neutrality</span></div><button class=\"detail-btn\" data-key=\"order\" data-detail-key=\"order\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">把连续运行、可控性或即时降级作为优先目标，倾向先压低公开冲突，再决定是否处理造成冲突的分配或权利问题。稳定优先本身不等于必然不公。</td>",
         "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">连续性责任</span><span class=\"tag\">不确定性规避</span><span class=\"tag\">降级冲突</span></div>\n            </td>",
         "<td data-label=\"典型话术 / 表现\">“先恢复秩序”“不要影响大局”。<div class=\"example-text\">例：学校先分开冲突双方以确保安全，同时保留调查、申诉和保护受影响者的程序，而不是以“平息”为结案。</div>\n            </td>",
@@ -168,7 +168,7 @@
       "category": "ambiguous",
       "rowClass": "row-group-structural-risk",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-key=\"deflect\" data-label=\"类型\" data-detail-key=\"deflect\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">责任转移型中立</span><span class=\"concept-en\">Structural\n                  Deflection</span></div><button class=\"detail-btn\" data-key=\"deflect\" data-detail-key=\"deflect\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-key=\"deflect\" data-label=\"类型\" data-detail-key=\"deflect\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">责任转移型中立</span><span class=\"concept-en\">Structural\n                  Deflection</span></div><button class=\"detail-btn\" data-key=\"deflect\" data-detail-key=\"deflect\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">用结构、制度或命令链解释行为时，跳过对具体行动者、组织和决策程序的责任核查。结构解释与责任判断可以同时成立。</td>",
         "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">结构归因</span><span class=\"tag\">责任分散</span><span class=\"tag\">问责回避</span></div>\n            </td>",
         "<td data-label=\"典型话术 / 表现\">“这不是个人能决定的”“大家都只是执行制度”。<div class=\"example-text\">例：指出组织指标造成压力，同时继续核查谁有权限、谁知道风险、谁批准了具体行动，以及谁能补救。</div>\n            </td>",
@@ -183,7 +183,7 @@
       "category": "ambiguous",
       "rowClass": "row-group-structural-risk",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-key=\"spectator\" data-label=\"类型\" data-detail-key=\"spectator\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">娱乐化旁观型中立</span><span class=\"concept-en\">Spectator\n                  Neutrality</span></div><button class=\"detail-btn\" data-key=\"spectator\" data-detail-key=\"spectator\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-key=\"spectator\" data-label=\"类型\" data-detail-key=\"spectator\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">娱乐化旁观型中立</span><span class=\"concept-en\">Spectator\n                  Neutrality</span></div><button class=\"detail-btn\" data-key=\"spectator\" data-detail-key=\"spectator\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">以围观、评论或传播冲突获得信息、情绪或社交收益，同时把自己的注意力、转发和放大效果描述成“没有参与”。观察、取证、求助和娱乐化扩散不是同一种行为。</td>",
         "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">注意力收益</span><span class=\"tag\">传播放大</span><span class=\"tag\">责任稀释</span></div>\n            </td>",
         "<td data-label=\"典型话术 / 表现\">“我只是围观”“转发不代表立场”。<div class=\"example-text\">例：对网络暴力持续转发未核实的个人信息，虽然不表态支持哪一方，却增加了曝光和骚扰风险。</div>\n            </td>",
@@ -198,7 +198,7 @@
       "category": "distorting",
       "rowClass": "row-group-epistemic-risk",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-key=\"absolute\" data-label=\"类型\" data-detail-key=\"absolute\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">形式对称型中立</span><span class=\"concept-en\">False\n                  Balance</span></div><button class=\"detail-btn\" data-key=\"absolute\" data-detail-key=\"absolute\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-key=\"absolute\" data-label=\"类型\" data-detail-key=\"absolute\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">形式对称型中立</span><span class=\"concept-en\">False\n                  Balance</span></div><button class=\"detail-btn\" data-key=\"absolute\" data-detail-key=\"absolute\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">在证据、责任、资源或伤害并不对称时，仍给双方相同的可信度、篇幅或道德权重。形式对称不等于公平，也不等于双方的叙述都不应被听取。</td>",
         "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">表面平衡</span><span class=\"tag\">证据权重失配</span><span class=\"tag\">责任差异抹平</span></div>\n            </td>",
         "<td data-label=\"典型话术 / 表现\">“双方都有问题”“两边各打五十大板”。<div class=\"example-text\">例：把长期霸凌、受害者的自卫反应和旁观者的责任放在同一层级评价，而不比较先后、权限、伤害与替代选项。</div>\n            </td>",
@@ -213,7 +213,7 @@
       "category": "distorting",
       "rowClass": "row-group-epistemic-risk",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-key=\"cynical\" data-label=\"类型\" data-detail-key=\"cynical\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">犬儒型中立</span><span class=\"concept-en\">Cynical\n                  Neutrality</span></div><button class=\"detail-btn\" data-key=\"cynical\" data-detail-key=\"cynical\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-key=\"cynical\" data-label=\"类型\" data-detail-key=\"cynical\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">犬儒型中立</span><span class=\"concept-en\">Cynical\n                  Neutrality</span></div><button class=\"detail-btn\" data-key=\"cynical\" data-detail-key=\"cynical\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">以“所有人都一样”或“谁都不可信”作为概括性结论，减少对主体、政策、证据和后果的比较。强烈不信任也可能有现实依据，不能一概视为认知缺陷。</td>",
         "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">普遍化不信任</span><span class=\"tag\">判断耗竭</span><span class=\"tag\">保护性疏离</span></div>\n            </td>",
         "<td data-label=\"典型话术 / 表现\">“天下乌鸦一般黑”“认真你就输了”。<div class=\"example-text\">例：不信任所有候选人，但仍可比较具体政策、可问责性和实际影响，而不是因此放弃所有区分。</div>\n            </td>",
@@ -228,7 +228,7 @@
       "category": "distorting",
       "rowClass": "row-group-epistemic-risk",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-key=\"technocrat\" data-label=\"类型\" data-detail-key=\"technocrat\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">技术官僚型中立</span><span class=\"concept-en\">Technocratic\n                  Neutrality</span></div><button class=\"detail-btn\" data-key=\"technocrat\" data-detail-key=\"technocrat\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-key=\"technocrat\" data-label=\"类型\" data-detail-key=\"technocrat\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">技术官僚型中立</span><span class=\"concept-en\">Technocratic\n                  Neutrality</span></div><button class=\"detail-btn\" data-key=\"technocrat\" data-detail-key=\"technocrat\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">把目标、指标、数据、模型或自动化输出呈现为不含价值选择的“纯技术结论”，从而减少对设计、部署和问责的讨论。使用技术本身不等于技术官僚型中立。</td>",
         "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">指标选择</span><span class=\"tag\">自动化权威</span><span class=\"tag\">责任外包</span></div>\n            </td>",
         "<td data-label=\"典型话术 / 表现\">“算法是客观的”“系统自动判断”。<div class=\"example-text\">例：平台用推荐系统排序内容，却不说明目标、训练数据、误差、人工干预和申诉路径，随后把结果完全归因于算法。</div>\n            </td>",
@@ -243,7 +243,7 @@
       "category": "distorting",
       "rowClass": "row-group-power-obscuring-risk",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-key=\"pseudo\" data-label=\"类型\" data-detail-key=\"pseudo\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">抽象超越型中立</span><span class=\"concept-en\">Pseudo-Transcendence</span></div><button class=\"detail-btn\" data-key=\"pseudo\" data-detail-key=\"pseudo\">解析\n                →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-key=\"pseudo\" data-label=\"类型\" data-detail-key=\"pseudo\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">抽象超越型中立</span><span class=\"concept-en\">Pseudo-Transcendence</span></div><button class=\"detail-btn\" data-key=\"pseudo\" data-detail-key=\"pseudo\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">以“超越二元对立”或“站在更高维度”为表达，但不说明被超越的具体区分、替代框架和可检验后果。指出二分不足本身可能有价值，问题在于抽象姿态取代论证。</td>",
         "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">框架转换</span><span class=\"tag\">抽象化</span><span class=\"tag\">责任悬置</span></div>\n            </td>",
         "<td data-label=\"典型话术 / 表现\">“真正高级的人不站队”“这个问题不能用二元框架看”。<div class=\"example-text\">例：指出分类有遗漏，同时说明新框架如何判断事实、责任、救济和证据，而不是停留在“高维视角”。</div>\n            </td>",
@@ -258,7 +258,7 @@
       "category": "distorting",
       "rowClass": "row-group-power-obscuring-risk",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-key=\"nihil\" data-label=\"类型\" data-detail-key=\"nihil\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">无意义感型中立</span><span class=\"concept-en\">Nihilistic\n                  Neutrality</span></div><button class=\"detail-btn\" data-key=\"nihil\" data-detail-key=\"nihil\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-key=\"nihil\" data-label=\"类型\" data-detail-key=\"nihil\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">无意义感型中立</span><span class=\"concept-en\">Nihilistic\n                  Neutrality</span></div><button class=\"detail-btn\" data-key=\"nihil\" data-detail-key=\"nihil\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">用“没有意义”“改变不了”或“不值得参与”等表述说明暂时或持续退出某项讨论或行动。这里描述的是表达与参与方式，而不是哲学虚无主义的必然后果；实际原因可能包括现实风险、耗竭或对渠道失望。</td>",
         "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">低效能感</span><span class=\"tag\">资源耗竭</span><span class=\"tag\">渠道失望</span></div>\n            </td>",
         "<td data-label=\"典型话术 / 表现\">“随便吧”“有什么意义呢”“改变不了”。<div class=\"example-text\">例：长期投诉无回应后停止公开参与，但仍可能愿意讨论一个安全、具体且有反馈的行动。</div>\n            </td>",
@@ -273,7 +273,7 @@
       "category": "distorting",
       "rowClass": "row-group-power-obscuring-risk",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-key=\"conformity\" data-label=\"类型\" data-detail-key=\"conformity\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">默认现状型中立</span><span class=\"concept-en\">Default\n                  Conformity</span></div><button class=\"detail-btn\" data-key=\"conformity\" data-detail-key=\"conformity\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-key=\"conformity\" data-label=\"类型\" data-detail-key=\"conformity\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">默认现状型中立</span><span class=\"concept-en\">Default\n                  Conformity</span></div><button class=\"detail-btn\" data-key=\"conformity\" data-detail-key=\"conformity\">解析</button>\n            </td>",
         "<td data-label=\"操作性定义\">把既有规则、分配或组织惯例当作默认起点，未主动检查其来源、替代方案和分配后果。默认行为不等于主动认同，还需结合权限、风险和角色责任作出判断。</td>",
         "<td data-label=\"可能涉及的理由\">\n              <div class=\"tag-list\"><span class=\"tag\">习惯与协调</span><span class=\"tag\">权威线索</span><span class=\"tag\">现状偏好</span></div>\n            </td>",
         "<td data-label=\"典型话术 / 表现\">“一直都是这样”“按惯例就好”。<div class=\"example-text\">例：团队沿用看似中性的排班规则，却不检查它是否持续排除某些人，也不说明谁有权限修改。</div>\n            </td>",

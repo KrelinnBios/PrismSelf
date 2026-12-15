@@ -57,7 +57,7 @@
       "category": "identity",
       "rowClass": "row-lv1",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"heterosexuality\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">异性恋</span><span class=\"concept-en\">Heterosexuality</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"heterosexuality\">解析 →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"heterosexuality\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">异性恋</span><span class=\"concept-en\">Heterosexuality</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"heterosexuality\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">通常指主要对与自己不同性别的人产生性或浪漫吸引，也可指相应的身份标签。性取向研究常分别测量吸引、行为与身份，三者不必完全一致。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">性取向不能由生育意愿或当前伴侣推定。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">吸引模式</span><span class=\"tag\">自我称谓</span><span class=\"tag\">多维测量</span></div>\n                        </td>",
@@ -73,7 +73,7 @@
       "category": "identity",
       "rowClass": "row-lv1",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"homosexuality\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">同性恋</span><span class=\"concept-en\">Homosexuality</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"homosexuality\">解析\n                                →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"homosexuality\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">同性恋</span><span class=\"concept-en\">Homosexuality</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"homosexuality\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">通常指主要对与自己相同性别的人产生性或浪漫吸引，也可指同性恋、女同性恋、男同性恋等身份。同性恋本身不是精神疾病。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">同性吸引、同性性行为和同性恋身份需分别了解。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">同性吸引</span><span class=\"tag\">自我认同</span><span class=\"tag\">社会情境</span></div>\n                        </td>",
@@ -89,7 +89,7 @@
       "category": "identity",
       "rowClass": "row-lv1",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"bisexuality\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">双性恋</span><span class=\"concept-en\">Bisexuality</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"bisexuality\">解析\n                                →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"bisexuality\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">双性恋</span><span class=\"concept-en\">Bisexuality</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"bisexuality\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">通常指能够对不止一个性别产生性或浪漫吸引，或使用相应身份标签。吸引不要求同时、等量或以相同方式出现，也不预设只有两种性别。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">双性恋不要求吸引随时间变化，也不规定伴侣数量。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">多性别吸引</span><span class=\"tag\">可有偏好</span><span class=\"tag\">身份自主</span></div>\n                        </td>",
@@ -105,7 +105,7 @@
       "category": "identity",
       "rowClass": "row-lv1",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"pansexuality\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">泛性恋</span><span class=\"concept-en\">Pansexuality</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"pansexuality\">解析\n                                →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"pansexuality\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">泛性恋</span><span class=\"concept-en\">Pansexuality</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"pansexuality\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">通常指吸引对象的性别范围不受限制，或认为性别不是决定自己是否受吸引的主要条件。不同使用者对这个标签的解释可能有所不同。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">泛性恋与双性恋可有重叠，不存在谁更包容的等级。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">不限性别</span><span class=\"tag\">标签重叠</span><span class=\"tag\">个人解释</span></div>\n                        </td>",
@@ -121,7 +121,7 @@
       "category": "identity",
       "rowClass": "row-lv1",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"asexuality\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">无性恋</span><span class=\"concept-en\">Asexuality</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"asexuality\">解析\n                                →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"asexuality\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">无性恋</span><span class=\"concept-en\">Asexuality</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"asexuality\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">无性恋通常指很少或不体验对他人的性吸引，也是一种自我认同。更广的无性恋谱系包含灰性恋、半性恋等经验；性欲、唤起、行为与浪漫吸引需要分别理解。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">没有性吸引不等于没有性欲，也不等于排斥性活动。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">少或无性吸引</span><span class=\"tag\">谱系经验</span><span class=\"tag\">非病理化</span></div>\n                        </td>",
@@ -137,7 +137,7 @@
       "category": "identity",
       "rowClass": "row-lv1",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"gender_identity\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性别认同</span><span class=\"concept-en\">Gender Identity</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"gender_identity\">解析 →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"gender_identity\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性别认同</span><span class=\"concept-en\">Gender Identity</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"gender_identity\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">个体对自身性别的内在理解与称谓，可能与出生时被指派的性别一致或不一致，也可能位于二元性别之外。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">性别认同回答“我如何认识自己的性别”，不回答“我被谁吸引”。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">内在感知</span><span class=\"tag\">顺性别/跨性别</span><span class=\"tag\">非二元</span></div>\n                        </td>",
@@ -153,7 +153,7 @@
       "category": "development",
       "rowClass": "row-lv2",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"sexual_awakening\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性启蒙</span><span class=\"concept-en\">Sexual Awakening</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_awakening\">解析 →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"sexual_awakening\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性启蒙</span><span class=\"concept-en\">Sexual Awakening</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_awakening\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">日常中文常指逐步认识身体、边界、关系与性的过程。英语 sexual awakening 更常侧重开始意识到性感受；两者并非严格对译，也不是统一的临床发展阶段。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">学到性知识与开始体验性吸引，是不同的事。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">认知开启</span><span class=\"tag\">身体觉察</span><span class=\"tag\">信息接收</span></div>\n                        </td>",
@@ -169,7 +169,7 @@
       "category": "development",
       "rowClass": "row-lv2",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"sexual_exploration\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性探索</span><span class=\"concept-en\">Sexual Exploration</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_exploration\">解析 →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"sexual_exploration\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性探索</span><span class=\"concept-en\">Sexual Exploration</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_exploration\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">通过思考、阅读、交流或自愿的经验了解自己的感受、偏好与边界。它可以只发生在认知层面，不要求参与性行为，也不是确认身份的必经程序。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">不尝试、暂缓或改变主意，也可以是了解自己的结果。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">自我理解</span><span class=\"tag\">自愿选择</span><span class=\"tag\">边界意识</span></div>\n                        </td>",
@@ -185,7 +185,7 @@
       "category": "development",
       "rowClass": "row-lv2",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"sexual_maturity\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性成熟</span><span class=\"concept-en\">Sexual Maturity</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_maturity\">解析 →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"sexual_maturity\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性成熟</span><span class=\"concept-en\">Sexual Maturity</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_maturity\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">这个词有不同含义：生物学上常指生殖发育；日常讨论也用来描述理解需要、沟通边界和处理风险的能力。两种含义需要分开，不能用生理发育推定心理或法律上的准备程度。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">身体发育、关系能力和法律上的同意条件不能互相替代。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">含义须区分</span><span class=\"tag\">关系能力</span><span class=\"tag\">界限尊重</span></div>\n                        </td>",
@@ -201,7 +201,7 @@
       "category": "development",
       "rowClass": "row-lv2",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"sexual_fluidity\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性取向流动性</span><span class=\"concept-en\">Sexual Fluidity</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_fluidity\">解析 →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"sexual_fluidity\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性取向流动性</span><span class=\"concept-en\">Sexual Fluidity</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_fluidity\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">指一个人的性吸引或身份标签随时间或情境发生变化的现象。<strong>它描述的是一部分人的经历</strong>：并不意味着每个人的取向都会改变，也不意味着可以靠外力改变。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">取向可能变化，与取向可以被“扭转”是两回事。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">时间变化</span><span class=\"tag\">情境敏感</span><span class=\"tag\">个体差异</span></div>\n                        </td>",
@@ -217,7 +217,7 @@
       "category": "response",
       "rowClass": "row-lv3",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"sexual_desire\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性欲望</span><span class=\"concept-en\">Sexual Desire</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_desire\">解析\n                                →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"sexual_desire\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性欲望</span><span class=\"concept-en\">Sexual Desire</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_desire\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">对性活动、性刺激或性满足产生兴趣与动机的体验，可能自发出现，也可能在安全、亲密或刺激之后响应性出现。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">欲望可以指向某个人，也可以没有特定对象。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">多因素影响</span><span class=\"tag\">可能波动</span><span class=\"tag\">自发或响应性</span></div>\n                        </td>",
@@ -233,7 +233,7 @@
       "category": "response",
       "rowClass": "row-lv3",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"sexual_attraction\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性吸引</span><span class=\"concept-en\">Sexual Attraction</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_attraction\">解析 →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"sexual_attraction\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性吸引</span><span class=\"concept-en\">Sexual Attraction</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_attraction\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">对特定对象产生性意味的吸引体验；不一定伴随接触愿望、性欲、幻想或明显身体反应，也不等于行动、同意或关系承诺。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">觉得好看、想恋爱与产生性吸引，可以重合，也可以不同。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">对象指向</span><span class=\"tag\">个体差异</span><span class=\"tag\">可与唤起分离</span></div>\n                        </td>",
@@ -249,7 +249,7 @@
       "category": "response",
       "rowClass": "row-lv3",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"sexual_fantasy\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性幻想</span><span class=\"concept-en\">Sexual Fantasy</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_fantasy\">解析 →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"sexual_fantasy\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性幻想</span><span class=\"concept-en\">Sexual Fantasy</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_fantasy\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">带有性意味的想象、意象或情节，可以主动构想，也可以自发出现。幻想内容、享受程度、现实愿望与实际行为不是同一件事。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">幻想不是现实行动的承诺；令人不安的侵入性念头也不能直接当作欲望。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">心理内容</span><span class=\"tag\">主观意义</span><span class=\"tag\">不等于意图</span></div>\n                        </td>",
@@ -265,7 +265,7 @@
       "category": "response",
       "rowClass": "row-lv3",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"sexual_arousal\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性唤起</span><span class=\"concept-en\">Sexual Arousal</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_arousal\">解析 →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"sexual_arousal\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性唤起</span><span class=\"concept-en\">Sexual Arousal</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_arousal\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">性相关的主观兴奋与身体反应，二者可能一致也可能不一致；身体反应不代表欲望或同意。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">勃起、润滑或高潮，都不能替代本人表达同意。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">主观兴奋</span><span class=\"tag\">身体反应</span><span class=\"tag\">情境影响</span></div>\n                        </td>",
@@ -281,7 +281,7 @@
       "category": "response",
       "rowClass": "row-lv3",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"sexual_impulse\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性冲动</span><span class=\"concept-en\">Sexual Impulse</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_impulse\">解析 →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"sexual_impulse\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性冲动</span><span class=\"concept-en\">Sexual Impulse</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_impulse\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">突然出现、带有较强行动倾向的性相关念头或愿望；体验冲动并不等于失去控制，也不构成行动许可。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">想立即行动，不等于无法控制，更不免除行为责任。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">行动倾向</span><span class=\"tag\">仍可选择</span><span class=\"tag\">情境相关</span></div>\n                        </td>",
@@ -297,7 +297,7 @@
       "category": "response",
       "rowClass": "row-lv3",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"sexual_behavior\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性行为</span><span class=\"concept-en\">Sexual Behavior</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_behavior\">解析 →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"sexual_behavior\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性行为</span><span class=\"concept-en\">Sexual Behavior</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_behavior\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">具有性意义的活动，可独自或与他人进行，也不必包含身体接触、插入、高潮或情感联结。具体研究对行为的纳入范围可能不同。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">一次同意只适用于当时约定的活动，随时可以撤回。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">行为范围</span><span class=\"tag\">具体同意</span><span class=\"tag\">健康情境</span></div>\n                        </td>",
@@ -313,7 +313,7 @@
       "category": "response",
       "rowClass": "row-lv3",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"orgasm\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性高潮</span><span class=\"concept-en\">Orgasm</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"orgasm\">解析\n                                →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"orgasm\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性高潮</span><span class=\"concept-en\">Orgasm</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"orgasm\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">通常指短暂的性反应高峰，可伴随强烈感觉、肌肉节律性收缩及自主神经变化。主观感受和身体表现有差异，也不一定都令人愉悦。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">高潮、射精、愉悦和满意度彼此相关，但不能画等号。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">反应高峰</span><span class=\"tag\">身心变化</span><span class=\"tag\">体验差异</span></div>\n                        </td>",
@@ -329,7 +329,7 @@
       "category": "response",
       "rowClass": "row-lv3",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"refractory_period\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">不应期</span><span class=\"concept-en\">Refractory Period</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"refractory_period\">解析 →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"refractory_period\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">不应期</span><span class=\"concept-en\">Refractory Period</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"refractory_period\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">射精或高潮后，性兴趣、再次唤起或再次高潮的能力暂时降低的时期。相关研究尤其关注射精后不应期；这些能力的恢复并不一定同步。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">没有人人适用的时长，也不能仅凭性别预设反应。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">反应暂降</span><span class=\"tag\">个体差异</span><span class=\"tag\">机制未明</span></div>\n                        </td>",
@@ -345,7 +345,7 @@
       "category": "regulation",
       "rowClass": "row-lv4",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"masturbation\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">自慰</span><span class=\"concept-en\">Masturbation</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"masturbation\">解析\n                                →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"masturbation\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">自慰</span><span class=\"concept-en\">Masturbation</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"masturbation\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">为获得性相关感觉或愉悦而进行的自我刺激，可以独自进行，也可以在与他人的自愿互动中进行；不要求以高潮为目标。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">自慰与不自慰都可以是个人选择，没有统一的健康频率。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">自我刺激</span><span class=\"tag\">自主选择</span><span class=\"tag\">身体探索</span></div>\n                        </td>",
@@ -361,7 +361,7 @@
       "category": "regulation",
       "rowClass": "row-lv4",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"sexual_consent\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性同意</span><span class=\"concept-en\">Sexual Consent</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_consent\">解析 →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"sexual_consent\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性同意</span><span class=\"concept-en\">Sexual Consent</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_consent\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">指每一方在知情、自愿且有能力作决定的前提下，对具体性活动表示同意。它针对当下的具体活动，<strong>可以随时撤回</strong>；沉默、没有反抗、关系身份或过去的同意都不能代替。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">不拒绝不等于同意，同意一项也不等于同意全部。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">知情自愿</span><span class=\"tag\">具体活动</span><span class=\"tag\">可以撤回</span></div>\n                        </td>",
@@ -377,7 +377,7 @@
       "category": "regulation",
       "rowClass": "row-lv4",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"sexual_communication\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性沟通</span><span class=\"concept-en\">Sexual Communication</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_communication\">解析 →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"sexual_communication\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性沟通</span><span class=\"concept-en\">Sexual Communication</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_communication\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">与伴侣就性需求、界限与偏好进行的交流，包括表达欲望、协商界限和反馈体验等方面。它常与关系满意度相关，但没有一种适用于所有人的“正确”沟通方式。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">能否安全表达拒绝，比谈了多少次更重要。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">需求表达</span><span class=\"tag\">界限协商</span><span class=\"tag\">反馈机制</span></div>\n                        </td>",
@@ -393,7 +393,7 @@
       "category": "regulation",
       "rowClass": "row-lv4",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"sexual_preference\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性偏好</span><span class=\"concept-en\">Sexual Preference</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_preference\">解析 →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"sexual_preference\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性偏好</span><span class=\"concept-en\">Sexual Preference</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_preference\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">这里指对某些互动方式、情境、角色或刺激的兴趣倾向。它与性取向的含义不同；有某种兴趣，也不等于一定想在现实中实践。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">少见不等于患病；同意也不意味着任何活动都没有风险。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">个体差异</span><span class=\"tag\">多样性</span><span class=\"tag\">非评判</span></div>\n                        </td>",
@@ -409,7 +409,7 @@
       "category": "regulation",
       "rowClass": "row-lv4",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"sexual_intimacy\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性亲密</span><span class=\"concept-en\">Sexual Intimacy</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_intimacy\">解析 →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"sexual_intimacy\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性亲密</span><span class=\"concept-en\">Sexual Intimacy</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_intimacy\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">在带有性意味的互动中体验到信任、被理解或连接感，有时也包括愿意表达脆弱的感受；并非每次性行为都会产生，也不是所有关系都需要。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">性活动不必带来亲密，亲密也可以完全不涉及性。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">被理解感</span><span class=\"tag\">信任与自主</span><span class=\"tag\">关系情境</span></div>\n                        </td>",
@@ -425,7 +425,7 @@
       "category": "regulation",
       "rowClass": "row-lv4",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"sexual_satisfaction\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性满足</span><span class=\"concept-en\">Sexual Satisfaction</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_satisfaction\">解析 →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"sexual_satisfaction\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性满足</span><span class=\"concept-en\">Sexual Satisfaction</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_satisfaction\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">这里主要指性满意度：一个人对自身性生活或性相关体验的主观评价，可以针对一次经历，也可以针对较长时期，不只指性活动结束后的放松。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">满意度需由本人评价，不能用次数或伴侣评价代替。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">主观评价</span><span class=\"tag\">需要与期待</span><span class=\"tag\">时间范围</span></div>\n                        </td>",
@@ -441,7 +441,7 @@
       "category": "distress",
       "rowClass": "row-lv5",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"low_desire\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性欲低下</span><span class=\"concept-en\">Low\n                                    Sexual Desire</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"low_desire\">解析\n                                →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"low_desire\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性欲低下</span><span class=\"concept-en\">Low\n                                    Sexual Desire</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"low_desire\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">指性兴趣或动机较低，或较本人以往有所下降，本身不等于障碍。临床诊断还需考虑持续性、本人困扰、情境及身体、药物等因素。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">比伴侣欲望低，不等于自己的欲望出了问题。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">个体差异</span><span class=\"tag\">多因素</span><span class=\"tag\">需结合困扰</span></div>\n                        </td>",
@@ -457,7 +457,7 @@
       "category": "distress",
       "rowClass": "row-lv5",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"sexual_aversion\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性厌恶</span><span class=\"concept-en\">Sexual Aversion</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_aversion\">解析 →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"sexual_aversion\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性厌恶</span><span class=\"concept-en\">Sexual Aversion</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_aversion\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">对某些或较广泛的性相关情境感到排斥、厌恶或不适的描述性用语；其范围与强度因人而异。这里不把它用作独立诊断。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">厌恶不证明有创伤，也不能用来判定是否无性恋。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">主观排斥</span><span class=\"tag\">范围不同</span><span class=\"tag\">原因多样</span></div>\n                        </td>",
@@ -473,7 +473,7 @@
       "category": "distress",
       "rowClass": "row-lv5",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"sexual_addiction\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">强迫性性行为障碍</span><span class=\"concept-en\">Compulsive Sexual Behavior Disorder</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_addiction\">解析 →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"sexual_addiction\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">强迫性性行为障碍</span><span class=\"concept-en\">Compulsive Sexual Behavior Disorder</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_addiction\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">ICD-11 的冲动控制障碍（CSBD）：持续难以控制强烈、重复的性冲动或欲求，导致反复性行为，并造成明显痛苦或功能损害。模式须延续较长时期，例如六个月或以上。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">高频不等于失控；仅因道德判断产生的痛苦不足以诊断。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">持续失控</span><span class=\"tag\">生活受损</span><span class=\"tag\">综合评估</span></div>\n                        </td>",
@@ -489,7 +489,7 @@
       "category": "distress",
       "rowClass": "row-lv5",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"sexual_trauma\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性创伤</span><span class=\"concept-en\">Sexual Trauma</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_trauma\">解析\n                                →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"sexual_trauma\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性创伤</span><span class=\"concept-en\">Sexual Trauma</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_trauma\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">通常指性暴力等经历及其可能造成的创伤影响。事件、即时反应与后续创伤后应激障碍（PTSD）等诊断需要区分；经历相似的人也可能有不同反应。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">没有反抗、出现身体反应或事后表现平静，都不能证明同意。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">经历与影响</span><span class=\"tag\">反应多样</span><span class=\"tag\">安全与选择</span></div>\n                        </td>",
@@ -505,7 +505,7 @@
       "category": "distress",
       "rowClass": "row-lv5",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"sexual_dysfunction\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性功能障碍</span><span class=\"concept-en\">Sexual Dysfunction</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_dysfunction\">解析 →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"sexual_dysfunction\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性功能障碍</span><span class=\"concept-en\">Sexual Dysfunction</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_dysfunction\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">在欲望、唤起、高潮、射精或疼痛等方面持续或反复出现困难，并造成本人明显困扰的临床问题总称；需结合身体、心理、药物和关系情境评估。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">症状、筛查分数与正式诊断是不同层次。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">持续困难</span><span class=\"tag\">本人困扰</span><span class=\"tag\">具体评估</span></div>\n                        </td>",
@@ -521,7 +521,7 @@
       "category": "distress",
       "rowClass": "row-lv5",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-detail-key=\"sexual_anxiety\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性焦虑</span><span class=\"concept-en\">Sexual Anxiety</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_anxiety\">解析 →</button>\n                        </td>",
+        "<td class=\"concept-cell\" data-detail-key=\"sexual_anxiety\">\n                            <div class=\"concept-pill\"><span class=\"concept-name\">性焦虑</span><span class=\"concept-en\">Sexual Anxiety</span></div>\n                            <button class=\"detail-btn\" data-detail-key=\"sexual_anxiety\">解析</button>\n                        </td>",
         "<td data-label=\"含义与边界\">在性相关情境中对表现、身体、同意、安全或关系后果产生的紧张和担忧；程度与影响因人而异。</td>",
         "<td data-label=\"辨析提示\"><span class=\"analogy-highlight\">担心可能来自表现要求，也可能是对真实危险的警觉。</span></td>",
         "<td data-label=\"核心维度\">\n                            <div class=\"tag-list\"><span class=\"tag\">表现焦虑</span><span class=\"tag\">外貌担忧</span><span class=\"tag\">回避行为</span></div>\n                        </td>",

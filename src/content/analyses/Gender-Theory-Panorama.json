@@ -52,7 +52,7 @@
       "category": "foundation",
       "rowClass": "row-lv1",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"performativity\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">性别操演性</span><span class=\"concept-en\">Gender\n                  Performativity</span></div><button class=\"detail-btn\" data-detail-key=\"performativity\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"performativity\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">性别操演性</span><span class=\"concept-en\">Gender\n                  Performativity</span></div><button class=\"detail-btn\" data-detail-key=\"performativity\">解析</button>\n            </td>",
         "<td data-label=\"定义与边界\">巴特勒提出的理论概念，常译为“性别表演理论”：性别规范通过反复的身体、语言与制度实践，获得仿佛自然且稳定的地位。<strong>操演性不等于有意识地扮演角色</strong>，也不是说个人可以随意选择身份。</td>",
         "<td data-label=\"核心维度\">\n              <div class=\"tag-list\"><span class=\"tag\">规范重复</span><span class=\"tag\">身份生产</span><span class=\"tag\">历史语境</span></div>\n            </td>",
         "<td data-label=\"典型表征与现象\">称谓、着装要求和行为评价反复界定什么样的人被认可为“像个男人”或“像个女人”。<div class=\"example-text\">例：学校长期以不同的仪表要求约束男生和女生，使这些要求显得理所当然。</div>\n            </td>",
@@ -67,7 +67,7 @@
       "category": "foundation",
       "rowClass": "row-lv1",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"intersectionality\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">交叉性理论</span><span class=\"concept-en\">Intersectionality</span></div><button class=\"detail-btn\" data-detail-key=\"intersectionality\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"intersectionality\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">交叉性理论</span><span class=\"concept-en\">Intersectionality</span></div><button class=\"detail-btn\" data-detail-key=\"intersectionality\">解析</button>\n            </td>",
         "<td data-label=\"定义与边界\">分析性别、种族、阶级、残障等<strong>社会位置与权力关系如何共同塑造处境</strong>。它关注只看单一维度时遗漏的经验，并不把身份数量当作受压迫程度，也不是预设“加法”或“乘法”的数学公式。</td>",
         "<td data-label=\"核心维度\">\n              <div class=\"tag-list\"><span class=\"tag\">社会位置</span><span class=\"tag\">权力交织</span><span class=\"tag\">情境差异</span></div>\n            </td>",
         "<td data-label=\"典型表征与现象\">总体平均情况可能掩盖特定群体面对的服务或就业障碍。<div class=\"example-text\">例：只统计女性求职者总体回复率，可能漏掉残障女性的经历；差异是否存在及原因，需要具体调查。\n              </div>\n            </td>",
@@ -82,7 +82,7 @@
       "category": "foundation",
       "rowClass": "row-lv1",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"queer_theory\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">酷儿理论</span><span class=\"concept-en\">Queer\n                  Theory</span></div><button class=\"detail-btn\" data-detail-key=\"queer_theory\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"queer_theory\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">酷儿理论</span><span class=\"concept-en\">Queer\n                  Theory</span></div><button class=\"detail-btn\" data-detail-key=\"queer_theory\">解析</button>\n            </td>",
         "<td data-label=\"定义与边界\">一组研究性别、性取向及“正常／偏离”分类的批判取向，关注这些分类的历史、权力与排除效应。它不是单一学说，也不等于 LGBTQ+ 身份或某套共同政治立场。</td>",
         "<td data-label=\"核心维度\">\n              <div class=\"tag-list\"><span class=\"tag\">分类批判</span><span class=\"tag\">规范批判</span><span class=\"tag\">历史语境</span></div>\n            </td>",
         "<td data-label=\"典型表征与现象\">考察哪些关系被视为“正常家庭”，哪些生活经验在制度或叙事中缺席。<div class=\"example-text\">例：分析一部作品为何只有异性恋婚姻被安排为圆满结局，而其他关系缺少发展空间。</div>\n            </td>",
@@ -97,7 +97,7 @@
       "category": "foundation",
       "rowClass": "row-lv1",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"doing_gender\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">做性别</span><span class=\"concept-en\">Doing\n                  Gender</span></div><button class=\"detail-btn\" data-detail-key=\"doing_gender\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"doing_gender\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">做性别</span><span class=\"concept-en\">Doing\n                  Gender</span></div><button class=\"detail-btn\" data-detail-key=\"doing_gender\">解析</button>\n            </td>",
         "<td data-label=\"定义与边界\">West 与 Zimmerman 提出的互动视角：性别不只是个人具有的特质，而是在日常互动中依照“男人／女人应当如何”的规范<strong>不断完成、并接受他人问责</strong>的过程。它区分了生理性别、性别类别与性别实践。</td>",
         "<td data-label=\"核心维度\">\n              <div class=\"tag-list\"><span class=\"tag\">互动完成</span><span class=\"tag\">他人问责</span><span class=\"tag\">情境规范</span></div>\n            </td>",
         "<td data-label=\"典型表征与现象\">同一行为在不同性别者身上，常得到不同的解读与回应。<div class=\"example-text\">例：父亲接送孩子被称赞“真是好爸爸”，母亲做同样的事却被视为理所应当；评价标准随性别类别而变。</div>\n            </td>",
@@ -112,7 +112,7 @@
       "category": "structure",
       "rowClass": "row-lv2",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"patriarchy\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">父权制</span><span class=\"concept-en\">Patriarchy</span>\n              </div><button class=\"detail-btn\" data-detail-key=\"patriarchy\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"patriarchy\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">父权制</span><span class=\"concept-en\">Patriarchy</span>\n              </div><button class=\"detail-btn\" data-detail-key=\"patriarchy\">解析</button>\n            </td>",
         "<td data-label=\"定义与边界\">描述和解释男性主导、女性从属得以持续的制度与社会关系的概念，常涉及劳动、财产、家庭、政治与文化。不同理论对其机制和范围有不同理解，不能当作所有社会都相同的一套规则。</td>",
         "<td data-label=\"核心维度\">\n              <div class=\"tag-list\"><span class=\"tag\">权力分配</span><span class=\"tag\">制度关系</span><span class=\"tag\">价值等级</span></div>\n            </td>",
         "<td data-label=\"典型表征与现象\">考察财产控制、照护分工、决策权与暴力约束等领域的性别化安排。<div class=\"example-text\">例：某制度默认妻子退出有偿工作承担照护，而财产与重要决定主要由丈夫掌握。\n              </div>\n            </td>",
@@ -127,7 +127,7 @@
       "category": "structure",
       "rowClass": "row-lv2",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"glass_ceiling\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">玻璃天花板</span><span class=\"concept-en\">Glass\n                  Ceiling</span></div><button class=\"detail-btn\" data-detail-key=\"glass_ceiling\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"glass_ceiling\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">玻璃天花板</span><span class=\"concept-en\">Glass\n                  Ceiling</span></div><button class=\"detail-btn\" data-detail-key=\"glass_ceiling\">解析</button>\n            </td>",
         "<td data-label=\"定义与边界\">女性或其他代表性不足的群体在通往高层职位时遇到的、不易直接观察的晋升障碍。较严格的研究用法指的是<strong>高层比低层更明显的劣势</strong>，而不是把所有就业差距都称作“天花板”；整体收入差异见本表“性别薪酬差距”。</td>",
         "<td data-label=\"核心维度\">\n              <div class=\"tag-list\"><span class=\"tag\">晋升壁垒</span><span class=\"tag\">隐性歧视</span><span class=\"tag\">网络排斥</span></div>\n            </td>",
         "<td data-label=\"典型表征与现象\">晋升标准不透明、关键任务分配不均，或非正式推荐网络难以进入。<div class=\"example-text\">\n                例：同等绩效者晋升时得到不同评价，需要核查评价标准、候选人范围与实际决定，而不能只凭“气场”一词确定原因。</div>\n            </td>",
@@ -142,7 +142,7 @@
       "category": "structure",
       "rowClass": "row-lv2",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"cisnormativity\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">顺性别本位</span><span class=\"concept-en\">Cisnormativity</span></div><button class=\"detail-btn\" data-detail-key=\"cisnormativity\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"cisnormativity\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">顺性别本位</span><span class=\"concept-en\">Cisnormativity</span></div><button class=\"detail-btn\" data-detail-key=\"cisnormativity\">解析</button>\n            </td>",
         "<td data-label=\"定义与边界\">默认所有人的性别认同都与出生时被指定的性别一致，并把顺性别经验作为唯一标准的假设。它可能进入制度和服务设计；与“性别只能有男、女两类”的二元规范相关，但两者不完全相同。</td>",
         "<td data-label=\"核心维度\">\n              <div class=\"tag-list\"><span class=\"tag\">默认假设</span><span class=\"tag\">制度排斥</span><span class=\"tag\">经验遗漏</span></div>\n            </td>",
         "<td data-label=\"典型表征与现象\">用单一性别登记推定一个人的认同、身体状况或所需服务。<div class=\"example-text\">例：系统仅因登记为“男性”，就自动排除仍有宫颈者的相关筛查提醒。</div>\n            </td>",
@@ -157,7 +157,7 @@
       "category": "structure",
       "rowClass": "row-lv2",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"pay_gap\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">性别薪酬差距 / 母职惩罚</span><span class=\"concept-en\">Gender Pay\n                  Gap &amp; Motherhood Penalty</span></div><button class=\"detail-btn\" data-detail-key=\"pay_gap\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"pay_gap\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">性别薪酬差距 / 母职惩罚</span><span class=\"concept-en\">Gender Pay\n                  Gap &amp; Motherhood Penalty</span></div><button class=\"detail-btn\" data-detail-key=\"pay_gap\">解析</button>\n            </td>",
         "<td data-label=\"定义与边界\">性别薪酬差距通常以男性与女性收入之差占男性收入的比例表示；需注明统计口径，例如使用平均数还是中位数、时薪还是年收入，以及样本范围。<strong>未经调整的总体差距与控制职业、工时等可观测因素后的“调整后差距”回答不同问题</strong>。母职惩罚（motherhood penalty）指母亲因生育及照护责任，在收入、就业、工时或晋升方面遭遇的相对不利；子女惩罚（child penalty）则是劳动经济学中更宽泛的动态比较概念，通常比较首胎前后女性与男性劳动市场结果的变化差异，衡量子女出生后女性相对于男性承受的额外不利；两者相关但不宜视为同义词。<a href=\"#ref-33\" aria-label=\"参考文献 33\">[33]</a></td>",
         "<td data-label=\"核心维度\">\n              <div class=\"tag-list\"><span class=\"tag\">收入差距</span><span class=\"tag\">职业分隔</span><span class=\"tag\">照护分工</span></div>\n            </td>",
         "<td data-label=\"典型表征与现象\">观察到的收入差距可能来自岗位与行业分布、工时、晋升机会及同工不同酬等多种因素。<div class=\"example-text\">例：两份资历相同的求职简历，只在一项暗示“已为人母”的经历上不同，得到的能力评价与建议起薪却有差别。</div>\n            </td>",
@@ -172,7 +172,7 @@
       "category": "culture",
       "rowClass": "row-lv3",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"male_gaze\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">男性凝视</span><span class=\"concept-en\">Male Gaze</span>\n              </div><button class=\"detail-btn\" data-detail-key=\"male_gaze\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"male_gaze\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">男性凝视</span><span class=\"concept-en\">Male Gaze</span>\n              </div><button class=\"detail-btn\" data-detail-key=\"male_gaze\">解析</button>\n            </td>",
         "<td data-label=\"定义与边界\">Mulvey 分析经典主流叙事电影时提出的概念：镜头、叙事和观看位置围绕异性恋男性主体组织，女性更常成为被观看的对象。它分析的是<strong>表现与权力关系</strong>，不等于任何男性的目光。</td>",
         "<td data-label=\"核心维度\">\n              <div class=\"tag-list\"><span class=\"tag\">客体化</span><span class=\"tag\">视觉权力</span><span class=\"tag\">叙事位置</span></div>\n            </td>",
         "<td data-label=\"典型表征与现象\">考察谁推动情节、谁拥有欲望和视角，以及镜头如何呈现身体。<div class=\"example-text\">例：广告把女性身体切成局部特写，却不给人物行动或观点；判断还需结合整段叙事与语境。\n              </div>\n            </td>",
@@ -187,7 +187,7 @@
       "category": "culture",
       "rowClass": "row-lv3",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"perfect_victim\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">完美受害者神话</span><span class=\"concept-en\">Perfect Victim\n                  Myth</span></div><button class=\"detail-btn\" data-detail-key=\"perfect_victim\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"perfect_victim\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">完美受害者神话</span><span class=\"concept-en\">Perfect Victim\n                  Myth</span></div><button class=\"detail-btn\" data-detail-key=\"perfect_victim\">解析</button>\n            </td>",
         "<td data-label=\"定义与边界\">概括公共讨论中的一类期待：只有符合“无辜、体面、反应合乎想象”等标准的人，才被视为可信或值得支持。它与“理想受害者”、强奸迷思和责怪受害者研究相关，但不是统一的临床或法律术语。</td>",
         "<td data-label=\"核心维度\">\n              <div class=\"tag-list\"><span class=\"tag\">可信度偏见</span><span class=\"tag\">责怪受害者</span><span class=\"tag\">刻板期待</span></div>\n            </td>",
         "<td data-label=\"典型表征与现象\">用衣着、既往关系或情绪表现直接推断责任和可信度。<div class=\"example-text\">例：仅因当事人没有立即离开关系或立即报案，就断言其不可能遭受暴力，忽略控制、依赖与安全条件。\n              </div>\n            </td>",
@@ -202,7 +202,7 @@
       "category": "culture",
       "rowClass": "row-lv3",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"toxic_masculinity\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">有毒的男性气质</span><span class=\"concept-en\">Toxic\n                  Masculinity</span></div><button class=\"detail-btn\" data-detail-key=\"toxic_masculinity\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"toxic_masculinity\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">有毒的男性气质</span><span class=\"concept-en\">Toxic\n                  Masculinity</span></div><button class=\"detail-btn\" data-detail-key=\"toxic_masculinity\">解析</button>\n            </td>",
         "<td data-label=\"定义与边界\">常用来批评强调支配、贬低女性、惩罚脆弱或冒险证明身份的男性规范。这个标签定义并不统一；<strong>男性身份、男性气质与有害行为不能画等号</strong>，研究时通常需要指明具体规范。</td>",
         "<td data-label=\"核心维度\">\n              <div class=\"tag-list\"><span class=\"tag\">规范约束</span><span class=\"tag\">定义有争议</span><span class=\"tag\">具体行为</span></div>\n            </td>",
         "<td data-label=\"典型表征与现象\">以“不够男人”羞辱求助，或用危险行为检验同伴的身份。<div class=\"example-text\">例：聚会中以“男人就该能喝”为由逼迫他人饮酒；应关注这项压力与行为，而非给整个人贴标签。\n              </div>\n            </td>",
@@ -217,7 +217,7 @@
       "category": "culture",
       "rowClass": "row-lv3",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"hegemonic_masculinity\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">霸权性男性气质</span><span class=\"concept-en\">Hegemonic\n                  Masculinity</span></div><button class=\"detail-btn\" data-detail-key=\"hegemonic_masculinity\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"hegemonic_masculinity\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">霸权性男性气质</span><span class=\"concept-en\">Hegemonic\n                  Masculinity</span></div><button class=\"detail-btn\" data-detail-key=\"hegemonic_masculinity\">解析</button>\n            </td>",
         "<td data-label=\"定义与边界\">Connell 提出的概念，指在特定社会中最受推崇、使性别等级显得正当的男性气质形态。它主要借助认同与共识而非单纯强制维持，并与从属、边缘的男性气质构成等级。<strong>它描述的是关系与地位，不是固定的性格清单</strong>，也不等于多数男性的实际行为。</td>",
         "<td data-label=\"核心维度\">\n              <div class=\"tag-list\"><span class=\"tag\">正当化</span><span class=\"tag\">男性气质等级</span><span class=\"tag\">历史可变</span></div>\n            </td>",
         "<td data-label=\"典型表征与现象\">某种理想形象被当作“真正的男人”的标准，使其他男性与女性处于相对低位。<div class=\"example-text\">例：单位把长时间加班、从不为家事请假视为“有担当”，承担照护的男性因此被看低，照护也被默认归给女性。</div>\n            </td>",
@@ -232,7 +232,7 @@
       "category": "micro",
       "rowClass": "row-lv4",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"microaggression\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">微攻击</span><span class=\"concept-en\">Microaggression</span></div><button class=\"detail-btn\" data-detail-key=\"microaggression\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"microaggression\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">微攻击</span><span class=\"concept-en\">Microaggression</span></div><button class=\"detail-btn\" data-detail-key=\"microaggression\">解析</button>\n            </td>",
         "<td data-label=\"定义与边界\">描述日常互动或环境中传递身份贬低、排斥或否定的信息，相关行为可能有意也可能无意。“微”指日常、细微的形式，并不保证影响轻微；具体判定需要结合措辞、关系、情境与重复模式。</td>",
         "<td data-label=\"核心维度\">\n              <div class=\"tag-list\"><span class=\"tag\">身份相关</span><span class=\"tag\">日常情境</span><span class=\"tag\">累积经历</span></div>\n            </td>",
         "<td data-label=\"典型表征与现象\">看似夸奖的表达也可能把能力与性别对立起来。<div class=\"example-text\">\n                例：“你一个女生，代码居然写得这么好。”其中“居然”的比较前提值得澄清；并非每次打断或分歧都能据此归类。</div>\n            </td>",
@@ -247,7 +247,7 @@
       "category": "micro",
       "rowClass": "row-lv4",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"emotional_labor\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">情感劳动</span><span class=\"concept-en\">Emotional\n                  Labor</span></div><button class=\"detail-btn\" data-detail-key=\"emotional_labor\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"emotional_labor\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">情感劳动</span><span class=\"concept-en\">Emotional\n                  Labor</span></div><button class=\"detail-btn\" data-detail-key=\"emotional_labor\">解析</button>\n            </td>",
         "<td data-label=\"定义与边界\">也译“情绪劳动”。Hochschild 原义指劳动者按工作要求管理感受与情绪表达。私人关系中的 emotion work、照护劳动，以及安排事务的认知劳动与之相关，但不宜全部合并成同一概念。</td>",
         "<td data-label=\"核心维度\">\n              <div class=\"tag-list\"><span class=\"tag\">展示规则</span><span class=\"tag\">调节策略</span><span class=\"tag\">性别化分工</span></div>\n            </td>",
         "<td data-label=\"典型表征与现象\">工作可能要求耐心、亲切，也可能要求表现严肃或威慑。<div class=\"example-text\">\n                例：客服内心愤怒却保持平静是表层调节；尝试理解对方处境以改变感受，是另一种调节策略。</div>\n            </td>",
@@ -262,7 +262,7 @@
       "category": "micro",
       "rowClass": "row-lv4",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"internalized_oppression\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">内化压迫</span><span class=\"concept-en\">Internalized\n                  Oppression</span></div><button class=\"detail-btn\" data-detail-key=\"internalized_oppression\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"internalized_oppression\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">内化压迫</span><span class=\"concept-en\">Internalized\n                  Oppression</span></div><button class=\"detail-btn\" data-detail-key=\"internalized_oppression\">解析</button>\n            </td>",
         "<td data-label=\"定义与边界\">指被边缘化的人可能吸收并认同针对自身群体的贬低观念，将其用于评价自己或同群体成员。具体研究常测量内化污名等更窄的构念；一般自我怀疑、谨慎避险或群体内部意见分歧不等于内化压迫。</td>",
         "<td data-label=\"核心维度\">\n              <div class=\"tag-list\"><span class=\"tag\">污名内化</span><span class=\"tag\">同群体评价</span><span class=\"tag\">自我限制</span></div>\n            </td>",
         "<td data-label=\"典型表征与现象\">把针对群体的刻板评价当作自身能力或价值的事实。<div class=\"example-text\">\n                例：一个人把“女性不适合理工科”当成判断自身能力的依据；实际是否存在这种内化，需要了解其信念与处境。</div>\n            </td>",
@@ -277,7 +277,7 @@
       "category": "micro",
       "rowClass": "row-lv4",
       "cellsHtml": [
-        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"ambivalent_sexism\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">矛盾性别歧视</span><span class=\"concept-en\">Ambivalent\n                  Sexism</span></div><button class=\"detail-btn\" data-detail-key=\"ambivalent_sexism\">解析 →</button>\n            </td>",
+        "<td class=\"concept-cell\" data-label=\"概念\" data-detail-key=\"ambivalent_sexism\">\n              <div class=\"concept-pill\"><span class=\"concept-name\">矛盾性别歧视</span><span class=\"concept-en\">Ambivalent\n                  Sexism</span></div><button class=\"detail-btn\" data-detail-key=\"ambivalent_sexism\">解析</button>\n            </td>",
         "<td data-label=\"定义与边界\">Glick 与 Fiske 认为性别歧视包含两种相互配合的成分：<strong>敌意性别歧视</strong>把女性视为争夺权力的对手；<strong>善意性别歧视</strong>以保护和赞美的形式，把女性描绘为纯洁却柔弱、需要男性照顾的人，前提是她们遵守传统角色。两者常同时存在。</td>",
         "<td data-label=\"核心维度\">\n              <div class=\"tag-list\"><span class=\"tag\">敌意成分</span><span class=\"tag\">保护性成分</span><span class=\"tag\">角色奖惩</span></div>\n            </td>",
         "<td data-label=\"典型表征与现象\">主观上友善的态度，也可能限制他人的选择。<div class=\"example-text\">例：上司出于“照顾”，不给女下属安排出差或高难度项目；本意可能是体贴，却减少了她的发展机会。</div>\n            </td>",
