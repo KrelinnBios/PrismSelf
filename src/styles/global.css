@@ -553,34 +553,73 @@ body:not(.home-page) :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):is(:h
   }
 }
 
-/* Use a drawn chevron instead of the font glyph, whose baseline sits low. */
-#prismSupportDialog .support-method-label > strong {
-  line-height: 1.35;
-  transform: translateY(-0.5px);
-}
-
-/* Center the visible artwork, not just the square SVG viewport. */
-#prismSupportDialog .support-method-detail .support-method-icon svg {
-  transform: translateY(1.25px);
-}
-
-#prismSupportDialog .support-method-chevron {
+/* The same card grid and action badge serve the homepage and support dialogs. */
+.resource-list {
   display: grid;
-  place-items: center;
-  flex: 0 0 16px;
-  width: 16px;
-  height: 16px;
-  font-size: 0;
+  gap: 10px;
+  margin-top: 14px;
 }
 
-#prismSupportDialog .support-method-chevron::before {
-  --chevron-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m6 4 4 4-4 4' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
-  content: "";
-  width: 16px;
-  height: 16px;
-  background: currentColor;
-  -webkit-mask: var(--chevron-mask) center / contain no-repeat;
-  mask: var(--chevron-mask) center / contain no-repeat;
+.resource-link {
+  --resource-link-rgb: 24, 90, 157;
+  --resource-link-accent: var(--blue);
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 28px;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid var(--resource-card-border, var(--border));
+  border-radius: var(--prism-radius-card);
+  width: 100%;
+  background: var(--resource-card-bg, var(--bg));
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.resource-link:hover,
+.resource-link:focus-visible {
+  border-color: rgba(var(--resource-link-rgb), 0.32);
+  background: rgba(var(--resource-link-rgb), 0.08);
+  outline: none;
+}
+
+.resource-link:focus-visible {
+  box-shadow: 0 0 0 3px rgba(var(--resource-link-rgb), 0.18);
+}
+
+.resource-link-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid var(--resource-card-border, var(--border));
+  background: var(--resource-card-bg, var(--bg));
+  color: var(--resource-card-muted, var(--ink-soft));
+  font-size: 13px;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  flex-shrink: 0;
+}
+
+.resource-link:hover .resource-link-arrow,
+.resource-link:focus-visible .resource-link-arrow {
+  background: var(--resource-link-accent);
+  color: var(--resource-card-bg, var(--bg));
+  border-color: var(--resource-link-accent);
+}
+
+@media (max-width: 600px) {
+  .resource-link {
+    padding: 13px;
+  }
 }
 
 .prism-support-dialog::backdrop {

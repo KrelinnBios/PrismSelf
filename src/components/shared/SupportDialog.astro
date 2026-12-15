@@ -40,9 +40,9 @@ const ui = getUiCopy(locale);
         <p>{ui.supportDialogDesc}</p>
       </div>
     </div>
-    <div class="support-methods">
+    <div class="resource-list support-methods">
       <a
-        class="support-method"
+        class="resource-link support-method support-method--afdian"
         href="https://ifdian.net/a/krelinnbios"
         target="_blank"
         rel="noopener noreferrer"
@@ -55,10 +55,14 @@ const ui = getUiCopy(locale);
           </span>
           <strong>{ui.supportAfdian}</strong>
         </span>
-        <span class="support-method-chevron" aria-hidden="true">›</span>
+        <span class="resource-link-arrow support-method-arrow" aria-hidden="true">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 8h9m-3-3 3 3-3 3"></path>
+          </svg>
+        </span>
       </a>
       <details class="support-method-detail" data-prism-support-qr>
-        <summary class="support-method">
+        <summary class="resource-link support-method support-method--wechat">
           <span class="support-method-label">
             <span class="support-method-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false">
@@ -69,7 +73,11 @@ const ui = getUiCopy(locale);
             </span>
             <strong>{ui.supportWeChat}</strong>
           </span>
-          <span class="support-method-chevron" aria-hidden="true">›</span>
+          <span class="resource-link-arrow support-method-arrow" aria-hidden="true">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m5.5 4.5 3.5 3.5-3.5 3.5"></path>
+            </svg>
+          </span>
         </summary>
         <div class="support-method-qr">
           <QrImage
@@ -87,47 +95,71 @@ const ui = getUiCopy(locale);
 <style>
   .prism-support-dialog {
     --support-qr-gap: 12px;
+    --resource-card-bg: #f7f9fb;
+    --resource-card-border: var(--prism-support-dialog-note-border);
+    --resource-card-muted: var(--prism-support-dialog-muted);
+    width: min(88vw, 360px);
   }
 
-  .support-methods {
-    display: grid;
-    gap: 8px;
+  :global(:root[data-theme="dark"]) .prism-support-dialog {
+    --resource-card-bg: #0f141a;
   }
 
-  .support-method {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    box-sizing: border-box;
-    min-height: 54px;
-    padding: 8px 12px;
-    border: 1px solid var(--prism-support-dialog-note-border);
-    border-radius: 12px;
-    background: color-mix(in srgb, currentColor 5%, transparent);
-    color: inherit;
-    text-decoration: none;
-    cursor: pointer;
-    list-style: none;
+  .prism-support-dialog-inner {
+    /* Keep the fixed close button outside the scrollport without changing the
+       card's horizontal inset when the QR is opened. */
+    scrollbar-width: thin;
+  }
+
+  .prism-support-dialog-header {
+    margin-bottom: 12px;
+  }
+
+  .prism-support-dialog .prism-support-dialog-header p,
+  .prism-support-dialog .prism-support-note {
+    font-size: 13px !important;
+    line-height: 1.6 !important;
+  }
+
+  :global(:root[data-theme]) .prism-support-dialog .prism-support-close {
+    border-color: color-mix(in srgb, var(--resource-card-muted) 38%, transparent) !important;
+    color: var(--resource-card-muted) !important;
+  }
+
+  .resource-link.support-method--afdian {
+    --resource-link-accent: #5b21b6;
+    --resource-link-rgb: 91, 33, 182;
+  }
+
+  .resource-link.support-method--wechat {
+    --resource-link-accent: #2b7a62;
+    --resource-link-rgb: 43, 122, 98;
+  }
+
+  :global(:root[data-theme="dark"]) .resource-link.support-method--afdian {
+    --resource-link-accent: #c4b0fa;
+    --resource-link-rgb: 196, 176, 250;
+  }
+
+  :global(:root[data-theme="dark"]) .resource-link.support-method--wechat {
+    --resource-link-accent: #43b88c;
+    --resource-link-rgb: 67, 184, 140;
   }
 
   summary.support-method::-webkit-details-marker {
     display: none;
   }
 
-  .support-method:hover {
-    border-color: var(--prism-support-primary);
-  }
-
-  .support-method:focus-visible {
-    outline: 2px solid var(--prism-support-primary);
-    outline-offset: 2px;
-  }
-
   .support-method-label {
     display: flex;
     align-items: center;
     gap: 10px;
+  }
+
+  .support-method-label > strong {
+    font-size: 0.95rem;
+    font-weight: 600;
+    line-height: 1.45;
   }
 
   .support-method-icon {
@@ -137,8 +169,8 @@ const ui = getUiCopy(locale);
     height: 32px;
     place-items: center;
     border-radius: 9px;
-    background: color-mix(in srgb, var(--prism-support-primary) 13%, transparent);
-    color: var(--prism-support-primary);
+    background: rgba(var(--resource-link-rgb), 0.13);
+    color: var(--resource-link-accent);
   }
 
   .support-method-icon svg {
@@ -146,13 +178,21 @@ const ui = getUiCopy(locale);
     height: 19px;
   }
 
-  .support-method-chevron {
-    color: var(--prism-support-primary);
-    font-size: 22px;
-    line-height: 1;
+  .support-method-detail .support-method-icon svg {
+    transform: translateY(1px);
   }
 
-  .support-method-detail[open] .support-method-chevron {
+  .support-method-arrow svg {
+    display: block;
+    width: 16px;
+    height: 16px;
+  }
+
+  .support-method-detail[open] > .support-method {
+    border-color: rgba(var(--resource-link-rgb), 0.32);
+  }
+
+  .support-method-detail[open] .support-method-arrow svg {
     transform: rotate(90deg);
   }
 
@@ -166,5 +206,15 @@ const ui = getUiCopy(locale);
 
   .support-methods:has(.support-method-detail[open]) + .prism-support-note {
     padding-top: var(--support-qr-gap);
+  }
+
+  @media (max-width: 600px) {
+    .prism-support-dialog {
+      border-radius: 18px;
+    }
+
+    .prism-support-dialog-inner {
+      padding: 16px;
+    }
   }
 </style>
