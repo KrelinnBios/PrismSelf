@@ -99,6 +99,22 @@ function main() {
         }
       }
 
+      // 在最终 HTML 上检查页内链接，覆盖简繁转换和 MDX 渲染后的目标。
+      for (const link of doc.querySelectorAll('a[href^="#"]')) {
+        const href = link.getAttribute('href');
+        if (href === '#') continue;
+        let id;
+        try {
+          id = decodeURIComponent(href.slice(1));
+        } catch {
+          failures.push(`[${locale}] ${routePath}: malformed fragment ${href}`);
+          continue;
+        }
+        if (!doc.getElementById(id)) {
+          failures.push(`[${locale}] ${routePath}: missing anchor target ${href}`);
+        }
+      }
+
       // Verify static guides and topics do NOT ship React/astro-island client hydration
       if (routePath.startsWith('/Guides/') || routePath.startsWith('/Topics/')) {
         if (html.includes('<astro-island')) {

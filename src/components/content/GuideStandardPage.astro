@@ -4,7 +4,7 @@ import '@/styles/categories/guides.css';
 import ContentLayout from '@/layouts/ContentLayout.astro';
 import FloatingToc from '@/components/navigation/FloatingToc.astro';
 import TraditionalWrapper from '@/components/shared/TraditionalWrapper.astro';
-import { localizeText } from '@/i18n/opencc';
+import { convertHtmlToTraditional, localizeText } from '@/i18n/opencc';
 import type { Locale } from '@/i18n/types';
 
 interface Props {
@@ -24,7 +24,7 @@ const htmlClass =
       : '';
 
 const headerTitle = localizeText(data.headerTitleHtml, locale);
-const introHtml = localizeText(data.introHtml, locale);
+const introHtml = locale === 'zh-Hant' ? convertHtmlToTraditional(data.introHtml) : data.introHtml;
 const NUMBERED_TOC_PREFIX = /^\d{2}\s*·/;
 const tocSections = data.toc.map((item, idx) => {
   const localizedLabel = localizeText(item.label, locale);

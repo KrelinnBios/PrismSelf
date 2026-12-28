@@ -90,6 +90,9 @@ test.describe('Core Site, Navigation, i18n, Theme, and Static Content Pages', ()
       'aria-pressed',
       'true',
     );
+    await expect(page.locator('[data-category="guide"] .section-title')).toBeInViewport({
+      ratio: 1,
+    });
 
     // Theme toggle persists across reload
     const themeToggle = page.locator('#themeToggle');
@@ -169,6 +172,68 @@ test.describe('Core Site, Navigation, i18n, Theme, and Static Content Pages', ()
     await expect(page.locator('#write h1')).not.toBeEmpty();
 
     expect(tracker.getErrors()).toEqual([]);
+  });
+
+  test('long guide keeps the current TOC link visible and returns keyboard focus', async ({
+    page,
+  }) => {
+    const tracker = attachErrorTrackers(page);
+    await page.emulateMedia({ colorScheme: 'dark' });
+    await page.goto('/zh-hant/Guides/Gender-Concepts-Comprehensive-Guide');
+    await dismissMobileDeviceTipIfOpen(page);
+    await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+    await page.evaluate(async () => {
+      await document.fonts.ready;
+    });
+    const lastSection = page.locator('.main-content .category-section').last();
+    await lastSection.evaluate((el) => el.scrollIntoView({ behavior: 'instant' }));
+    const current = page.locator('#guideTocPanel .toc-list a').last();
+    await expect(current).toHaveAttribute('aria-current', 'true');
+    const scrollY = await page.evaluate(() => window.scrollY);
+    const toggle = page.locator('.toc-toggle-btn');
+    await toggle.press('Enter');
+    await expect(current).toBeFocused();
+    await expect(current).toBeInViewport({ ratio: 1 });
+    await page.keyboard.press('Escape');
+    await expect(toggle).toBeFocused();
+    expect(await page.evaluate(() => window.scrollY)).toBe(scrollY);
+    expect(tracker.getErrors()).toEqual([]);
+  });
+
+  test('malformed fragments leave guides and glossary search usable', async ({ page }) => {
+    const tracker = attachErrorTrackers(page);
+    await page.goto('/Guides/Asexual-Comprehensive-Guide#%');
+    await dismissMobileDeviceTipIfOpen(page);
+    await page.locator('.toc-toggle-btn').click();
+    await expect(page.locator('.toc-list a').first()).toBeFocused();
+
+    await page.goto('/Glossaries/SOGIESC-Glossary#term-%');
+    await dismissMobileDeviceTipIfOpen(page);
+    const cards = page.locator('#termGrid .term-card');
+    await expect(cards).toHaveCount(203);
+    await page.locator('#searchInput').fill('非二元');
+    await expect(page.locator('#searchInput')).toHaveValue('非二元');
+    await expect(cards.first()).toBeVisible();
+    await expect(cards).not.toHaveCount(203);
+    expect(tracker.getErrors()).toEqual([]);
+  });
+
+  test('loopback previews skip telemetry on IPv4 and IPv6', async ({ page, baseURL }) => {
+    // 复用同一台 IPv4 预览服务器，浏览器分别按三个本地地址执行脚本。
+    const hosts = ['127.0.0.1', 'localhost', '[::1]'];
+    await page.route('**/*', async (route) => {
+      const url = new URL(route.request().url());
+      if (!hosts.includes(url.hostname)) return route.abort();
+      const local = new URL(baseURL!);
+      local.pathname = url.pathname;
+      local.search = url.search;
+      await route.fulfill({ response: await route.fetch({ url: local.href }) });
+    });
+    for (const host of hosts) {
+      await page.goto(`http://${host}/`);
+      await expect(page.locator('#themeToggle')).toHaveAttribute('data-theme-bound', '');
+      await expect(page.locator('script[data-vc-product-id]')).toHaveCount(0);
+    }
   });
 
   test('Glossary page supports search, category filter, and related-term hash jump', async ({

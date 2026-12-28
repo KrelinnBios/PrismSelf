@@ -138,7 +138,13 @@ export function GlossaryBrowser({ categories, terms, labels }: Props) {
     const syncFromHash = () => {
       const hash = window.location.hash;
       if (!hash.startsWith('#term-')) return;
-      const id = decodeURIComponent(hash.slice('#term-'.length));
+      let id: string;
+      try {
+        id = decodeURIComponent(hash.slice('#term-'.length));
+      } catch {
+        // 忽略损坏的定位链接，保留当前检索结果。
+        return;
+      }
       if (termById.has(id)) {
         setActiveCat('all');
         setQuery('');

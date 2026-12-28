@@ -304,15 +304,17 @@ export default function HomeCatalogExplorer({
       clickLockRef.current = false;
     }, 800);
 
-    const target = sectionRefs.current[category];
-    if (target) {
+    // 等待搜索筛选解除后再测量，隐藏的分类没有布局位置。
+    requestAnimationFrame(() => {
+      const target = sectionRefs.current[category];
+      if (!target) return;
       const rect = target.getBoundingClientRect();
       const isMobileBar = window.matchMedia('(max-width: 640px)').matches;
       const stickyH = isMobileBar && sidebarRef.current ? sidebarRef.current.offsetHeight : 0;
       const top =
         rect.top + window.scrollY - Math.min((window.innerHeight * 2) / 5, 220) - stickyH - 12;
       window.scrollTo({ top, behavior: getScrollBehavior() });
-    }
+    });
   };
 
   return (
