@@ -89,11 +89,14 @@ describe('i18n & OpenCC localization', () => {
       const combinedHtml = [
         res.scoreSummaryHtml,
         res.typeJudgmentHtml,
+        res.currentProfileHtml,
         res.mainInterpretationHtml,
+        res.detailedAnalysisHtml,
         res.sectionScoresHtml,
         res.suggestionsHtml,
       ].join('\n');
       expect(combinedHtml.length).toBeGreaterThan(20);
+      expect(combinedHtml, slug).toContain('深度反思與行動建議');
       expect(combinedHtml).not.toContain('undefined');
       expect(combinedHtml).not.toContain('NaN');
     }

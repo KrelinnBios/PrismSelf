@@ -41,6 +41,7 @@ export default function ScaleRunner<S extends ScaleSlug>({
   const formRef = useRef<HTMLFormElement | null>(null);
   const resultRef = useRef<HTMLDivElement | null>(null);
   const progressBarRef = useRef<HTMLDivElement | null>(null);
+  const answerRevision = useRef(0);
 
   const validQuestionMap = useMemo(() => {
     const map = new Map<string, Set<string>>();
@@ -109,6 +110,8 @@ export default function ScaleRunner<S extends ScaleSlug>({
     : 0;
 
   const handleSelectChange = (questionId: string, value: string) => {
+    answerRevision.current += 1;
+    setResult(null);
     setAnswers((prev) => {
       const next = { ...prev, [questionId]: value };
       saveSessionDraft(definition.storageKey, next);
@@ -157,6 +160,7 @@ export default function ScaleRunner<S extends ScaleSlug>({
 
   const handleReset = () => {
     if (!window.confirm(runnerCopy.resetConfirm)) return;
+    answerRevision.current += 1;
     setAnswers({});
     setResult(null);
     setExpandedQuestionId(null);
@@ -171,6 +175,7 @@ export default function ScaleRunner<S extends ScaleSlug>({
   const handleExport = async () => {
     const el = resultRef.current;
     if (!result || !el || exporting) return;
+    const revision = answerRevision.current;
     setExporting(true);
     try {
       const dark = document.documentElement.getAttribute('data-theme') === 'dark';
@@ -178,10 +183,11 @@ export default function ScaleRunner<S extends ScaleSlug>({
         getComputedStyle(document.body).backgroundColor || (dark ? '#18212d' : '#f7f8fa');
       const canvas = await captureDesktopResult(el, { backgroundColor: bg });
       const blob = await canvasToBlob(canvas);
+      if (revision !== answerRevision.current) return;
       const filename = `${definition.title}${runnerCopy.exportFileSuffix}.png`;
       triggerBlobDownload(blob, filename);
     } catch {
-      window.alert(runnerCopy.exportFailed);
+      if (revision === answerRevision.current) window.alert(runnerCopy.exportFailed);
     } finally {
       setExporting(false);
     }

@@ -12,7 +12,8 @@ interface BingoBoardProps {
 }
 
 function normalizeLevel(value: unknown): BingoLevel {
-  const level = typeof value === 'number' ? value : parseInt(String(value ?? ''), 10);
+  if (typeof value !== 'number' && typeof value !== 'string') return 0;
+  const level = typeof value === 'number' ? value : parseInt(value, 10);
   return (LEVELS as readonly number[]).includes(level) ? (level as BingoLevel) : 0;
 }
 
@@ -52,12 +53,14 @@ export default function BingoBoard({ definition, copy }: BingoBoardProps) {
 
   // Hydrate saved levels from localStorage after mount
   useEffect(() => {
-    const saved = readLocalJson<Record<string, unknown[]>>(definition.storageKey, {});
+    const saved = readLocalJson<Record<string, unknown> | null>(definition.storageKey, null);
     const next = createInitialState(definition);
     for (const sec of definition.sections) {
       const items = definition.items[sec.id] ?? [];
-      const savedSec = Array.isArray(saved[sec.id]) ? saved[sec.id] : [];
-      next[sec.id] = items.map((_, index) => normalizeLevel(savedSec[index]));
+      const savedSec = saved?.[sec.id];
+      if (Array.isArray(savedSec)) {
+        next[sec.id] = items.map((_, index) => normalizeLevel(savedSec[index]));
+      }
     }
     setLevelsBySection(next);
     setHydrated(true);

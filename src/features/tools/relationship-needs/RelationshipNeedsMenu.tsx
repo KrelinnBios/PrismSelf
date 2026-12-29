@@ -143,6 +143,7 @@ export default function RelationshipNeedsMenu({ bundle }: RelationshipNeedsMenuP
   const handleReset = () => {
     if (!window.confirm(copy.resetConfirm)) return;
     setState(EMPTY_STATE);
+    setCustomTitleInput('');
     clearSessionDraft(storageKey, { includeSession: true });
     showToast(copy.resetDoneToast);
   };

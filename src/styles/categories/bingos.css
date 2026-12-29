@@ -236,6 +236,21 @@ body {
   content: '100%';
 }
 
+/* 截图副本不显示操作栏，标题使用不依赖渐变裁切的实色。 */
+html.scale-export-desktop .bingo-toolbar {
+  display: none !important;
+}
+
+html.scale-export-desktop .header h1 .title-main {
+  background: none;
+  color: var(--bingo-accent);
+  -webkit-text-fill-color: currentColor;
+}
+
+:root.scale-export-desktop[data-theme="dark"] .header h1 .title-main {
+  color: var(--bingo-dk-accent);
+}
+
 /* 重置按钮 */
 .reset-btn {
   display: block;

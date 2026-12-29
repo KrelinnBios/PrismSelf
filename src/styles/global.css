@@ -1378,3 +1378,21 @@ html.prism-overlay-scrollbar.is-scrollbar-dragging {
     display: none !important;
   }
 }
+
+/* 仅作用于 html2canvas 的导出副本。 */
+html.scale-export-desktop .scale-export-sheet {
+  display: block !important;
+  position: absolute !important;
+  inset: 0 auto auto 0 !important;
+  width: 980px !important;
+  max-width: none !important;
+  box-sizing: border-box !important;
+  margin: 0 !important;
+  transform: none !important;
+  overflow: visible !important;
+}
+
+html.scale-export-desktop .scale-export-sheet * {
+  transition: none !important;
+  animation: none !important;
+}

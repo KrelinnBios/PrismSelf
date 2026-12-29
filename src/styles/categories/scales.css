@@ -1450,11 +1450,13 @@ html.scale-export-desktop body {
 }
 
 html.scale-export-desktop .scale-export-sheet {
-	width: 980px !important;
-	max-width: none !important;
-	margin: 0 auto !important;
 	padding: 30px !important;
 	border-radius: var(--prism-radius-card) !important;
+}
+
+html.scale-export-desktop .radar-wrapper canvas {
+	width: 100% !important;
+	height: auto !important;
 }
 
 html.scale-export-desktop .scale-export-sheet .result-top-grid {

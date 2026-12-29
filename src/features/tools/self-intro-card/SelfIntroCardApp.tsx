@@ -319,6 +319,7 @@ export default function SelfIntroCardApp({ bundle }: { bundle: SelfIntroBundle }
         exploration: [],
       };
       for (const entry of checks) {
+        if (typeof entry !== 'string') continue;
         const eqIdx = entry.indexOf('=');
         if (eqIdx === -1) continue;
         const name = entry.slice(0, eqIdx);

@@ -88,7 +88,6 @@ export async function captureDesktopResult(
   options: CaptureDesktopResultOptions = {},
 ): Promise<HTMLCanvasElement> {
   const { default: html2canvas } = await import('html2canvas');
-  const resultId = element.id;
   const backgroundColor = options.backgroundColor || getComputedStyle(element).backgroundColor;
   await waitForExportFonts(element.innerText || 'PrismSelf 0123456789');
 
@@ -100,25 +99,38 @@ export async function captureDesktopResult(
     windowWidth: 1280,
     scrollX: 0,
     scrollY: 0,
-    onclone: (doc) => {
+    onclone: (doc, sheet) => {
       doc.documentElement.classList.add('scale-export-desktop');
-      const clonedResult = (resultId ? doc.getElementById(resultId) : null) ||
-        (doc.querySelector('.result') as HTMLElement | null);
-      if (clonedResult) {
-        clonedResult.classList.add('scale-export-sheet');
-        clonedResult.style.setProperty('display', 'block', 'important');
-        clonedResult.style.setProperty('width', '980px', 'important');
-        clonedResult.style.setProperty('max-width', 'none', 'important');
-        clonedResult.style.setProperty('box-sizing', 'border-box', 'important');
-        clonedResult.style.setProperty('position', 'absolute', 'important');
-        clonedResult.style.setProperty('inset', '0 auto auto 0', 'important');
-        clonedResult.style.setProperty('margin', '0', 'important');
-        clonedResult.style.setProperty('transform', 'none', 'important');
-        clonedResult.style.setProperty('overflow', 'visible', 'important');
-        clonedResult.querySelectorAll('[data-label]').forEach((cell) => {
-          cell.removeAttribute('data-label');
-        });
-      }
+      // html2canvas 会把 astro-island 内的计算样式逐项写入副本。
+      // 只保留原始行内样式，让桌面样式表重新排版，同时保留已复制的雷达图像素。
+      const originals = element.querySelectorAll('*');
+      const copies = sheet.querySelectorAll(':not(html2canvaspseudoelement)');
+      copies.forEach((copy, index) => {
+        const style = originals[index]?.getAttribute('style');
+        if (style) copy.setAttribute('style', style);
+        else copy.removeAttribute('style');
+      });
+      sheet.removeAttribute('style');
+      sheet.classList.add('scale-export-sheet');
+      doc.body.appendChild(sheet);
+      sheet.querySelectorAll('td[data-label] > html2canvaspseudoelement').forEach((label) => {
+        label.remove();
+      });
+
+      // 深色刻度的 color-mix 由浏览器转换到 sRGB，避免截图解析器读取 color()/oklab()。
+      const cells = sheet.querySelectorAll<HTMLElement>('.cell[data-level]:not([data-level="0"])');
+      if (!cells.length || doc.documentElement.dataset.theme !== 'dark') return;
+      const pixel = doc.createElement('canvas');
+      pixel.width = pixel.height = 1;
+      const ctx = pixel.getContext('2d', { willReadFrequently: true });
+      if (!ctx) return;
+      const colors = Array.from(cells, (cell) => getComputedStyle(cell).backgroundColor);
+      cells.forEach((cell, index) => {
+        ctx.fillStyle = colors[index];
+        ctx.fillRect(0, 0, 1, 1);
+        const [r, g, b] = ctx.getImageData(0, 0, 1, 1).data;
+        cell.style.backgroundColor = `rgb(${r}, ${g}, ${b})`;
+      });
     },
   });
 }
