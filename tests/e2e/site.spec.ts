@@ -1,5 +1,6 @@
-import { expect, test } from '@playwright/test';
+import { expect } from '@playwright/test';
 import {
+  test,
   attachErrorTrackers,
   dismissMobileDeviceTipIfOpen,
   expectNoHorizontalOverflow,
@@ -110,6 +111,42 @@ test.describe('Core Site, Navigation, i18n, Theme, and Static Content Pages', ()
     await expectNoHorizontalOverflow(page);
 
     expect(tracker.getErrors()).toEqual([]);
+  });
+
+  test('语言切换只保存一次偏好，保留查询和锚点，并优先应用手动选择', async ({ page }) => {
+    await page.addInitScript(() => {
+      const write = Storage.prototype.setItem;
+      Storage.prototype.setItem = function (key, value) {
+        if (key === 'prismself-locale' && this === localStorage) {
+          sessionStorage.localeWrites = Number(sessionStorage.localeWrites || 0) + 1;
+        }
+        write.call(this, key, value);
+      };
+    });
+    await page.goto('/?source=test#catalog');
+    await dismissMobileDeviceTipIfOpen(page);
+    await page.locator('#languageToggle').click();
+    await expect(page).toHaveURL(/\/zh-hant\?source=test#catalog$/);
+    await expect(page.locator('html')).toHaveAttribute('lang', 'zh-Hant');
+    expect(await page.evaluate(() => sessionStorage.localeWrites)).toBe('1');
+    expect(await page.evaluate(() => document.cookie)).toContain('prismself-locale=zh-Hant');
+    await page.goto('/');
+    await expect(page).toHaveURL(/\/zh-hant$/);
+    await page.locator('#languageToggle').click();
+    await expect(page.locator('html')).toHaveAttribute('lang', 'zh-Hans');
+    expect(await page.evaluate(() => sessionStorage.localeWrites)).toBe('2');
+  });
+
+  test('减少动态效果时指南和术语页不进行平滑滚动', async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    for (const path of ['/Guides/Asexual-Comprehensive-Guide', '/zh-hant/Glossaries/SOGIESC-Glossary']) {
+      await page.goto(path);
+      await dismissMobileDeviceTipIfOpen(page);
+      await expect(page.locator('html')).toHaveCSS('scroll-behavior', 'auto');
+    }
+    await page.locator('.term-related-link').first().click();
+    await expect(page.locator('.term-card--highlighted')).toBeFocused();
+    await expect(page.locator('.term-card--highlighted')).toBeInViewport();
   });
 
   test('Analysis page supports category filters, detail modal, and reference reveal', async ({
@@ -223,6 +260,7 @@ test.describe('Core Site, Navigation, i18n, Theme, and Static Content Pages', ()
     const hosts = ['127.0.0.1', 'localhost', '[::1]'];
     await page.route('**/*', async (route) => {
       const url = new URL(route.request().url());
+      if (url.hostname === 'fonts.googleapis.com') return route.fallback();
       if (!hosts.includes(url.hostname)) return route.abort();
       const local = new URL(baseURL!);
       local.pathname = url.pathname;

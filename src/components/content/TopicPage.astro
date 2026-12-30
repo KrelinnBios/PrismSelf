@@ -28,12 +28,12 @@ const { Content } = await render(entry);
   showSupport={false}
   pageCss={data.customCss}
 >
-  <div class="typora-export-content">
+  <main class="typora-export-content">
     <div id="write">
       <TraditionalWrapper locale={locale}>
         <Content />
       </TraditionalWrapper>
       <SupportCta locale={locale} variant="embedded" />
     </div>
-  </div>
+  </main>
 </ContentLayout>

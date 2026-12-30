@@ -1,6 +1,7 @@
 import { readFile } from 'node:fs/promises';
-import { expect, test, type Page } from '@playwright/test';
+import { expect, type Page } from '@playwright/test';
 import {
+  test,
   attachErrorTrackers,
   dismissMobileDeviceTipIfOpen,
   expectNoHorizontalOverflow,
@@ -17,10 +18,46 @@ async function downloadReport(page: Page, selector: string) {
   expect(png.readUInt32BE(16)).toBe(1960);
   const height = png.readUInt32BE(20);
   expect(height).toBeGreaterThan(1000);
-  return height;
+  return png;
 }
 
 test.describe('Interactive Features: Bingos, Scales, and Tools', () => {
+  test('离开量表和工具后立即清理草稿，后退不恢复，保留其他存储', async ({ page }) => {
+    const tracker = attachErrorTrackers(page);
+    for (const [path, field, key] of [
+      ['/Scales/Asexual-Spectrum-Scale', 'select', 'asexualQuizAnswers'],
+      ['/zh-hant/Tools/Relationship-Needs-Menu', '#profileName', 'prismself.relationship-needs-menu.v1'],
+      ['/Tools/Self-Intro-Card', '#nickname', 'prismself-self-intro-card'],
+    ]) {
+      await page.goto(path);
+      await dismissMobileDeviceTipIfOpen(page);
+      const input = page.locator(field).first();
+      if (field === 'select') await input.selectOption({ index: 1 });
+      else await input.fill('草稿测试');
+      const value = await input.inputValue();
+      expect(value).not.toBe('');
+      await expect.poll(() => page.evaluate((k) => sessionStorage.getItem(k), key)).toContain(value);
+      await page.evaluate(() => {
+        sessionStorage.setItem('unrelated', 'keep');
+        localStorage.setItem('prismself.bingo.gender.v1', '{}');
+      });
+      await page.reload();
+      await expect(input).toHaveValue(value);
+      expect(await page.evaluate((k) => sessionStorage.getItem(k), key)).toBeTruthy();
+      await page.locator('.prism-back-home').click();
+      await expect(page.locator('#cardSearch')).toBeVisible();
+      expect(await page.evaluate((k) => sessionStorage.getItem(k), key)).toBeNull();
+      expect(await page.evaluate(() => sessionStorage.getItem('unrelated'))).toBe('keep');
+      expect(await page.evaluate(() => localStorage.getItem('prismself.bingo.gender.v1'))).toBe('{}');
+      await page.goBack();
+      await expect(page.locator('astro-island[ssr]')).toHaveCount(0);
+      await expect(input).toHaveValue('');
+      await page.goForward();
+      await expect(page.locator('#cardSearch')).toBeVisible();
+    }
+    expect(tracker.getErrors()).toEqual([]);
+  });
+
   test('共鸣刻度忽略异常缓存并保留有效格子，浅色和深色均能导出', async ({ page }) => {
     test.setTimeout(60_000);
     const tracker = attachErrorTrackers(page);
@@ -29,6 +66,7 @@ test.describe('Interactive Features: Bingos, Scales, and Tools', () => {
     const key = 'prismself.bingo.aro-ace.v1';
     await page.evaluate((k) => localStorage.setItem(k, 'null'), key);
     await page.reload();
+    await dismissMobileDeviceTipIfOpen(page);
     const cells = page.locator('.cell');
     await expect(cells).toHaveCount(60);
     await cells.first().press('Enter');
@@ -133,6 +171,7 @@ test.describe('Interactive Features: Bingos, Scales, and Tools', () => {
         });
       });
 
+      await expect(page.locator('#globalProgressText')).toContainText('45/45');
       await page.locator('#calculateButton').click();
       const resultRegion = page.locator('[data-scale-result="true"]');
       await expect(resultRegion).toBeVisible();
@@ -175,9 +214,11 @@ test.describe('Interactive Features: Bingos, Scales, and Tools', () => {
         select.dispatchEvent(new Event('change', { bubbles: true }));
       }
     });
+    await expect(page.locator('#globalProgressText')).toContainText('45/45');
     await page.locator('#calculateButton').click();
     await expect(page.locator('#radarChart')).toBeVisible();
     const narrow = await downloadReport(page, '#saveImageButton');
+    expect(await page.evaluate(() => sessionStorage.getItem('genderQuizAnswersV2'))).toBeTruthy();
     await expectNoHorizontalOverflow(page);
     await page.setViewportSize({ width: 1280, height: 800 });
     await page.reload();
@@ -185,8 +226,93 @@ test.describe('Interactive Features: Bingos, Scales, and Tools', () => {
     await page.locator('#calculateButton').click();
     await expect(page.locator('#radarChart')).toBeVisible();
     const wide = await downloadReport(page, '#saveImageButton');
-    expect(Math.abs(narrow - wide)).toBeLessThanOrEqual(2);
+    expect(Math.abs(narrow.readUInt32BE(20) - wide.readUInt32BE(20))).toBeLessThanOrEqual(2);
     expect(tracker.getErrors()).toEqual([]);
+  });
+
+  test('键盘提交后聚焦标题，最早可下载的雷达图与无动画最终图一致', async ({ page }) => {
+    test.setTimeout(60_000);
+    const tracker = attachErrorTrackers(page);
+    await page.emulateMedia({ reducedMotion: 'no-preference' });
+    await page.goto('/Scales/Gender-Exploration-Scale');
+    await dismissMobileDeviceTipIfOpen(page);
+    await page.locator('form select').evaluateAll((selects) => {
+      (selects as HTMLSelectElement[]).forEach((select, i) => {
+        select.selectedIndex = 1 + (i % (select.options.length - 1));
+        select.dispatchEvent(new Event('change', { bubbles: true }));
+      });
+    });
+    await expect(page.locator('#globalProgressText')).toContainText('45/45');
+    const save = page.locator('#saveImageButton');
+    const title = page.locator('.result-report-title');
+    const submit = page.locator('#calculateButton');
+    await submit.focus();
+    await page.keyboard.press('Enter');
+    await expect(title).toBeFocused();
+    const first = await downloadReport(page, '#saveImageButton');
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await expect(page.locator('html')).toHaveCSS('scroll-behavior', 'auto');
+    await submit.press('Enter');
+    await expect(title).toBeFocused();
+    await expect(title).toBeInViewport();
+    await expect(save).toBeEnabled();
+    const final = await downloadReport(page, '#saveImageButton');
+    expect(first.equals(final)).toBe(true);
+    expect(tracker.getErrors()).toEqual([]);
+  });
+
+  test('繁体自定义议题有输入标签，长标题不会挤出状态和删除按钮', async ({ page }) => {
+    await page.goto('/zh-hant/Tools/Relationship-Needs-Menu');
+    await dismissMobileDeviceTipIfOpen(page);
+    await expect(page.locator('#customList')).toContainText('還沒有自定義議題');
+    const input = page.getByRole('textbox', { name: '自定義議題' });
+    await input.fill('W'.repeat(80));
+    await input.press('Enter');
+    await expect(page.locator('.custom-empty')).toHaveCount(0);
+    for (const width of [320, 390, 768, 1280]) {
+      await page.setViewportSize({ width, height: 844 });
+      await expectNoHorizontalOverflow(page);
+      const bounds = await page.locator('.custom-item').evaluate((item) => {
+        const title = item.querySelector('.item-title')!.getBoundingClientRect();
+        const status = item.querySelector('.status-group')!.getBoundingClientRect();
+        const remove = item.querySelector('.delete-custom')!.getBoundingClientRect();
+        return title.right <= remove.left + 1 && remove.right <= innerWidth && status.right <= innerWidth;
+      });
+      expect(bounds).toBe(true);
+    }
+    await page.locator('.delete-custom').click();
+    await expect(page.locator('.custom-empty')).toBeVisible();
+  });
+
+  test('批量导出中清空，已生成的旧图片不再触发下载或覆盖提示', async ({ page }) => {
+    await page.goto('/Tools/Relationship-Needs-Menu');
+    await dismissMobileDeviceTipIfOpen(page);
+    for (const index of [0, 1, 2]) {
+      await page.locator('.topic-card').nth(index).locator('.status-choice.need').first().click();
+    }
+    // 暂停第二张图片的编码回调，精确控制清空时机。
+    const pending = await page.evaluateHandle(() => {
+      const state = { downloads: 0, resume: null as (() => void) | null };
+      const encode = HTMLCanvasElement.prototype.toBlob;
+      HTMLCanvasElement.prototype.toBlob = function (callback, ...args) {
+        encode.call(this, (blob) => {
+          if (state.downloads === 1) state.resume = () => callback(blob);
+          else callback(blob);
+        }, ...args);
+      };
+      HTMLAnchorElement.prototype.click = function () {
+        if (this.download) state.downloads++;
+      };
+      return state;
+    });
+    await page.locator('#exportButton').click();
+    await expect.poll(() => pending.evaluate((s) => Boolean(s.resume))).toBe(true);
+    page.once('dialog', (dialog) => dialog.accept());
+    await page.locator('#resetButton').click();
+    await pending.evaluate((s) => s.resume!());
+    await expect(page.locator('#exportButton')).toBeEnabled();
+    await expect(page.locator('#toast')).toHaveText('已清空这份菜单');
+    expect(await pending.evaluate((s) => s.downloads)).toBe(1);
   });
 
   test('Relationship-Needs-Menu supports status selection, custom items CRUD, and reload draft', async ({
@@ -231,6 +357,78 @@ test.describe('Interactive Features: Bingos, Scales, and Tools', () => {
     await page.locator('#customInput').press('Enter');
     await expect(page.locator('#customList')).not.toContainText('尚未添加的议题');
 
+    expect(tracker.getErrors()).toEqual([]);
+  });
+
+  test('头像异步解码遇到重置、换图和读取失败时不会恢复旧头像', async ({ page }) => {
+    const tracker = attachErrorTrackers(page);
+    await page.goto('/Tools/Self-Intro-Card');
+    await dismissMobileDeviceTipIfOpen(page);
+    const input = page.locator('#avatarInput');
+    const status = page.locator('#avatarStatus');
+    const canvas = page.locator('#cardCanvas');
+    await expect(canvas).not.toHaveAttribute('aria-label', '');
+    const pixels = () => canvas.evaluate((el: HTMLCanvasElement) => el.toDataURL());
+    const blank = await pixels();
+    const file = { name: 'avatar.png', mimeType: 'image/png', buffer: Buffer.from(blank.split(',')[1], 'base64') };
+    const queue = await page.evaluateHandle(() => {
+      const encode = HTMLCanvasElement.prototype.toBlob;
+      const callbacks: Array<() => void> = [];
+      HTMLCanvasElement.prototype.toBlob = function (callback, ...args) {
+        encode.call(this, (blob) => callbacks.push(() => callback(blob)), ...args);
+      };
+      return callbacks;
+    });
+    await input.setInputFiles(file);
+    await expect.poll(() => queue.evaluate((q) => q.length)).toBe(1);
+    await expect(page.locator('#exportButton')).toBeDisabled();
+    page.once('dialog', (dialog) => dialog.accept());
+    await page.locator('#resetButton').click();
+    await queue.evaluate((q) => q.shift()!());
+    await expect(status).toHaveText('未选择头像');
+    await expect(page.locator('#exportButton')).toBeEnabled();
+    await input.setInputFiles(file);
+    await expect.poll(() => queue.evaluate((q) => q.length)).toBe(1);
+    await input.setInputFiles({ ...file, name: 'new.png' });
+    await expect.poll(() => queue.evaluate((q) => q.length)).toBe(2);
+    await queue.evaluate((q) => q.pop()!());
+    await expect(status).toHaveText('new.png');
+    await queue.evaluate((q) => q.shift()!());
+    await expect.poll(async () => (await pixels()) !== blank).toBe(true);
+    await expect(status).toHaveText('new.png');
+    await input.setInputFiles({ ...file, buffer: Buffer.from('invalid') });
+    await expect(status).toContainText('头像读取失败');
+    await expect.poll(async () => (await pixels()) === blank).toBe(true);
+    expect(tracker.getErrors()).toEqual([]);
+  });
+
+  test('自由摆放短按不打开菜单，长按可打开，Escape 返回图片', async ({ page, isMobile }) => {
+    const tracker = attachErrorTrackers(page);
+    await page.goto('/Tools/Self-Intro-Card');
+    await dismissMobileDeviceTipIfOpen(page);
+    const buffer = await page.locator('#cardCanvas').evaluate((el: HTMLCanvasElement) =>
+      el.toDataURL().split(',')[1],
+    );
+    await page.locator('#imageInput').setInputFiles({
+      name: 'tile.png', mimeType: 'image/png', buffer: Buffer.from(buffer, 'base64'),
+    });
+    await expect(page.locator('.intro-image')).toHaveCount(1);
+    await page.locator('label:has(input[value="manual"])').click();
+    const tile = page.locator('.intro-board-thumb');
+    const menu = page.locator('.intro-image-menu');
+    await expect(tile).toBeVisible();
+    if (isMobile) await tile.tap();
+    else await tile.click();
+    await expect(tile).toHaveClass(/is-selected/);
+    // 比长按阈值多等一帧以上，以便观察错误延迟弹出的菜单。
+    await page.waitForTimeout(650);
+    await expect(menu).toHaveCount(0);
+    await tile.dispatchEvent('pointerdown', { pointerType: 'touch', clientX: 80, clientY: 100 });
+    await expect(menu).toBeVisible();
+    await tile.dispatchEvent('pointerup', { pointerType: 'touch' });
+    await page.keyboard.press('Escape');
+    await expect(menu).toHaveCount(0);
+    await expect(tile).toBeFocused();
     expect(tracker.getErrors()).toEqual([]);
   });
 

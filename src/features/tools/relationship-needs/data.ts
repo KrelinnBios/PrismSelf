@@ -53,6 +53,8 @@ export interface RelationshipMenuBundle {
     customSectionTitle: string;
     customSectionSubtitle: string;
     customInputPlaceholder: string;
+    customInputLabel: string;
+    customEmptyText: string;
     customAddButton: string;
     customModuleTitle: string;
     customModuleSubtitle: string;
@@ -129,6 +131,8 @@ const BASE_COPY: RelationshipMenuBundle['copy'] = {
   customSectionTitle: '你们自己的议题',
   customSectionSubtitle: '关系没有统一模板。这里可以补充尚未列出的期待、安排与边界。',
   customInputPlaceholder: '例如：是否一起养宠物',
+  customInputLabel: '自定义议题',
+  customEmptyText: '还没有自定义议题。可以添加只有你们才会遇到的安排、边界或期待。',
   customAddButton: '添加议题',
   customModuleTitle: '你们自己的议题',
   customModuleSubtitle: '自定义期待 · 安排 · 边界',

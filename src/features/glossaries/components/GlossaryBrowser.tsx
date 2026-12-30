@@ -128,7 +128,7 @@ export function GlossaryBrowser({ categories, terms, labels }: Props) {
     requestAnimationFrame(() => {
       const el = document.getElementById(`term-${id}`);
       if (el) {
-        el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        el.scrollIntoView({ block: 'center' });
         el.focus({ preventScroll: true });
       }
     });
@@ -150,7 +150,7 @@ export function GlossaryBrowser({ categories, terms, labels }: Props) {
         setQuery('');
         setHighlightedId(id);
         requestAnimationFrame(() => {
-          document.getElementById(`term-${id}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          document.getElementById(`term-${id}`)?.scrollIntoView({ block: 'center' });
         });
       }
     };

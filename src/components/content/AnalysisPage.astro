@@ -32,7 +32,7 @@ const localizedDetails = deepLocalize(data.details, locale);
 >
   {data.customCss && <style slot="head" set:html={data.customCss} />}
 
-  <div class="container">
+  <main class="container">
     <div class="header" set:html={locHtml(data.headerHtml)} />
 
     <div class="controls" id="filterControls">
@@ -118,7 +118,7 @@ const localizedDetails = deepLocalize(data.details, locale);
     }
 
     <SupportCta locale={locale} variant="embedded" />
-  </div>
+  </main>
 
   <AnalysisInteractive
     client:load

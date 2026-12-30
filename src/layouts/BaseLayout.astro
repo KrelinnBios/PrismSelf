@@ -1,6 +1,8 @@
 ---
 import '@/styles/global.css';
 import SupportDialog from '@/components/shared/SupportDialog.astro';
+import { SCALE_REGISTRY } from '@/features/scales/registry';
+import { TOOL_REGISTRY } from '@/features/tools/registry';
 import { localizePath } from '@/i18n/paths';
 import type { Locale } from '@/i18n/types';
 import { resolvePageSeo, type StructuredDataType } from '@/lib/seo/metadata';
@@ -37,6 +39,10 @@ const {
   pageCss,
 } = Astro.props;
 
+const drafts = [...SCALE_REGISTRY, ...TOOL_REGISTRY];
+const activeDraft = drafts.find((entry) => entry.originalPath === path)?.storageKey;
+const otherDrafts = drafts.filter((entry) => entry.storageKey !== activeDraft).map((entry) => entry.storageKey);
+
 const seo = resolvePageSeo({
   path,
   title,
@@ -57,10 +63,43 @@ const fontHref = includeSerifFont
 <!doctype html>
 <html lang={locale} class={htmlClass || undefined}>
   <head>
+    <meta charset="UTF-8" />
+    <script define:vars={{ otherDrafts, activeDraft: activeDraft ?? null }}>
+      (() => {
+        // 在水合、字体请求和统计脚本之前清除其他页面的草稿。当前页由刷新恢复逻辑处理。
+        const clearOtherDrafts = () => {
+          try {
+            for (const key of otherDrafts) sessionStorage.removeItem(key);
+          } catch {}
+        };
+        clearOtherDrafts();
+        window.addEventListener('pageshow', (event) => {
+          if (event.persisted) clearOtherDrafts();
+        });
+
+        // 支持 Navigation API 时也覆盖离站导航。只在实际离开后清理，保留刷新和取消导航。
+        if (!activeDraft || !('navigation' in window) || !window.navigation) return;
+        let departure;
+        window.navigation.addEventListener('navigate', (event) => {
+          // 下载也会触发 navigate，但不离开文档，不能让下一次刷新误删草稿。
+          departure =
+            event.navigationType !== 'reload' &&
+            !event.destination.sameDocument &&
+            event.downloadRequest == null
+              ? event.signal
+              : null;
+        });
+        window.addEventListener('pagehide', (event) => {
+          if (event.persisted || (departure && !departure.aborted)) {
+            try { sessionStorage.removeItem(activeDraft); } catch {}
+          }
+          departure = null;
+        });
+      })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href={fontHref} />
-    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <script is:inline>
       (() => {

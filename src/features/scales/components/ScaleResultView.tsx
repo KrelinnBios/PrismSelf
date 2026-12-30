@@ -1,5 +1,5 @@
 import type { RefObject } from 'react';
-import type { ScaleComputedResult, ScaleDefinition, ScaleRunnerCopy } from '../types';
+import type { ScaleComputedResult, ScaleDefinition, ScaleRadarConfig, ScaleRunnerCopy } from '../types';
 import ScaleRadarChart from './ScaleRadarChart';
 
 interface ScaleResultViewProps {
@@ -13,6 +13,7 @@ interface ScaleResultViewProps {
     button: string;
   };
   resultRef: RefObject<HTMLDivElement | null>;
+  onRadarReady: (config: ScaleRadarConfig) => void;
 }
 
 export default function ScaleResultView({
@@ -22,6 +23,7 @@ export default function ScaleResultView({
   radarEmptyText,
   supportCopy,
   resultRef,
+  onRadarReady,
 }: ScaleResultViewProps) {
   const detailedSlotId = definition.resultSlots.some((s) => s.id === 'deepPersonalAnalysis')
     ? 'deepPersonalAnalysis'
@@ -41,7 +43,7 @@ export default function ScaleResultView({
         hidden={!result}
         style={{ display: result ? 'block' : 'none' }}
       >
-        <h2 className="result-report-title">{definition.resultTitle}</h2>
+        <h2 className="result-report-title" tabIndex={-1}>{definition.resultTitle}</h2>
 
         {result && (
           <>
@@ -62,7 +64,7 @@ export default function ScaleResultView({
               <div className="radar-container">
                 {result.radar ? (
                   <div className="radar-wrapper">
-                    <ScaleRadarChart config={result.radar} ariaLabel={copy.radarAriaLabel} />
+                    <ScaleRadarChart config={result.radar} ariaLabel={copy.radarAriaLabel} onReady={onRadarReady} />
                   </div>
                 ) : (
                   <p className="radar-empty">{radarEmptyText}</p>

@@ -1016,6 +1016,10 @@ body:not(.home-page) :is(.theme-toggle, .prism-back-home, .toc-toggle-btn):is(:h
 }
 
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
   .theme-toggle,
   .prism-back-home,
   .toc-toggle-btn {

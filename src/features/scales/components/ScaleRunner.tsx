@@ -7,7 +7,7 @@ import {
   saveSessionDraft,
 } from '@/lib/storage/session-draft';
 import { computeScaleResult, type ScaleEnginePayloads, type ScaleSlug } from '../engines';
-import type { ScaleComputedResult, ScaleDefinition, ScaleRunnerCopy } from '../types';
+import type { ScaleComputedResult, ScaleDefinition, ScaleRadarConfig, ScaleRunnerCopy } from '../types';
 import ScaleResultView from './ScaleResultView';
 
 interface ScaleRunnerProps<S extends ScaleSlug = ScaleSlug> {
@@ -36,6 +36,8 @@ export default function ScaleRunner<S extends ScaleSlug>({
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [expandedQuestionId, setExpandedQuestionId] = useState<string | null>(null);
   const [result, setResult] = useState<ScaleComputedResult | null>(null);
+  const [readyRadar, setReadyRadar] = useState<ScaleRadarConfig | null>(null);
+  const canExport = Boolean(result && (!result.radar || result.radar === readyRadar));
   const [exporting, setExporting] = useState(false);
 
   const formRef = useRef<HTMLFormElement | null>(null);
@@ -132,8 +134,8 @@ export default function ScaleRunner<S extends ScaleSlug>({
             `select[name="${q.id}"]`,
           );
           if (selectEl) {
-            selectEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
-            selectEl.focus();
+            selectEl.focus({ preventScroll: true });
+            selectEl.scrollIntoView({ block: 'center' });
           }
           return;
         }
@@ -141,11 +143,13 @@ export default function ScaleRunner<S extends ScaleSlug>({
     }
 
     const computed = computeScaleResult(slug, answers, enginePayload, phraseMap);
+    setReadyRadar(null);
     setResult(computed);
 
     requestAnimationFrame(() => {
       const resultEl = resultRef.current;
-      if (!resultEl) return;
+      if (!resultEl || resultEl.hidden) return;
+      resultEl.querySelector<HTMLElement>('.result-report-title')?.focus({ preventScroll: true });
       const toolbar = progressBarRef.current;
       const toolbarStyle = toolbar ? getComputedStyle(toolbar) : null;
       const offset =
@@ -153,8 +157,7 @@ export default function ScaleRunner<S extends ScaleSlug>({
           ? toolbar.getBoundingClientRect().height + 16
           : 16;
       const top = Math.max(0, window.scrollY + resultEl.getBoundingClientRect().top - offset);
-      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      window.scrollTo({ top, left: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+      window.scrollTo({ top, left: 0 });
     });
   };
 
@@ -168,13 +171,13 @@ export default function ScaleRunner<S extends ScaleSlug>({
       includeSession: true,
       legacyLocalKeys: definition.legacyStorageKeys,
     });
-    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+    document.querySelector<HTMLElement>('main h1')?.focus({ preventScroll: true });
+    window.scrollTo({ top: 0 });
   };
 
   const handleExport = async () => {
     const el = resultRef.current;
-    if (!result || !el || exporting) return;
+    if (!canExport || !el || exporting) return;
     const revision = answerRevision.current;
     setExporting(true);
     try {
@@ -194,7 +197,7 @@ export default function ScaleRunner<S extends ScaleSlug>({
   };
 
   return (
-    <>
+    <main>
       <div className="global-progress" ref={progressBarRef}>
         <p className="progress" id="globalProgressText">
           {runnerCopy.progressLabel}：{answeredCount}/{definition.totalQuestions}
@@ -208,12 +211,13 @@ export default function ScaleRunner<S extends ScaleSlug>({
         </div>
       </div>
 
-      <h1>{definition.title}</h1>
+      <h1 tabIndex={-1}>{definition.title}</h1>
 
       <div className="intro" dangerouslySetInnerHTML={{ __html: definition.introHtml }} />
 
       <form
         id={definition.formId}
+        autoComplete="off"
         className="scale-form"
         data-scale-form="true"
         ref={formRef}
@@ -310,7 +314,7 @@ export default function ScaleRunner<S extends ScaleSlug>({
             type="button"
             id="saveImageButton"
             className="btn-secondary save-image-btn"
-            disabled={exporting || !result}
+            disabled={exporting || !canExport}
             onClick={handleExport}
           >
             {exporting ? runnerCopy.exportingLabel : definition.actions.exportLabel}
@@ -325,7 +329,8 @@ export default function ScaleRunner<S extends ScaleSlug>({
         radarEmptyText={radarEmptyText}
         supportCopy={supportCopy}
         resultRef={resultRef}
+        onRadarReady={setReadyRadar}
       />
-    </>
+    </main>
   );
 }

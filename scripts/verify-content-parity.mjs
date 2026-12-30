@@ -79,6 +79,9 @@ function main() {
 
       const title = cleanText(doc.querySelector('title')?.textContent);
       const h1 = cleanText(doc.querySelector('h1')?.textContent);
+      if (doc.querySelectorAll('main, [role="main"]').length !== 1) {
+        failures.push(`[${locale}] ${routePath}: expected exactly one main landmark`);
+      }
       if (!title) failures.push(`[${locale}] ${routePath}: empty <title>`);
       if (!h1) failures.push(`[${locale}] ${routePath}: missing/empty <h1>`);
 

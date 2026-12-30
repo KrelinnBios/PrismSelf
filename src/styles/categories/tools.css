@@ -965,9 +965,8 @@ details.topic-card:not([open]) summary.topic-head {
   box-shadow: 0 0 0 3px var(--prism-input-focus-ring);
 }
 
-.custom-list:empty::before {
-  content: "还没有自定义议题。可以添加只有你们才会遇到的安排、边界或期待。";
-  display: block;
+.custom-empty {
+  margin: 0;
   padding: 16px;
   border: 1px dashed var(--line);
   border-radius: 12px;
@@ -983,6 +982,11 @@ details.topic-card:not([open]) summary.topic-head {
   align-items: center;
   padding: 12px 0;
   border-bottom: 1px solid var(--line);
+}
+
+.custom-item .item-title {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .custom-item:last-child {
@@ -1211,7 +1215,7 @@ details.topic-card:not([open]) summary.topic-head {
   }
 
   .custom-item {
-    grid-template-columns: 1fr auto;
+    grid-template-columns: minmax(0, 1fr) auto;
   }
 
   .custom-item .status-group {

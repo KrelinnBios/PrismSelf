@@ -144,7 +144,7 @@ export default function SelfIntroCardApp({ bundle }: { bundle: SelfIntroBundle }
   });
 
   const [avatarImage, setAvatarImage] = useState<HTMLCanvasElement | null>(null);
-  const [avatarUrl, setAvatarUrl] = useState<string | null>(null);
+  const [readingAvatar, setReadingAvatar] = useState(false);
   const [avatarLabel, setAvatarLabel] = useState<string>(bundle.avatarUnselectedText);
   const [avatarHasFileName, setAvatarHasFileName] = useState(false);
 
@@ -195,7 +195,8 @@ export default function SelfIntroCardApp({ bundle }: { bundle: SelfIntroBundle }
   const pendingFocusIdRef = useRef<string | null>(null);
   const draftReadyRef = useRef(false);
   const drawCardNowRef = useRef<() => void>(() => {});
-  const avatarUrlRef = useRef<string | null>(null);
+  const avatarRevision = useRef(0);
+  const holdTimer = useRef<number | null>(null);
   const imageUrlsRef = useRef<string[]>([]);
 
   const aliasLookup = useMemo(() => buildAliasLookup(bundle.knownFontEntries), [bundle.knownFontEntries]);
@@ -288,16 +289,20 @@ export default function SelfIntroCardApp({ bundle }: { bundle: SelfIntroBundle }
     [fields.cardFont, fields.cardFontEn],
   );
 
-  // Keep refs synced for unmount objectURL cleanup
-  useEffect(() => {
-    avatarUrlRef.current = avatarUrl;
-  }, [avatarUrl]);
+  const cancelHold = useCallback(() => {
+    if (holdTimer.current !== null) window.clearTimeout(holdTimer.current);
+    holdTimer.current = null;
+  }, []);
+
+  // 切换排列模式或离开页面时，旧缩略图的长按任务必须失效。
+  useEffect(() => cancelHold, [cancelHold, imageLayout]);
+
   useEffect(() => {
     imageUrlsRef.current = images.map((item) => item.url);
   }, [images]);
   useEffect(() => {
     return () => {
-      if (avatarUrlRef.current) URL.revokeObjectURL(avatarUrlRef.current);
+      avatarRevision.current += 1;
       for (const u of imageUrlsRef.current) URL.revokeObjectURL(u);
     };
   }, []);
@@ -594,18 +599,25 @@ export default function SelfIntroCardApp({ bundle }: { bundle: SelfIntroBundle }
   const handleAvatarChange = async (event: React.ChangeEvent<HTMLInputElement>) => {
     const file = event.target.files?.[0];
     if (!file) return;
+    event.target.value = '';
+    const revision = ++avatarRevision.current;
+    setReadingAvatar(true);
+    setAvatarImage(null);
+    setAvatarLabel(bundle.statusMessages.readingImages);
+    setAvatarHasFileName(false);
     try {
       const { image, url } = await loadResizedLocalImage(file);
-      if (avatarUrl) URL.revokeObjectURL(avatarUrl);
+      // 头像只使用解码后的画布，不需要保留缩略图 URL。
+      URL.revokeObjectURL(url);
+      if (revision !== avatarRevision.current) return;
       setAvatarImage(image);
-      setAvatarUrl(url);
       setAvatarLabel(file.name);
       setAvatarHasFileName(true);
     } catch {
-      setAvatarLabel(bundle.avatarLoadErrorText);
-      setAvatarHasFileName(false);
+      if (revision === avatarRevision.current) setAvatarLabel(bundle.avatarLoadErrorText);
+    } finally {
+      if (revision === avatarRevision.current) setReadingAvatar(false);
     }
-    event.target.value = '';
   };
 
   const handleImagesChange = async (event: React.ChangeEvent<HTMLInputElement>) => {
@@ -663,6 +675,16 @@ export default function SelfIntroCardApp({ bundle }: { bundle: SelfIntroBundle }
     [imageLayout, images],
   );
 
+  const startHold = (event: React.PointerEvent, item: IntroImageItem) => {
+    cancelHold();
+    if (event.pointerType === 'mouse') return;
+    const { clientX: x, clientY: y } = event;
+    holdTimer.current = window.setTimeout(() => {
+      holdTimer.current = null;
+      setContextMenu({ item, x, y, opener: () => focusTileOf(item.id) });
+    }, 550);
+  };
+
   // Re-focus queued tile after state re-render
   useEffect(() => {
     if (!pendingFocusIdRef.current) return;
@@ -692,7 +714,7 @@ export default function SelfIntroCardApp({ bundle }: { bundle: SelfIntroBundle }
   const stackImage = (item: IntroImageItem, to: number, label: string) => {
     const top = images.length - 1;
     const target = Math.min(Math.max(to, 0), top);
-    const from = images.indexOf(item);
+    const from = images.findIndex((image) => image.id === item.id);
     if (from === -1 || from === target) {
       setStatusMessage(
         (target === top ? bundle.statusMessages.alreadyTop : bundle.statusMessages.alreadyBottom).replace(
@@ -812,6 +834,7 @@ export default function SelfIntroCardApp({ bundle }: { bundle: SelfIntroBundle }
     };
 
     const endInteraction = (cancelled: boolean) => {
+      cancelHold();
       const act = activeInteractionRef.current;
       if (!act) return;
       activeInteractionRef.current = null;
@@ -843,7 +866,7 @@ export default function SelfIntroCardApp({ bundle }: { bundle: SelfIntroBundle }
       window.removeEventListener('pointerup', onUp);
       window.removeEventListener('pointercancel', onCancel);
     };
-  }, [bundle.statusMessages]);
+  }, [bundle.statusMessages, cancelHold]);
 
   const handleExport = async () => {
     const canvas = canvasRef.current;
@@ -879,6 +902,12 @@ export default function SelfIntroCardApp({ bundle }: { bundle: SelfIntroBundle }
 
   const handleReset = () => {
     if (!window.confirm(bundle.statusMessages.resetConfirm)) return;
+    cancelHold();
+    setContextMenu(null);
+    activeInteractionRef.current = null;
+    draggingItemRef.current = null;
+    avatarRevision.current += 1;
+    setReadingAvatar(false);
     setFields((prev) => ({
       ...DEFAULT_FIELDS,
       customBackground: prev.customBackground,
@@ -897,9 +926,7 @@ export default function SelfIntroCardApp({ bundle }: { bundle: SelfIntroBundle }
     for (const item of images) URL.revokeObjectURL(item.url);
     setImages([]);
     if (imageInputRef.current) imageInputRef.current.value = '';
-    if (avatarUrl) URL.revokeObjectURL(avatarUrl);
     setAvatarImage(null);
-    setAvatarUrl(null);
     if (avatarInputRef.current) avatarInputRef.current.value = '';
     setAvatarLabel(bundle.avatarUnselectedText);
     setAvatarHasFileName(false);
@@ -1430,6 +1457,7 @@ export default function SelfIntroCardApp({ bundle }: { bundle: SelfIntroBundle }
                 id="avatarInput"
                 type="file"
                 accept="image/*"
+                disabled={isExporting}
                 aria-label={bundle.avatarUploadAria}
                 aria-describedby="avatarStatus"
                 onChange={handleAvatarChange}
@@ -1676,13 +1704,6 @@ export default function SelfIntroCardApp({ bundle }: { bundle: SelfIntroBundle }
             >
               {imageLayout === 'manual' && images.length && k > 0
                 ? renderResult.placements.map((pl) => {
-                    let holdTimer = 0;
-                    const cancelHold = () => {
-                      if (holdTimer) {
-                        window.clearTimeout(holdTimer);
-                        holdTimer = 0;
-                      }
-                    };
                     return (
                       <div
                         key={pl.item.id}
@@ -1697,19 +1718,7 @@ export default function SelfIntroCardApp({ bundle }: { bundle: SelfIntroBundle }
                           height: `${pl.h * k}px`,
                         }}
                         onPointerDown={(event) => {
-                          if (event.pointerType !== 'mouse') {
-                            const px = event.clientX;
-                            const py = event.clientY;
-                            holdTimer = window.setTimeout(() => {
-                              holdTimer = 0;
-                              setContextMenu({
-                                item: pl.item,
-                                x: px,
-                                y: py,
-                                opener: () => focusTileOf(pl.item.id),
-                              });
-                            }, 550);
-                          }
+                          startHold(event, pl.item);
                           setSelectedItemId(pl.item.id);
                           const spot = renderResult.autoSpots.get(pl.item) ?? { x: 0, y: 0 };
                           const startPos = pl.item.pos ?? { x: spot.x, y: spot.y };
@@ -1853,13 +1862,6 @@ export default function SelfIntroCardApp({ bundle }: { bundle: SelfIntroBundle }
             >
               {imageLayout !== 'manual'
                 ? images.map((item, index) => {
-                    let holdTimer = 0;
-                    const cancelHold = () => {
-                      if (holdTimer) {
-                        window.clearTimeout(holdTimer);
-                        holdTimer = 0;
-                      }
-                    };
                     return (
                       <div
                         key={item.id}
@@ -1871,19 +1873,7 @@ export default function SelfIntroCardApp({ bundle }: { bundle: SelfIntroBundle }
                           .replace('{index}', String(index + 1))
                           .replace('{name}', item.name)}
                         onPointerDown={(event) => {
-                          if (event.pointerType !== 'mouse') {
-                            const px = event.clientX;
-                            const py = event.clientY;
-                            holdTimer = window.setTimeout(() => {
-                              holdTimer = 0;
-                              setContextMenu({
-                                item,
-                                x: px,
-                                y: py,
-                                opener: () => focusTileOf(item.id),
-                              });
-                            }, 550);
-                          }
+                          startHold(event, item);
                         }}
                         onPointerMove={cancelHold}
                         onPointerUp={cancelHold}
@@ -1987,7 +1977,7 @@ export default function SelfIntroCardApp({ bundle }: { bundle: SelfIntroBundle }
                 className="button primary"
                 id="exportButton"
                 type="button"
-                disabled={isBusyReading || isExporting}
+                disabled={readingAvatar || isBusyReading || isExporting}
                 onClick={handleExport}
               >
                 {isExporting ? bundle.statusMessages.generating : bundle.exportButtonText}
@@ -2059,7 +2049,7 @@ export default function SelfIntroCardApp({ bundle }: { bundle: SelfIntroBundle }
                     role="menuitem"
                     onClick={() => {
                       const targetItem = contextMenu.item;
-                      const idx = images.indexOf(targetItem);
+                      const idx = images.findIndex((image) => image.id === targetItem.id);
                       setContextMenu(null);
                       stackImage(targetItem, idx + 1, bundle.statusMessages.labelBringForward);
                     }}
@@ -2071,7 +2061,7 @@ export default function SelfIntroCardApp({ bundle }: { bundle: SelfIntroBundle }
                     role="menuitem"
                     onClick={() => {
                       const targetItem = contextMenu.item;
-                      const idx = images.indexOf(targetItem);
+                      const idx = images.findIndex((image) => image.id === targetItem.id);
                       setContextMenu(null);
                       stackImage(targetItem, idx - 1, bundle.statusMessages.labelSendBackward);
                     }}

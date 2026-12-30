@@ -16,6 +16,7 @@ Chart.register(RadarController, RadialLinearScale, PointElement, LineElement, Fi
 interface ScaleRadarChartProps {
   config: ScaleRadarConfig;
   ariaLabel: string;
+  onReady: (config: ScaleRadarConfig) => void;
 }
 
 function cssColor(name: string, fallback: string): string {
@@ -23,7 +24,7 @@ function cssColor(name: string, fallback: string): string {
   return value || fallback;
 }
 
-export default function ScaleRadarChart({ config, ariaLabel }: ScaleRadarChartProps) {
+export default function ScaleRadarChart({ config, ariaLabel, onReady }: ScaleRadarChartProps) {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const chartRef = useRef<Chart | null>(null);
 
@@ -32,7 +33,7 @@ export default function ScaleRadarChart({ config, ariaLabel }: ScaleRadarChartPr
     if (!canvas) return;
     let cancelled = false;
 
-    const buildChart = () => {
+    const buildChart = (animate = false) => {
       if (cancelled) return;
       const ctx = canvas.getContext('2d');
       if (!ctx) return;
@@ -51,6 +52,14 @@ export default function ScaleRadarChart({ config, ariaLabel }: ScaleRadarChartPr
 
       chartRef.current = new Chart(ctx, {
         type: 'radar',
+        plugins: [
+          {
+            id: 'reportReady',
+            afterRender: () => {
+              if (!cancelled) onReady(config);
+            },
+          },
+        ],
         data: {
           labels: config.labels,
           datasets: [
@@ -73,7 +82,7 @@ export default function ScaleRadarChart({ config, ariaLabel }: ScaleRadarChartPr
           font: { family },
           responsive: true,
           maintainAspectRatio: true,
-          animation: { duration: 450 },
+          animation: animate ? { duration: 450 } : false,
           scales: {
             r: {
               beginAtZero: true,
@@ -101,33 +110,19 @@ export default function ScaleRadarChart({ config, ariaLabel }: ScaleRadarChartPr
       });
     };
 
-    buildChart();
-
     const family = cssColor('--font-ui', 'sans-serif');
-    if (document.fonts?.load && document.fonts?.check) {
-      const sample = `${config.labels.join(' ')} ${config.datasetLabel} 0123456789`;
-      const specs = [`600 12px ${family}`, `400 12px ${family}`];
-      if (specs.some((spec) => !document.fonts.check(spec, sample))) {
-        Promise.all(specs.map((spec) => document.fonts.load(spec, sample)))
-          .then(() => {
-            if (!cancelled) {
-              buildChart();
-              chartRef.current?.stop();
-              chartRef.current?.update('none');
-            }
-          })
-          .catch(() => {});
-      }
+    const sample = `${config.labels.join(' ')} ${config.datasetLabel} 0123456789`;
+    const specs = [`600 12px ${family}`, `400 12px ${family}`];
+    const draw = () => buildChart(!window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    if (document.fonts?.load && specs.some((spec) => !document.fonts.check(spec, sample))) {
+      // 也等待失败的字体请求结束，再用实际可用的字体绘制。
+      void Promise.allSettled(specs.map((spec) => document.fonts.load(spec, sample))).then(draw);
+    } else {
+      draw();
     }
 
-    const observer = new MutationObserver((mutations) => {
-      if (
-        mutations.some(
-          (m) => m.attributeName === 'data-theme' || m.attributeName === 'lang',
-        )
-      ) {
-        buildChart();
-      }
+    const observer = new MutationObserver(() => {
+      if (chartRef.current) buildChart();
     });
     observer.observe(document.documentElement, {
       attributes: true,
@@ -142,7 +137,7 @@ export default function ScaleRadarChart({ config, ariaLabel }: ScaleRadarChartPr
         chartRef.current = null;
       }
     };
-  }, [config]);
+  }, [config, onReady]);
 
   return <canvas id="radarChart" ref={canvasRef} aria-label={ariaLabel} />;
 }

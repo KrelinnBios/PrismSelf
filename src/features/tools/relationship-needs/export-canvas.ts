@@ -271,10 +271,12 @@ export async function exportMenuModules(
   profileName: string,
   bundle: RelationshipMenuBundle,
   onProgress: (index: number, total: number) => void,
+  signal: AbortSignal,
 ): Promise<void> {
   const { copy } = bundle;
   if (document.fonts && document.fonts.ready) {
     await document.fonts.ready;
+    if (signal.aborted) return;
     const uiFont = getCssVariable('--font-ui', 'sans-serif');
     const readingFont = getCssVariable('--font-reading', 'serif');
     const text =
@@ -294,10 +296,12 @@ export async function exportMenuModules(
 
   const owner = safeFileName(profileName.trim() || copy.canvasUnnamedOwner);
   for (let index = 0; index < modules.length; index += 1) {
+    if (signal.aborted) return;
     const mod = modules[index];
     onProgress(index + 1, modules.length);
     const canvas = createModuleCanvas(mod, profileName, bundle);
     const blob = await canvasToBlob(canvas);
+    if (signal.aborted) return;
     const order = String(index + 1).padStart(2, '0');
     triggerBlobDownload(blob, `${order}-${safeFileName(mod.title)}-${owner}.png`);
     await new Promise((resolve) => setTimeout(resolve, 180));

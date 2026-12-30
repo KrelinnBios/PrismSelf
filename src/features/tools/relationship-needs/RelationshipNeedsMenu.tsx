@@ -35,6 +35,7 @@ export default function RelationshipNeedsMenu({ bundle }: RelationshipNeedsMenuP
 
   const customInputRef = useRef<HTMLInputElement | null>(null);
   const toastTimerRef = useRef<number | null>(null);
+  const exportRef = useRef<AbortController | null>(null);
 
   const showToast = (message: string) => {
     setToastMsg(message);
@@ -72,6 +73,7 @@ export default function RelationshipNeedsMenu({ bundle }: RelationshipNeedsMenuP
     const unbind = bindBfcacheReset(storageKey);
     return () => {
       unbind();
+      exportRef.current?.abort();
       if (toastTimerRef.current) window.clearTimeout(toastTimerRef.current);
     };
   }, [storageKey, statuses]);
@@ -142,6 +144,9 @@ export default function RelationshipNeedsMenu({ bundle }: RelationshipNeedsMenuP
 
   const handleReset = () => {
     if (!window.confirm(copy.resetConfirm)) return;
+    exportRef.current?.abort();
+    exportRef.current = null;
+    setExportStatus(null);
     setState(EMPTY_STATE);
     setCustomTitleInput('');
     clearSessionDraft(storageKey, { includeSession: true });
@@ -149,6 +154,7 @@ export default function RelationshipNeedsMenu({ bundle }: RelationshipNeedsMenuP
   };
 
   const handleExport = async () => {
+    if (exportRef.current) return;
     const modules: FilledExportModule[] = categories
       .map((cat) => ({
         id: cat.id,
@@ -187,16 +193,26 @@ export default function RelationshipNeedsMenu({ bundle }: RelationshipNeedsMenuP
       return;
     }
 
+    const controller = new AbortController();
+    exportRef.current = controller;
     setExportStatus(`${copy.exportGeneratingPrefix} 0 / ${modules.length}`);
     try {
-      await exportMenuModules(modules, state.profileName, bundle, (idx, total) => {
-        setExportStatus(`${copy.exportGeneratingPrefix} ${idx} / ${total}`);
-      });
+      await exportMenuModules(
+        modules,
+        state.profileName,
+        bundle,
+        (idx, total) => setExportStatus(`${copy.exportGeneratingPrefix} ${idx} / ${total}`),
+        controller.signal,
+      );
+      if (controller.signal.aborted) return;
       showToast(copy.exportSuccessToastTemplate.replace('{count}', String(modules.length)));
     } catch {
-      showToast(copy.exportFailedToast);
+      if (!controller.signal.aborted) showToast(copy.exportFailedToast);
     } finally {
-      setExportStatus(null);
+      if (exportRef.current === controller) {
+        exportRef.current = null;
+        setExportStatus(null);
+      }
     }
   };
 
@@ -293,6 +309,7 @@ export default function RelationshipNeedsMenu({ bundle }: RelationshipNeedsMenuP
           <label htmlFor="profileName">{copy.profileLabel}</label>
           <input
             id="profileName"
+            autoComplete="off"
             type="text"
             maxLength={30}
             placeholder={copy.profilePlaceholder}
@@ -378,6 +395,8 @@ export default function RelationshipNeedsMenu({ bundle }: RelationshipNeedsMenuP
               <input
                 ref={customInputRef}
                 id="customInput"
+                autoComplete="off"
+                aria-label={copy.customInputLabel}
                 type="text"
                 maxLength={80}
                 placeholder={copy.customInputPlaceholder}
@@ -390,6 +409,7 @@ export default function RelationshipNeedsMenu({ bundle }: RelationshipNeedsMenuP
             </form>
           </div>
           <div className="custom-list" id="customList">
+            {!state.custom.length && <p className="custom-empty">{copy.customEmptyText}</p>}
             {state.custom.map((item) => (
               <div className="custom-item" key={item.id}>
                 <span className="item-title">{item.title}</span>

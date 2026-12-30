@@ -370,29 +370,8 @@ function initTelemetry(): void {
   (document.head || document.documentElement).appendChild(script);
 }
 
-function initLanguagePersistence(): void {
-  document.addEventListener('click', (event) => {
-    const target = event.target instanceof Element ? event.target : null;
-    const link = target?.closest('#languageToggle') as HTMLAnchorElement | null;
-    if (!link || event.defaultPrevented) return;
-    const nextLocale: Locale = currentLocale() === 'zh-Hant' ? 'zh-Hans' : 'zh-Hant';
-    try {
-      window.localStorage.setItem(STORAGE_KEYS.locale, nextLocale);
-    } catch {
-      // ignore storage failure
-    }
-    try {
-      const secure = window.location.protocol === 'https:' ? '; Secure' : '';
-      document.cookie = `${STORAGE_KEYS.locale}=${nextLocale}; Max-Age=31536000; Path=/; SameSite=Lax${secure}`;
-    } catch {
-      // ignore cookie failure
-    }
-  });
-}
-
 function initChrome(): void {
   initThemeController();
-  initLanguagePersistence();
   initSupportDialog();
   initDeviceTip();
   initOverlayScrollbar();

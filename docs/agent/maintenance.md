@@ -8,7 +8,7 @@
 npm run dev             # Astro 本地开发服务器
 npm run typecheck       # Astro check + TypeScript 严格检查
 npm run lint            # Oxlint 静态规范检查
-npm run test:unit       # Vitest 单元测试（62 用例：量表 45 场景零偏差、简繁转换、内容与存储兼容）
+npm run test:unit       # Vitest 单元测试（量表评分基线、简繁转换、内容与存储兼容）
 npm run build           # 生成 70 个静态页面与 dist/sitemap.xml
 npm run verify:content  # 运行 scripts/verify-content-parity.mjs 校验基线与客户端边界
 npm run test:e2e        # 运行 Playwright 端到端回归（桌面 1280×800 + 移动 390×844）

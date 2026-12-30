@@ -49,7 +49,7 @@ export default function BingoBoard({ definition, copy }: BingoBoardProps) {
   );
   const [hydrated, setHydrated] = useState(false);
   const [exporting, setExporting] = useState(false);
-  const boardRef = useRef<HTMLDivElement | null>(null);
+  const boardRef = useRef<HTMLElement | null>(null);
 
   // Hydrate saved levels from localStorage after mount
   useEffect(() => {
@@ -120,7 +120,7 @@ export default function BingoBoard({ definition, copy }: BingoBoardProps) {
   };
 
   return (
-    <div className="page" id="bingoPageRoot" ref={boardRef}>
+    <main className="page" id="bingoPageRoot" ref={boardRef}>
       <div className="header">
         <h1 dangerouslySetInnerHTML={{ __html: definition.titleHtml }} />
         <p className="sub">{definition.subtitle}</p>
@@ -249,6 +249,6 @@ export default function BingoBoard({ definition, copy }: BingoBoardProps) {
           ))}
         </ul>
       </div>
-    </div>
+    </main>
   );
 }

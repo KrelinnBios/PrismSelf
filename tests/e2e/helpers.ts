@@ -1,4 +1,19 @@
-import { expect, type Page } from '@playwright/test';
+import { expect, test as base, type Page } from '@playwright/test';
+
+export const test = base.extend({
+  page: async ({ page }, runTest) => {
+    // 固定使用系统回退字体，避免外部样式表延迟阻塞本地页面及画布导出。
+    await page.route('https://fonts.googleapis.com/**', (route) =>
+      route.fulfill({ contentType: 'text/css', body: '' }),
+    );
+    try {
+      await runTest(page);
+    } finally {
+      // 页面销毁前等待回环地址测试中尚未完成的 route.fetch / fulfill。
+      await page.unrouteAll({ behavior: 'wait' });
+    }
+  },
+});
 
 export function attachErrorTrackers(page: Page): { getErrors: () => string[] } {
   const errors: string[] = [];
@@ -19,6 +34,8 @@ export function attachErrorTrackers(page: Page): { getErrors: () => string[] } {
 }
 
 export async function dismissMobileDeviceTipIfOpen(page: Page): Promise<void> {
+  // 首屏 HTML 可能先于 React 事件绑定出现，尤其是批量 dispatchEvent 作答时。
+  await expect(page.locator('astro-island[ssr]')).toHaveCount(0);
   const dialog = page.locator('#prismDeviceDialog[open]');
   if ((await dialog.count()) > 0) {
     await dialog.locator('button').first().click();
