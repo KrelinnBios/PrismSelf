@@ -948,18 +948,6 @@
       width: min(88vw, 360px);
     }
 
-    /* The subscription dialog carries four entries; two columns keep it
-       from running off the bottom of the viewport on desktop. */
-    @media (min-width: 720px) {
-      #resourceDialog {
-        width: min(88vw, 620px);
-      }
-
-      #resourceDialog .resource-list {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-
     .qr-dialog::backdrop {
       background: rgba(15, 20, 26, 0.56);
       backdrop-filter: blur(4px);
@@ -1065,11 +1053,6 @@
     .resource-link.elephant {
       --resource-link-rgb: 190, 18, 60;
       --resource-link-accent: var(--rose);
-    }
-
-    .resource-link.dasein {
-      --resource-link-rgb: 24, 90, 157;
-      --resource-link-accent: var(--blue);
     }
 
     .resource-link.mail {
@@ -1800,10 +1783,6 @@
 
     :root[data-theme="dark"] .resource-link.elephant {
       --resource-link-rgb: 253, 164, 175;
-    }
-
-    :root[data-theme="dark"] .resource-link.dasein {
-      --resource-link-rgb: 108, 179, 236;
     }
 
     :root[data-theme="dark"] .resource-link.mail {

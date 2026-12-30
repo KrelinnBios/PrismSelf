@@ -7,6 +7,38 @@ import {
 } from './helpers';
 
 test.describe('Core Site, Navigation, i18n, Theme, and Static Content Pages', () => {
+  test('简繁首页常用服务保留三张单列卡片，关闭后焦点回到入口', async ({ page }) => {
+    for (const path of ['/', '/zh-hant']) {
+      await page.emulateMedia({ colorScheme: path === '/' ? 'light' : 'dark' });
+      await page.goto(path);
+      await dismissMobileDeviceTipIfOpen(page);
+      const trigger = page.locator('[data-dialog-target="resourceDialog"]');
+      await trigger.press('Enter');
+      const dialog = page.locator('#resourceDialog');
+      await expect(dialog).toBeVisible();
+      const cards = dialog.locator('a.resource-link');
+      await expect(cards).toHaveCount(3);
+      const rows = await cards.evaluateAll((links) =>
+        links.map((link) => {
+          const { left, top, bottom, width } = link.getBoundingClientRect();
+          return { host: (link as HTMLAnchorElement).hostname, left, top, bottom, width };
+        }),
+      );
+      expect(rows.map((item) => item.host)).toEqual([
+        'sakuracat-1.com', 'dx.elephant111.org', 'wap.roogoo.money',
+      ]);
+      for (const [index, row] of rows.entries()) {
+        expect(row.left).toBe(rows[0].left);
+        expect(row.width).toBe(rows[0].width);
+        if (index > 0) expect(row.top).toBeGreaterThan(rows[index - 1].bottom);
+      }
+      expect(await dialog.evaluate((el) => el.scrollWidth <= el.clientWidth)).toBe(true);
+      await page.keyboard.press('Escape');
+      await expect(dialog).toBeHidden();
+      await expect(trigger).toBeFocused();
+    }
+  });
+
   test('support dialog starts with the WeChat QR collapsed each time', async ({ page }) => {
     await page.goto('/');
     await dismissMobileDeviceTipIfOpen(page);
